@@ -1,5 +1,24 @@
 # Testing, security and quality
 
+## Phase 5 navigation correction
+
+### D-01 root cause and change
+
+At 320 px, the narrow navigation used two equal grid tracks across a 280 px container with a 7.2 px gap. Chromium measured the Privacy track at 136.41 px and Firefox at 136.40 px. The Russian label «Конфиденциальность» needed 141.47 px and 141.53 px respectively. The existing `overflow-wrap: anywhere` rule let its final letter wrap into a second line. At 375 px, each track was about 163.9 px wide, enough for the word.
+
+The site change is limited to `src/styles.css`. At the existing 27 rem breakpoint, the navigation uses wrapping flex rows. Each item starts with a half-row minimum and can grow to its natural width, up to the full menu width. This keeps the usual two-column rhythm when links fit and lets a longer link move to a new row. A label wider than the whole menu can still wrap within it. The Russian label, other copy, colors, links and tab order retain their existing values.
+
+### Verification and defect status
+
+Ran on 2026-12-06 with Playwright 1.65.2, Chromium 158.0.8127.108 and Firefox 159.0 over local HTTP. The [before run](evidence/phase5/before/results.json) reproduced two lines at 320 px in both engines. In the [after run](evidence/phase5/after/results.json), each engine gave the full Russian label about 141.5 px and showed it on one line. Compare [Chromium before](evidence/phase5/before/screenshots/chromium-ru-320.png) and [after](evidence/phase5/after/screenshots/chromium-ru-320.png), or [Firefox before](evidence/phase5/before/screenshots/firefox-ru-320.png) and [after](evidence/phase5/after/screenshots/firefox-ru-320.png).
+
+- **T-47 and T-48 passed.** Both engines tested English, Russian and Kazakh at 320 and 375 px. All 12 combinations stayed within the viewport. All current labels used one line. A synthetic label wider than the navigation remained bounded and wrapped in both engines. All 132 focus checks and 96 keyboard anchor activations passed.
+- **20 of 20 local regression cases passed.** The [regression run](evidence/phase5/regression/run.log) reused the existing Phase 4 cases. All five viewport widths passed the responsive matrix. The original T-20 passed on rerun and is recorded as **T-42**. The public-profile case was executed as an ungraded external observation and has no new PASS row.
+- The [CSV register](tests.csv) appends T-27 through T-48 to the original 21 rows. The Phase 4 **T-20 FAIL** and failure images remain as historical evidence. All 12 criteria retain executed mappings.
+- **D-01 is resolved locally.** The previously observed Firefox desktop name wrapping remains a cosmetic difference. No new regression defects were recorded. The [five pending checks](#remaining-tests) still cover the native email draft, hosted HTTPS, the tagged release, an independent user session and student terminology review.
+
+The [reproduction guide](evidence/phase5/README.md) links the scripts and logs. Hash checks identified `src/styles.css` as the only site file that changed and confirmed the initial prompt, first-output snapshot and earlier AI exchanges.
+
 ## Phase 4 formal test run
 
 ### Environment and methodology
@@ -12,7 +31,7 @@ The [reproduction guide](evidence/phase4/README.md) records the install and test
 
 ### Results
 
-**21 executed, 20 passed, 1 failed and 5 pending.** Counts are test IDs. A multi-browser case fails if either engine fails. The [CSV register](tests.csv) contains the 21 executed cases and keeps the exact required header. The requirements register has its original headers, rows, IDs and relationships. The test register includes at least one executed mapping for each of the 12 acceptance criteria. The full mail-client, hosted and tagged-release checks still need separate evidence.
+**21 executed, 20 passed, 1 failed and 5 pending.** Counts are test IDs. A multi-browser case fails if either engine fails. The [CSV register](tests.csv) retains the 21 executed Phase 4 cases and the exact required header. The requirements register has its original headers, rows, IDs and relationships. The test register includes at least one executed mapping for each of the 12 acceptance criteria. The full mail-client, hosted and tagged-release checks still need separate evidence.
 
 - **Responsive and navigation.** All 30 browser, width and language combinations fit without horizontal scrolling or essential text extending outside the viewport. Each browser passed 96 anchor activations. T-20 found a separate mid-word break at 320 px.
 - **Language and resilience.** All three catalogs had 62 nonempty keys and the rendered text matched the active dictionary. Language, title, description, accessible labels, active state and focus passed the automated checks. A blocked catalog, malformed JSON and a missing key each left readable English in place and allowed retry. Disabling JavaScript preserved the English content and navigation. The final choice won when two language requests overlapped.
@@ -37,7 +56,7 @@ The [reproduction guide](evidence/phase4/README.md) records the install and test
 | AC-11 Cold-load size | T-13 PASS | |
 | AC-12 Source and preview | T-22 PASS for the candidate preview and source layout | T-14 fresh checkout of the tagged release |
 
-### Current defects and observations
+### Phase 4 defects and observations
 
 | Finding | Severity | Evidence | Proposed debugging action |
 | --- | --- | --- | --- |

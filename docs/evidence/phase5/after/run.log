@@ -1,0 +1,16 @@
+{"date":"2026-12-06","mode":"after","base":"http://127.0.0.1:8000/","node":"v24.13.1","platform":"win32","playwright":"1.65.2","commit":"d5a69e70071c107c89c420e4bcb3910df6f81291","browsers":{"chromium":"158.0.8127.108","firefox":"159.0"}}
+chromium en 320 px / flex / nav 280 px / Privacy 1 line(s), item 136.39 px, unwrapped 44.14 px / no overflow / 11 visible focus states and 8 keyboard activations
+chromium ru 320 px / flex / nav 280 px / Privacy 1 line(s), item 141.47 px, unwrapped 141.47 px / no overflow / 11 visible focus states and 8 keyboard activations
+chromium kk 320 px / flex / nav 280 px / Privacy 1 line(s), item 136.39 px, unwrapped 65.73 px / no overflow / 11 visible focus states and 8 keyboard activations
+chromium en 375 px / flex / nav 335 px / Privacy 1 line(s), item 163.89 px, unwrapped 44.14 px / no overflow / 11 visible focus states and 8 keyboard activations
+chromium ru 375 px / flex / nav 335 px / Privacy 1 line(s), item 163.89 px, unwrapped 141.47 px / no overflow / 11 visible focus states and 8 keyboard activations
+chromium kk 375 px / flex / nav 335 px / Privacy 1 line(s), item 163.89 px, unwrapped 65.73 px / no overflow / 11 visible focus states and 8 keyboard activations
+chromium test with a label wider than the menu: bounded to one full row and wrapped without overflow.
+firefox en 320 px / flex / nav 280 px / Privacy 1 line(s), item 136.38 px, unwrapped 44.15 px / no overflow / 11 visible focus states and 8 keyboard activations
+firefox ru 320 px / flex / nav 280 px / Privacy 1 line(s), item 141.53 px, unwrapped 141.53 px / no overflow / 11 visible focus states and 8 keyboard activations
+firefox kk 320 px / flex / nav 280 px / Privacy 1 line(s), item 136.38 px, unwrapped 65.75 px / no overflow / 11 visible focus states and 8 keyboard activations
+firefox en 375 px / flex / nav 335 px / Privacy 1 line(s), item 163.90 px, unwrapped 44.15 px / no overflow / 11 visible focus states and 8 keyboard activations
+firefox ru 375 px / flex / nav 335 px / Privacy 1 line(s), item 163.90 px, unwrapped 141.53 px / no overflow / 11 visible focus states and 8 keyboard activations
+firefox kk 375 px / flex / nav 335 px / Privacy 1 line(s), item 163.90 px, unwrapped 65.75 px / no overflow / 11 visible focus states and 8 keyboard activations
+firefox test with a label wider than the menu: bounded to one full row and wrapped without overflow.
+12 localized mobile scenarios and two overlong-label checks passed.

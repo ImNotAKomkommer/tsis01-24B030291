@@ -1,0 +1,1074 @@
+{
+  "environment": {
+    "date": "2026-12-06",
+    "mode": "before",
+    "base": "http://127.0.0.1:8000/",
+    "node": "v24.13.1",
+    "platform": "win32",
+    "playwright": "1.65.2",
+    "commit": "d5a69e70071c107c89c420e4bcb3910df6f81291",
+    "browsers": {
+      "chromium": "158.0.8127.108",
+      "firefox": "159.0"
+    },
+    "fileHashes": {
+      "src/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "src/favicon.png": "21d77bd3f4cf941a0bb0f3fe487bffc6f79b7897e0d7b5ee2ed1417f48887d69",
+      "src/index.html": "ff35a467d752894a10108288c4cd123e3c913993aa6187a9e5929cc4d2174e89",
+      "src/site.js": "517e7bd161ae6acc60fc47fefafd1d5620ecb81a0f6cfbd47d15e55417d8c483",
+      "src/styles.css": "dc9588edc45e8d6f9497e7e86f6295f827d9863f9aaac9196a6bb63c81efb6b0",
+      "src/translations.json": "b5e6da4f6e493265284aabd62b1cf6dd7c3a2879a18ae47bb0925e11cd648bf0",
+      "docs/requirements.csv": "d86926994c332b119b38e0bda6d045cd08651b308503dcad55835d4b620dfc10",
+      "docs/evidence/initial-prompt.md": "37b93a38b3af4a4c1eaac3ce4cd5ff26b5bff2cd931438106b293338d59ed110",
+      "docs/08_checkpoints.md": "5de2c5a6258ee6ae28238db8837891339c94f373c3a792c6e8bba3194a9455e1",
+      "docs/evidence/first-output/favicon.png": "5ee83ccb405b47a4b4fae122dbeb67b2b56553e03fa29cafc314ac3843c69dc9",
+      "docs/evidence/first-output/index.html": "4b5eb886c31e92e92ea00f59053b838a2308ada257067028833582dee1edbd5e",
+      "docs/evidence/first-output/site.js": "517e7bd161ae6acc60fc47fefafd1d5620ecb81a0f6cfbd47d15e55417d8c483",
+      "docs/evidence/first-output/styles.css": "8e85417b05ee6b2eceab0671cae457bc935b9e42d914d8cf0708a994f498f6eb",
+      "docs/evidence/first-output/translations.json": "435969f4230d0eb4cdf409f1c8abac5514055d7dd5fefafd613ce936931e4f18",
+      "ai/exchange-01.md": "cec5b71577dbc23c1e50033723d75e9eb2f778c4739b3ecfa2f80bab49ab03ef",
+      "ai/exchange-02.md": "7265572b50a6c12043a2025a869655dc3c0bc9f7c8007f3f9efcb0cfbba6cb67",
+      "ai/exchange-03.md": "1e2cde10304e2f87ae6cb6814418e48832f75bc9a65fe161f992ae62d37a01b1",
+      "ai/exchange-04.md": "437be273cfadeb5eca9c23f077a952ee879b28603748f954c39a82daf06100d4",
+      "docs/evidence/phase4/run-2026-12-06/results.json": "4fbf15b613534b436f68e8d0eae2246bcec337c5a56ea932167ae4f4ef6fc0f8",
+      "docs/evidence/phase4/run-2026-12-06/screenshots/failure-T-20-chromium-ru-label-320.png": "7405a1c568cc3797ad48eebd585f8771223f63221ea1f03a4dd26ed5e81f70df",
+      "docs/evidence/phase4/run-2026-12-06/screenshots/failure-T-20-firefox-ru-label-320.png": "444363b0be2afae2795041bc94b0bb31c5ae661d86c494fa318dcd5b3adbd1d8"
+    }
+  },
+  "measurements": [
+    {
+      "engine": "chromium",
+      "locale": "en",
+      "layout": "grid",
+      "columns": "136.406px 136.406px",
+      "gap": "7.2px",
+      "navWidth": 280,
+      "viewport": 320,
+      "clientWidth": 320,
+      "scrollWidth": 320,
+      "links": [
+        {
+          "href": "#intro",
+          "text": "About",
+          "itemWidth": 136.40625,
+          "naturalWidth": 38.75,
+          "row": 170.96875,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#education",
+          "text": "Education",
+          "itemWidth": 136.40625,
+          "naturalWidth": 61.921875,
+          "row": 170.96875,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#subjects",
+          "text": "Learning",
+          "itemWidth": 136.40625,
+          "naturalWidth": 54.265625,
+          "row": 206.953125,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#activities",
+          "text": "Interests",
+          "itemWidth": 136.40625,
+          "naturalWidth": 53.375,
+          "row": 206.953125,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#projects",
+          "text": "Projects",
+          "itemWidth": 136.40625,
+          "naturalWidth": 49.515625,
+          "row": 242.9375,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#plans",
+          "text": "Plans",
+          "itemWidth": 136.40625,
+          "naturalWidth": 32.78125,
+          "row": 242.9375,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#contact",
+          "text": "Contact",
+          "itemWidth": 136.40625,
+          "naturalWidth": 48.390625,
+          "row": 278.921875,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#privacy",
+          "text": "Privacy",
+          "itemWidth": 136.40625,
+          "naturalWidth": 44.140625,
+          "row": 278.921875,
+          "lines": 1,
+          "withinNav": true
+        }
+      ],
+      "keyboard": null
+    },
+    {
+      "engine": "chromium",
+      "locale": "ru",
+      "layout": "grid",
+      "columns": "136.406px 136.406px",
+      "gap": "7.2px",
+      "navWidth": 280,
+      "viewport": 320,
+      "clientWidth": 320,
+      "scrollWidth": 320,
+      "links": [
+        {
+          "href": "#intro",
+          "text": "Обо мне",
+          "itemWidth": 136.40625,
+          "naturalWidth": 56.15625,
+          "row": 144.046875,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#education",
+          "text": "Образование",
+          "itemWidth": 136.40625,
+          "naturalWidth": 86.96875,
+          "row": 144.046875,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#subjects",
+          "text": "Учёба",
+          "itemWidth": 136.40625,
+          "naturalWidth": 38.75,
+          "row": 180.03125,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#activities",
+          "text": "Интересы",
+          "itemWidth": 136.40625,
+          "naturalWidth": 64.21875,
+          "row": 180.03125,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#projects",
+          "text": "Проекты",
+          "itemWidth": 136.40625,
+          "naturalWidth": 57.515625,
+          "row": 216.015625,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#plans",
+          "text": "Планы",
+          "itemWidth": 136.40625,
+          "naturalWidth": 43.609375,
+          "row": 216.015625,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#contact",
+          "text": "Контакты",
+          "itemWidth": 136.40625,
+          "naturalWidth": 61.28125,
+          "row": 252,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#privacy",
+          "text": "Конфиденциальность",
+          "itemWidth": 136.40625,
+          "naturalWidth": 141.46875,
+          "row": 252,
+          "lines": 2,
+          "withinNav": true
+        }
+      ],
+      "keyboard": null
+    },
+    {
+      "engine": "chromium",
+      "locale": "kk",
+      "layout": "grid",
+      "columns": "136.406px 136.406px",
+      "gap": "7.2px",
+      "navWidth": 280,
+      "viewport": 320,
+      "clientWidth": 320,
+      "scrollWidth": 320,
+      "links": [
+        {
+          "href": "#intro",
+          "text": "Мен туралы",
+          "itemWidth": 136.40625,
+          "naturalWidth": 78.578125,
+          "row": 144.046875,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#education",
+          "text": "Білім",
+          "itemWidth": 136.40625,
+          "naturalWidth": 33.34375,
+          "row": 144.046875,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#subjects",
+          "text": "Оқу",
+          "itemWidth": 136.40625,
+          "naturalWidth": 25.203125,
+          "row": 180.03125,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#activities",
+          "text": "Қызығушылықтар",
+          "itemWidth": 136.40625,
+          "naturalWidth": 118.21875,
+          "row": 180.03125,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#projects",
+          "text": "Жобалар",
+          "itemWidth": 136.40625,
+          "naturalWidth": 59.453125,
+          "row": 216.015625,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#plans",
+          "text": "Жоспарлар",
+          "itemWidth": 136.40625,
+          "naturalWidth": 74.21875,
+          "row": 216.015625,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#contact",
+          "text": "Байланыс",
+          "itemWidth": 136.40625,
+          "naturalWidth": 63.71875,
+          "row": 252,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#privacy",
+          "text": "Құпиялық",
+          "itemWidth": 136.40625,
+          "naturalWidth": 65.734375,
+          "row": 252,
+          "lines": 1,
+          "withinNav": true
+        }
+      ],
+      "keyboard": null
+    },
+    {
+      "engine": "chromium",
+      "locale": "en",
+      "layout": "grid",
+      "columns": "163.906px 163.906px",
+      "gap": "7.2px",
+      "navWidth": 335,
+      "viewport": 375,
+      "clientWidth": 375,
+      "scrollWidth": 375,
+      "links": [
+        {
+          "href": "#intro",
+          "text": "About",
+          "itemWidth": 163.90625,
+          "naturalWidth": 38.75,
+          "row": 144.046875,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#education",
+          "text": "Education",
+          "itemWidth": 163.90625,
+          "naturalWidth": 61.921875,
+          "row": 144.046875,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#subjects",
+          "text": "Learning",
+          "itemWidth": 163.90625,
+          "naturalWidth": 54.265625,
+          "row": 180.03125,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#activities",
+          "text": "Interests",
+          "itemWidth": 163.90625,
+          "naturalWidth": 53.375,
+          "row": 180.03125,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#projects",
+          "text": "Projects",
+          "itemWidth": 163.90625,
+          "naturalWidth": 49.515625,
+          "row": 216.015625,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#plans",
+          "text": "Plans",
+          "itemWidth": 163.90625,
+          "naturalWidth": 32.78125,
+          "row": 216.015625,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#contact",
+          "text": "Contact",
+          "itemWidth": 163.90625,
+          "naturalWidth": 48.390625,
+          "row": 252,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#privacy",
+          "text": "Privacy",
+          "itemWidth": 163.90625,
+          "naturalWidth": 44.140625,
+          "row": 252,
+          "lines": 1,
+          "withinNav": true
+        }
+      ],
+      "keyboard": null
+    },
+    {
+      "engine": "chromium",
+      "locale": "ru",
+      "layout": "grid",
+      "columns": "163.906px 163.906px",
+      "gap": "7.2px",
+      "navWidth": 335,
+      "viewport": 375,
+      "clientWidth": 375,
+      "scrollWidth": 375,
+      "links": [
+        {
+          "href": "#intro",
+          "text": "Обо мне",
+          "itemWidth": 163.90625,
+          "naturalWidth": 56.15625,
+          "row": 144.046875,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#education",
+          "text": "Образование",
+          "itemWidth": 163.90625,
+          "naturalWidth": 86.96875,
+          "row": 144.046875,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#subjects",
+          "text": "Учёба",
+          "itemWidth": 163.90625,
+          "naturalWidth": 38.75,
+          "row": 180.03125,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#activities",
+          "text": "Интересы",
+          "itemWidth": 163.90625,
+          "naturalWidth": 64.21875,
+          "row": 180.03125,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#projects",
+          "text": "Проекты",
+          "itemWidth": 163.90625,
+          "naturalWidth": 57.515625,
+          "row": 216.015625,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#plans",
+          "text": "Планы",
+          "itemWidth": 163.90625,
+          "naturalWidth": 43.609375,
+          "row": 216.015625,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#contact",
+          "text": "Контакты",
+          "itemWidth": 163.90625,
+          "naturalWidth": 61.28125,
+          "row": 252,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#privacy",
+          "text": "Конфиденциальность",
+          "itemWidth": 163.90625,
+          "naturalWidth": 141.46875,
+          "row": 252,
+          "lines": 1,
+          "withinNav": true
+        }
+      ],
+      "keyboard": null
+    },
+    {
+      "engine": "chromium",
+      "locale": "kk",
+      "layout": "grid",
+      "columns": "163.906px 163.906px",
+      "gap": "7.2px",
+      "navWidth": 335,
+      "viewport": 375,
+      "clientWidth": 375,
+      "scrollWidth": 375,
+      "links": [
+        {
+          "href": "#intro",
+          "text": "Мен туралы",
+          "itemWidth": 163.90625,
+          "naturalWidth": 78.578125,
+          "row": 144.046875,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#education",
+          "text": "Білім",
+          "itemWidth": 163.90625,
+          "naturalWidth": 33.34375,
+          "row": 144.046875,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#subjects",
+          "text": "Оқу",
+          "itemWidth": 163.90625,
+          "naturalWidth": 25.203125,
+          "row": 180.03125,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#activities",
+          "text": "Қызығушылықтар",
+          "itemWidth": 163.90625,
+          "naturalWidth": 118.21875,
+          "row": 180.03125,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#projects",
+          "text": "Жобалар",
+          "itemWidth": 163.90625,
+          "naturalWidth": 59.453125,
+          "row": 216.015625,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#plans",
+          "text": "Жоспарлар",
+          "itemWidth": 163.90625,
+          "naturalWidth": 74.21875,
+          "row": 216.015625,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#contact",
+          "text": "Байланыс",
+          "itemWidth": 163.90625,
+          "naturalWidth": 63.71875,
+          "row": 252,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#privacy",
+          "text": "Құпиялық",
+          "itemWidth": 163.90625,
+          "naturalWidth": 65.734375,
+          "row": 252,
+          "lines": 1,
+          "withinNav": true
+        }
+      ],
+      "keyboard": null
+    },
+    {
+      "engine": "firefox",
+      "locale": "en",
+      "layout": "grid",
+      "columns": "136.4px 136.4px",
+      "gap": "7.2px",
+      "navWidth": 280,
+      "viewport": 320,
+      "clientWidth": 320,
+      "scrollWidth": 320,
+      "links": [
+        {
+          "href": "#intro",
+          "text": "About",
+          "itemWidth": 136.39999389648438,
+          "naturalWidth": 38.76666259765625,
+          "row": 176.6666717529297,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#education",
+          "text": "Education",
+          "itemWidth": 136.39999389648438,
+          "naturalWidth": 61.93333435058594,
+          "row": 176.6666717529297,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#subjects",
+          "text": "Learning",
+          "itemWidth": 136.39999389648438,
+          "naturalWidth": 54.30000305175781,
+          "row": 212.6666717529297,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#activities",
+          "text": "Interests",
+          "itemWidth": 136.39999389648438,
+          "naturalWidth": 53.383331298828125,
+          "row": 212.6666717529297,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#projects",
+          "text": "Projects",
+          "itemWidth": 136.39999389648438,
+          "naturalWidth": 49.51666259765625,
+          "row": 248.6666717529297,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#plans",
+          "text": "Plans",
+          "itemWidth": 136.39999389648438,
+          "naturalWidth": 32.80000305175781,
+          "row": 248.6666717529297,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#contact",
+          "text": "Contact",
+          "itemWidth": 136.39999389648438,
+          "naturalWidth": 48.383331298828125,
+          "row": 284.66668701171875,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#privacy",
+          "text": "Privacy",
+          "itemWidth": 136.39999389648438,
+          "naturalWidth": 44.149993896484375,
+          "row": 284.66668701171875,
+          "lines": 1,
+          "withinNav": true
+        }
+      ],
+      "keyboard": null
+    },
+    {
+      "engine": "firefox",
+      "locale": "ru",
+      "layout": "grid",
+      "columns": "136.4px 136.4px",
+      "gap": "7.2px",
+      "navWidth": 280,
+      "viewport": 320,
+      "clientWidth": 320,
+      "scrollWidth": 320,
+      "links": [
+        {
+          "href": "#intro",
+          "text": "Обо мне",
+          "itemWidth": 136.39999389648438,
+          "naturalWidth": 56.16667175292969,
+          "row": 149.73333740234375,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#education",
+          "text": "Образование",
+          "itemWidth": 136.39999389648438,
+          "naturalWidth": 86.98333740234375,
+          "row": 149.73333740234375,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#subjects",
+          "text": "Учёба",
+          "itemWidth": 136.39999389648438,
+          "naturalWidth": 38.75,
+          "row": 185.73333740234375,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#activities",
+          "text": "Интересы",
+          "itemWidth": 136.39999389648438,
+          "naturalWidth": 64.25,
+          "row": 185.73333740234375,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#projects",
+          "text": "Проекты",
+          "itemWidth": 136.39999389648438,
+          "naturalWidth": 57.53334045410156,
+          "row": 221.73333740234375,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#plans",
+          "text": "Планы",
+          "itemWidth": 136.39999389648438,
+          "naturalWidth": 43.616668701171875,
+          "row": 221.73333740234375,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#contact",
+          "text": "Контакты",
+          "itemWidth": 136.39999389648438,
+          "naturalWidth": 61.30000305175781,
+          "row": 257.73333740234375,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#privacy",
+          "text": "Конфиденциальность",
+          "itemWidth": 136.39999389648438,
+          "naturalWidth": 141.53334045410156,
+          "row": 257.73333740234375,
+          "lines": 2,
+          "withinNav": true
+        }
+      ],
+      "keyboard": null
+    },
+    {
+      "engine": "firefox",
+      "locale": "kk",
+      "layout": "grid",
+      "columns": "136.4px 136.4px",
+      "gap": "7.2px",
+      "navWidth": 280,
+      "viewport": 320,
+      "clientWidth": 320,
+      "scrollWidth": 320,
+      "links": [
+        {
+          "href": "#intro",
+          "text": "Мен туралы",
+          "itemWidth": 136.39999389648438,
+          "naturalWidth": 78.60000610351562,
+          "row": 149.73333740234375,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#education",
+          "text": "Білім",
+          "itemWidth": 136.39999389648438,
+          "naturalWidth": 33.366668701171875,
+          "row": 149.73333740234375,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#subjects",
+          "text": "Оқу",
+          "itemWidth": 136.39999389648438,
+          "naturalWidth": 25.199996948242188,
+          "row": 185.73333740234375,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#activities",
+          "text": "Қызығушылықтар",
+          "itemWidth": 136.39999389648438,
+          "naturalWidth": 118.25,
+          "row": 185.73333740234375,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#projects",
+          "text": "Жобалар",
+          "itemWidth": 136.39999389648438,
+          "naturalWidth": 59.46665954589844,
+          "row": 221.73333740234375,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#plans",
+          "text": "Жоспарлар",
+          "itemWidth": 136.39999389648438,
+          "naturalWidth": 74.25,
+          "row": 221.73333740234375,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#contact",
+          "text": "Байланыс",
+          "itemWidth": 136.39999389648438,
+          "naturalWidth": 63.73333740234375,
+          "row": 257.73333740234375,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#privacy",
+          "text": "Құпиялық",
+          "itemWidth": 136.39999389648438,
+          "naturalWidth": 65.75,
+          "row": 257.73333740234375,
+          "lines": 1,
+          "withinNav": true
+        }
+      ],
+      "keyboard": null
+    },
+    {
+      "engine": "firefox",
+      "locale": "en",
+      "layout": "grid",
+      "columns": "163.9px 163.9px",
+      "gap": "7.2px",
+      "navWidth": 335,
+      "viewport": 375,
+      "clientWidth": 375,
+      "scrollWidth": 375,
+      "links": [
+        {
+          "href": "#intro",
+          "text": "About",
+          "itemWidth": 163.89999389648438,
+          "naturalWidth": 38.76666259765625,
+          "row": 149.73333740234375,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#education",
+          "text": "Education",
+          "itemWidth": 163.89999389648438,
+          "naturalWidth": 61.93333435058594,
+          "row": 149.73333740234375,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#subjects",
+          "text": "Learning",
+          "itemWidth": 163.89999389648438,
+          "naturalWidth": 54.30000305175781,
+          "row": 185.73333740234375,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#activities",
+          "text": "Interests",
+          "itemWidth": 163.89999389648438,
+          "naturalWidth": 53.383331298828125,
+          "row": 185.73333740234375,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#projects",
+          "text": "Projects",
+          "itemWidth": 163.89999389648438,
+          "naturalWidth": 49.51666259765625,
+          "row": 221.73333740234375,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#plans",
+          "text": "Plans",
+          "itemWidth": 163.89999389648438,
+          "naturalWidth": 32.80000305175781,
+          "row": 221.73333740234375,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#contact",
+          "text": "Contact",
+          "itemWidth": 163.89999389648438,
+          "naturalWidth": 48.383331298828125,
+          "row": 257.73333740234375,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#privacy",
+          "text": "Privacy",
+          "itemWidth": 163.89999389648438,
+          "naturalWidth": 44.149993896484375,
+          "row": 257.73333740234375,
+          "lines": 1,
+          "withinNav": true
+        }
+      ],
+      "keyboard": null
+    },
+    {
+      "engine": "firefox",
+      "locale": "ru",
+      "layout": "grid",
+      "columns": "163.9px 163.9px",
+      "gap": "7.2px",
+      "navWidth": 335,
+      "viewport": 375,
+      "clientWidth": 375,
+      "scrollWidth": 375,
+      "links": [
+        {
+          "href": "#intro",
+          "text": "Обо мне",
+          "itemWidth": 163.89999389648438,
+          "naturalWidth": 56.16667175292969,
+          "row": 149.73333740234375,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#education",
+          "text": "Образование",
+          "itemWidth": 163.89999389648438,
+          "naturalWidth": 86.98333740234375,
+          "row": 149.73333740234375,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#subjects",
+          "text": "Учёба",
+          "itemWidth": 163.89999389648438,
+          "naturalWidth": 38.75,
+          "row": 185.73333740234375,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#activities",
+          "text": "Интересы",
+          "itemWidth": 163.89999389648438,
+          "naturalWidth": 64.25,
+          "row": 185.73333740234375,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#projects",
+          "text": "Проекты",
+          "itemWidth": 163.89999389648438,
+          "naturalWidth": 57.53334045410156,
+          "row": 221.73333740234375,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#plans",
+          "text": "Планы",
+          "itemWidth": 163.89999389648438,
+          "naturalWidth": 43.616668701171875,
+          "row": 221.73333740234375,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#contact",
+          "text": "Контакты",
+          "itemWidth": 163.89999389648438,
+          "naturalWidth": 61.30000305175781,
+          "row": 257.73333740234375,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#privacy",
+          "text": "Конфиденциальность",
+          "itemWidth": 163.89999389648438,
+          "naturalWidth": 141.53334045410156,
+          "row": 257.73333740234375,
+          "lines": 1,
+          "withinNav": true
+        }
+      ],
+      "keyboard": null
+    },
+    {
+      "engine": "firefox",
+      "locale": "kk",
+      "layout": "grid",
+      "columns": "163.9px 163.9px",
+      "gap": "7.2px",
+      "navWidth": 335,
+      "viewport": 375,
+      "clientWidth": 375,
+      "scrollWidth": 375,
+      "links": [
+        {
+          "href": "#intro",
+          "text": "Мен туралы",
+          "itemWidth": 163.89999389648438,
+          "naturalWidth": 78.60000610351562,
+          "row": 149.73333740234375,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#education",
+          "text": "Білім",
+          "itemWidth": 163.89999389648438,
+          "naturalWidth": 33.366668701171875,
+          "row": 149.73333740234375,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#subjects",
+          "text": "Оқу",
+          "itemWidth": 163.89999389648438,
+          "naturalWidth": 25.199996948242188,
+          "row": 185.73333740234375,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#activities",
+          "text": "Қызығушылықтар",
+          "itemWidth": 163.89999389648438,
+          "naturalWidth": 118.25,
+          "row": 185.73333740234375,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#projects",
+          "text": "Жобалар",
+          "itemWidth": 163.89999389648438,
+          "naturalWidth": 59.46665954589844,
+          "row": 221.73333740234375,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#plans",
+          "text": "Жоспарлар",
+          "itemWidth": 163.89999389648438,
+          "naturalWidth": 74.25,
+          "row": 221.73333740234375,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#contact",
+          "text": "Байланыс",
+          "itemWidth": 163.89999389648438,
+          "naturalWidth": 63.73333740234375,
+          "row": 257.73333740234375,
+          "lines": 1,
+          "withinNav": true
+        },
+        {
+          "href": "#privacy",
+          "text": "Құпиялық",
+          "itemWidth": 163.89999389648438,
+          "naturalWidth": 65.75,
+          "row": 257.73333740234375,
+          "lines": 1,
+          "withinNav": true
+        }
+      ],
+      "keyboard": null
+    }
+  ],
+  "caseResults": [],
+  "externalObservations": []
+}

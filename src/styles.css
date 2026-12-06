@@ -612,9 +612,10 @@ section[id] {
   }
 
   .section-nav ul {
+    --nav-column-gap: 0.45rem;
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 0.1rem 0.45rem;
+    gap: 0.1rem var(--nav-column-gap);
     padding-block: 0.2rem;
   }
 
@@ -626,7 +627,13 @@ section[id] {
 
 @media (max-width: 27rem) {
   .section-nav ul {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    display: flex;
+  }
+
+  .section-nav li {
+    flex: none;
+    min-inline-size: calc((100% - var(--nav-column-gap)) / 2);
+    max-inline-size: 100%;
   }
 
   .section-nav a {

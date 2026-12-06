@@ -1,0 +1,4668 @@
+[
+  {
+    "browser": "chromium",
+    "test": "T-01",
+    "scenario": "kk-1440",
+    "requests": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "method": "GET",
+        "type": "document"
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "method": "GET",
+        "type": "stylesheet"
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "method": "GET",
+        "type": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "method": "GET",
+        "type": "fetch"
+      }
+    ],
+    "responses": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "status": 200
+      }
+    ],
+    "failures": [],
+    "console": [],
+    "pageErrors": []
+  },
+  {
+    "browser": "firefox",
+    "test": "T-01",
+    "scenario": "kk-1440",
+    "requests": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "method": "GET",
+        "type": "document"
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "method": "GET",
+        "type": "stylesheet"
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "method": "GET",
+        "type": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "image"
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "method": "GET",
+        "type": "fetch"
+      }
+    ],
+    "responses": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "status": 200
+      }
+    ],
+    "failures": [],
+    "console": [],
+    "pageErrors": []
+  },
+  {
+    "browser": "chromium",
+    "test": "T-02",
+    "scenario": "ru-375",
+    "requests": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "method": "GET",
+        "type": "document"
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "method": "GET",
+        "type": "stylesheet"
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "method": "GET",
+        "type": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "method": "GET",
+        "type": "fetch"
+      }
+    ],
+    "responses": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "status": 200
+      }
+    ],
+    "failures": [],
+    "console": [],
+    "pageErrors": []
+  },
+  {
+    "browser": "firefox",
+    "test": "T-02",
+    "scenario": "ru-375",
+    "requests": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "method": "GET",
+        "type": "document"
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "method": "GET",
+        "type": "stylesheet"
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "method": "GET",
+        "type": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "image"
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "method": "GET",
+        "type": "fetch"
+      }
+    ],
+    "responses": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "status": 200
+      }
+    ],
+    "failures": [],
+    "console": [],
+    "pageErrors": []
+  },
+  {
+    "browser": "chromium",
+    "test": "T-03",
+    "scenario": "cycle-375",
+    "requests": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "method": "GET",
+        "type": "document"
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "method": "GET",
+        "type": "stylesheet"
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "method": "GET",
+        "type": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "method": "GET",
+        "type": "fetch"
+      },
+      {
+        "url": "http://127.0.0.1:8000/",
+        "method": "GET",
+        "type": "document"
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "method": "GET",
+        "type": "stylesheet"
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "method": "GET",
+        "type": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      }
+    ],
+    "responses": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      }
+    ],
+    "failures": [],
+    "console": [],
+    "pageErrors": []
+  },
+  {
+    "browser": "chromium",
+    "test": "T-03",
+    "scenario": "cycle-1440",
+    "requests": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "method": "GET",
+        "type": "document"
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "method": "GET",
+        "type": "stylesheet"
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "method": "GET",
+        "type": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "method": "GET",
+        "type": "fetch"
+      },
+      {
+        "url": "http://127.0.0.1:8000/",
+        "method": "GET",
+        "type": "document"
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "method": "GET",
+        "type": "stylesheet"
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "method": "GET",
+        "type": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      }
+    ],
+    "responses": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      }
+    ],
+    "failures": [],
+    "console": [],
+    "pageErrors": []
+  },
+  {
+    "browser": "firefox",
+    "test": "T-03",
+    "scenario": "cycle-375",
+    "requests": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "method": "GET",
+        "type": "document"
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "method": "GET",
+        "type": "stylesheet"
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "method": "GET",
+        "type": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "image"
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "method": "GET",
+        "type": "fetch"
+      },
+      {
+        "url": "http://127.0.0.1:8000/",
+        "method": "GET",
+        "type": "document"
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "method": "GET",
+        "type": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "image"
+      }
+    ],
+    "responses": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/",
+        "status": 304
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      }
+    ],
+    "failures": [],
+    "console": [],
+    "pageErrors": []
+  },
+  {
+    "browser": "firefox",
+    "test": "T-03",
+    "scenario": "cycle-1440",
+    "requests": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "method": "GET",
+        "type": "document"
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "method": "GET",
+        "type": "stylesheet"
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "method": "GET",
+        "type": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "image"
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "method": "GET",
+        "type": "fetch"
+      },
+      {
+        "url": "http://127.0.0.1:8000/",
+        "method": "GET",
+        "type": "document"
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "method": "GET",
+        "type": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "image"
+      }
+    ],
+    "responses": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/",
+        "status": 304
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      }
+    ],
+    "failures": [],
+    "console": [],
+    "pageErrors": []
+  },
+  {
+    "browser": "chromium",
+    "test": "T-04",
+    "scenario": "all-locales",
+    "requests": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "method": "GET",
+        "type": "document"
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "method": "GET",
+        "type": "stylesheet"
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "method": "GET",
+        "type": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "method": "GET",
+        "type": "fetch"
+      }
+    ],
+    "responses": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "status": 200
+      }
+    ],
+    "failures": [],
+    "console": [],
+    "pageErrors": []
+  },
+  {
+    "browser": "firefox",
+    "test": "T-04",
+    "scenario": "all-locales",
+    "requests": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "method": "GET",
+        "type": "document"
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "method": "GET",
+        "type": "stylesheet"
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "method": "GET",
+        "type": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "image"
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "method": "GET",
+        "type": "fetch"
+      }
+    ],
+    "responses": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "status": 200
+      }
+    ],
+    "failures": [],
+    "console": [],
+    "pageErrors": []
+  },
+  {
+    "browser": "chromium",
+    "test": "T-05",
+    "scenario": "all-locales",
+    "requests": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "method": "GET",
+        "type": "document"
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "method": "GET",
+        "type": "stylesheet"
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "method": "GET",
+        "type": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "method": "GET",
+        "type": "fetch"
+      }
+    ],
+    "responses": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "status": 200
+      }
+    ],
+    "failures": [],
+    "console": [],
+    "pageErrors": []
+  },
+  {
+    "browser": "firefox",
+    "test": "T-05",
+    "scenario": "all-locales",
+    "requests": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "method": "GET",
+        "type": "document"
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "method": "GET",
+        "type": "stylesheet"
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "method": "GET",
+        "type": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "image"
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "method": "GET",
+        "type": "fetch"
+      }
+    ],
+    "responses": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "status": 200
+      }
+    ],
+    "failures": [],
+    "console": [],
+    "pageErrors": []
+  },
+  {
+    "browser": "chromium",
+    "test": "T-06",
+    "scenario": "all-locales",
+    "requests": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "method": "GET",
+        "type": "document"
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "method": "GET",
+        "type": "stylesheet"
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "method": "GET",
+        "type": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "method": "GET",
+        "type": "fetch"
+      }
+    ],
+    "responses": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "status": 200
+      }
+    ],
+    "failures": [],
+    "console": [],
+    "pageErrors": []
+  },
+  {
+    "browser": "firefox",
+    "test": "T-06",
+    "scenario": "all-locales",
+    "requests": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "method": "GET",
+        "type": "document"
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "method": "GET",
+        "type": "stylesheet"
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "method": "GET",
+        "type": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "image"
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "method": "GET",
+        "type": "fetch"
+      }
+    ],
+    "responses": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "status": 200
+      }
+    ],
+    "failures": [],
+    "console": [],
+    "pageErrors": []
+  },
+  {
+    "browser": "chromium",
+    "test": "T-08",
+    "scenario": "anchors-375",
+    "requests": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "method": "GET",
+        "type": "document"
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "method": "GET",
+        "type": "stylesheet"
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "method": "GET",
+        "type": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "method": "GET",
+        "type": "fetch"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      }
+    ],
+    "responses": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      }
+    ],
+    "failures": [],
+    "console": [],
+    "pageErrors": []
+  },
+  {
+    "browser": "chromium",
+    "test": "T-08",
+    "scenario": "anchors-1440",
+    "requests": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "method": "GET",
+        "type": "document"
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "method": "GET",
+        "type": "stylesheet"
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "method": "GET",
+        "type": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "method": "GET",
+        "type": "fetch"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      }
+    ],
+    "responses": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      }
+    ],
+    "failures": [],
+    "console": [],
+    "pageErrors": []
+  },
+  {
+    "browser": "firefox",
+    "test": "T-08",
+    "scenario": "anchors-375",
+    "requests": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "method": "GET",
+        "type": "document"
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "method": "GET",
+        "type": "stylesheet"
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "method": "GET",
+        "type": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "image"
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "method": "GET",
+        "type": "fetch"
+      }
+    ],
+    "responses": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "status": 200
+      }
+    ],
+    "failures": [],
+    "console": [],
+    "pageErrors": []
+  },
+  {
+    "browser": "firefox",
+    "test": "T-08",
+    "scenario": "anchors-1440",
+    "requests": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "method": "GET",
+        "type": "document"
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "method": "GET",
+        "type": "stylesheet"
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "method": "GET",
+        "type": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "image"
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "method": "GET",
+        "type": "fetch"
+      }
+    ],
+    "responses": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "status": 200
+      }
+    ],
+    "failures": [],
+    "console": [],
+    "pageErrors": []
+  },
+  {
+    "browser": "chromium",
+    "test": "T-09",
+    "scenario": "keyboard-and-contrast",
+    "requests": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "method": "GET",
+        "type": "document"
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "method": "GET",
+        "type": "stylesheet"
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "method": "GET",
+        "type": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      }
+    ],
+    "responses": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      }
+    ],
+    "failures": [],
+    "console": [],
+    "pageErrors": []
+  },
+  {
+    "browser": "firefox",
+    "test": "T-09",
+    "scenario": "keyboard-and-contrast",
+    "requests": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "method": "GET",
+        "type": "document"
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "method": "GET",
+        "type": "stylesheet"
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "method": "GET",
+        "type": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "image"
+      }
+    ],
+    "responses": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      }
+    ],
+    "failures": [],
+    "console": [],
+    "pageErrors": []
+  },
+  {
+    "browser": "chromium",
+    "test": "T-10",
+    "scenario": "injected-blocked",
+    "requests": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "method": "GET",
+        "type": "document"
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "method": "GET",
+        "type": "stylesheet"
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "method": "GET",
+        "type": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "method": "GET",
+        "type": "fetch"
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "method": "GET",
+        "type": "fetch"
+      }
+    ],
+    "responses": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "status": 200
+      }
+    ],
+    "failures": [
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "error": "net::ERR_FAILED"
+      }
+    ],
+    "console": [
+      {
+        "type": "error",
+        "text": "Failed to load resource: net::ERR_FAILED"
+      }
+    ],
+    "pageErrors": []
+  },
+  {
+    "browser": "chromium",
+    "test": "T-10",
+    "scenario": "injected-malformed",
+    "requests": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "method": "GET",
+        "type": "document"
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "method": "GET",
+        "type": "stylesheet"
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "method": "GET",
+        "type": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "method": "GET",
+        "type": "fetch"
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "method": "GET",
+        "type": "fetch"
+      }
+    ],
+    "responses": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "status": 200
+      }
+    ],
+    "failures": [],
+    "console": [],
+    "pageErrors": []
+  },
+  {
+    "browser": "chromium",
+    "test": "T-10",
+    "scenario": "injected-missing-key",
+    "requests": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "method": "GET",
+        "type": "document"
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "method": "GET",
+        "type": "stylesheet"
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "method": "GET",
+        "type": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "method": "GET",
+        "type": "fetch"
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "method": "GET",
+        "type": "fetch"
+      }
+    ],
+    "responses": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "status": 200
+      }
+    ],
+    "failures": [],
+    "console": [],
+    "pageErrors": []
+  },
+  {
+    "browser": "chromium",
+    "test": "T-10",
+    "scenario": "no-javascript",
+    "requests": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "method": "GET",
+        "type": "document"
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "method": "GET",
+        "type": "stylesheet"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      }
+    ],
+    "responses": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      }
+    ],
+    "failures": [],
+    "console": [],
+    "pageErrors": []
+  },
+  {
+    "browser": "firefox",
+    "test": "T-10",
+    "scenario": "injected-blocked",
+    "requests": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "method": "GET",
+        "type": "document"
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "method": "GET",
+        "type": "stylesheet"
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "method": "GET",
+        "type": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "image"
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "method": "GET",
+        "type": "fetch"
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "method": "GET",
+        "type": "fetch"
+      }
+    ],
+    "responses": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "status": 200
+      }
+    ],
+    "failures": [
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "error": "NS_ERROR_FAILURE"
+      }
+    ],
+    "console": [],
+    "pageErrors": []
+  },
+  {
+    "browser": "firefox",
+    "test": "T-10",
+    "scenario": "injected-malformed",
+    "requests": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "method": "GET",
+        "type": "document"
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "method": "GET",
+        "type": "stylesheet"
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "method": "GET",
+        "type": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "image"
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "method": "GET",
+        "type": "fetch"
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "method": "GET",
+        "type": "fetch"
+      }
+    ],
+    "responses": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "status": 200
+      }
+    ],
+    "failures": [],
+    "console": [],
+    "pageErrors": []
+  },
+  {
+    "browser": "firefox",
+    "test": "T-10",
+    "scenario": "injected-missing-key",
+    "requests": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "method": "GET",
+        "type": "document"
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "method": "GET",
+        "type": "stylesheet"
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "method": "GET",
+        "type": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "image"
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "method": "GET",
+        "type": "fetch"
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "method": "GET",
+        "type": "fetch"
+      }
+    ],
+    "responses": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "status": 200
+      }
+    ],
+    "failures": [],
+    "console": [],
+    "pageErrors": []
+  },
+  {
+    "browser": "firefox",
+    "test": "T-10",
+    "scenario": "no-javascript",
+    "requests": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "method": "GET",
+        "type": "document"
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "method": "GET",
+        "type": "stylesheet"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "image"
+      }
+    ],
+    "responses": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      }
+    ],
+    "failures": [],
+    "console": [],
+    "pageErrors": []
+  },
+  {
+    "browser": "chromium",
+    "test": "T-11",
+    "scenario": "clean-session",
+    "requests": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "method": "GET",
+        "type": "document"
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "method": "GET",
+        "type": "stylesheet"
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "method": "GET",
+        "type": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "method": "GET",
+        "type": "fetch"
+      }
+    ],
+    "responses": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "status": 200
+      }
+    ],
+    "failures": [],
+    "console": [],
+    "pageErrors": []
+  },
+  {
+    "browser": "firefox",
+    "test": "T-11",
+    "scenario": "clean-session",
+    "requests": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "method": "GET",
+        "type": "document"
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "method": "GET",
+        "type": "stylesheet"
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "method": "GET",
+        "type": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "image"
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "method": "GET",
+        "type": "fetch"
+      }
+    ],
+    "responses": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "status": 200
+      }
+    ],
+    "failures": [],
+    "console": [],
+    "pageErrors": []
+  },
+  {
+    "browser": "chromium",
+    "test": "T-13",
+    "scenario": "cold-load",
+    "requests": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "method": "GET",
+        "type": "document"
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "method": "GET",
+        "type": "stylesheet"
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "method": "GET",
+        "type": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      }
+    ],
+    "responses": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      }
+    ],
+    "failures": [],
+    "console": [],
+    "pageErrors": []
+  },
+  {
+    "browser": "firefox",
+    "test": "T-13",
+    "scenario": "cold-load",
+    "requests": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "method": "GET",
+        "type": "document"
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "method": "GET",
+        "type": "stylesheet"
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "method": "GET",
+        "type": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "image"
+      }
+    ],
+    "responses": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      }
+    ],
+    "failures": [],
+    "console": [],
+    "pageErrors": []
+  },
+  {
+    "browser": "chromium",
+    "test": "T-16",
+    "scenario": "matrix-320",
+    "requests": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "method": "GET",
+        "type": "document"
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "method": "GET",
+        "type": "stylesheet"
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "method": "GET",
+        "type": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "method": "GET",
+        "type": "fetch"
+      }
+    ],
+    "responses": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "status": 200
+      }
+    ],
+    "failures": [],
+    "console": [],
+    "pageErrors": []
+  },
+  {
+    "browser": "chromium",
+    "test": "T-16",
+    "scenario": "matrix-375",
+    "requests": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "method": "GET",
+        "type": "document"
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "method": "GET",
+        "type": "stylesheet"
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "method": "GET",
+        "type": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "method": "GET",
+        "type": "fetch"
+      }
+    ],
+    "responses": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "status": 200
+      }
+    ],
+    "failures": [],
+    "console": [],
+    "pageErrors": []
+  },
+  {
+    "browser": "chromium",
+    "test": "T-16",
+    "scenario": "matrix-768",
+    "requests": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "method": "GET",
+        "type": "document"
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "method": "GET",
+        "type": "stylesheet"
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "method": "GET",
+        "type": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "method": "GET",
+        "type": "fetch"
+      }
+    ],
+    "responses": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "status": 200
+      }
+    ],
+    "failures": [],
+    "console": [],
+    "pageErrors": []
+  },
+  {
+    "browser": "chromium",
+    "test": "T-16",
+    "scenario": "matrix-1024",
+    "requests": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "method": "GET",
+        "type": "document"
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "method": "GET",
+        "type": "stylesheet"
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "method": "GET",
+        "type": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "method": "GET",
+        "type": "fetch"
+      }
+    ],
+    "responses": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "status": 200
+      }
+    ],
+    "failures": [],
+    "console": [],
+    "pageErrors": []
+  },
+  {
+    "browser": "chromium",
+    "test": "T-16",
+    "scenario": "matrix-1440",
+    "requests": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "method": "GET",
+        "type": "document"
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "method": "GET",
+        "type": "stylesheet"
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "method": "GET",
+        "type": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "method": "GET",
+        "type": "fetch"
+      }
+    ],
+    "responses": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "status": 200
+      }
+    ],
+    "failures": [],
+    "console": [],
+    "pageErrors": []
+  },
+  {
+    "browser": "firefox",
+    "test": "T-16",
+    "scenario": "matrix-320",
+    "requests": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "method": "GET",
+        "type": "document"
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "method": "GET",
+        "type": "stylesheet"
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "method": "GET",
+        "type": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "image"
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "method": "GET",
+        "type": "fetch"
+      }
+    ],
+    "responses": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "status": 200
+      }
+    ],
+    "failures": [],
+    "console": [],
+    "pageErrors": []
+  },
+  {
+    "browser": "firefox",
+    "test": "T-16",
+    "scenario": "matrix-375",
+    "requests": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "method": "GET",
+        "type": "document"
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "method": "GET",
+        "type": "stylesheet"
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "method": "GET",
+        "type": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "image"
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "method": "GET",
+        "type": "fetch"
+      }
+    ],
+    "responses": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "status": 200
+      }
+    ],
+    "failures": [],
+    "console": [],
+    "pageErrors": []
+  },
+  {
+    "browser": "firefox",
+    "test": "T-16",
+    "scenario": "matrix-768",
+    "requests": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "method": "GET",
+        "type": "document"
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "method": "GET",
+        "type": "stylesheet"
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "method": "GET",
+        "type": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "image"
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "method": "GET",
+        "type": "fetch"
+      }
+    ],
+    "responses": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "status": 200
+      }
+    ],
+    "failures": [],
+    "console": [],
+    "pageErrors": []
+  },
+  {
+    "browser": "firefox",
+    "test": "T-16",
+    "scenario": "matrix-1024",
+    "requests": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "method": "GET",
+        "type": "document"
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "method": "GET",
+        "type": "stylesheet"
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "method": "GET",
+        "type": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "image"
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "method": "GET",
+        "type": "fetch"
+      }
+    ],
+    "responses": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "status": 200
+      }
+    ],
+    "failures": [],
+    "console": [],
+    "pageErrors": []
+  },
+  {
+    "browser": "firefox",
+    "test": "T-16",
+    "scenario": "matrix-1440",
+    "requests": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "method": "GET",
+        "type": "document"
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "method": "GET",
+        "type": "stylesheet"
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "method": "GET",
+        "type": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "image"
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "method": "GET",
+        "type": "fetch"
+      }
+    ],
+    "responses": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "status": 200
+      }
+    ],
+    "failures": [],
+    "console": [],
+    "pageErrors": []
+  },
+  {
+    "browser": "chromium",
+    "test": "T-17",
+    "scenario": "reduced-motion",
+    "requests": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "method": "GET",
+        "type": "document"
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "method": "GET",
+        "type": "stylesheet"
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "method": "GET",
+        "type": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "method": "GET",
+        "type": "fetch"
+      }
+    ],
+    "responses": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "status": 200
+      }
+    ],
+    "failures": [],
+    "console": [],
+    "pageErrors": []
+  },
+  {
+    "browser": "firefox",
+    "test": "T-17",
+    "scenario": "reduced-motion",
+    "requests": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "method": "GET",
+        "type": "document"
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "method": "GET",
+        "type": "stylesheet"
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "method": "GET",
+        "type": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "image"
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "method": "GET",
+        "type": "fetch"
+      }
+    ],
+    "responses": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "status": 200
+      }
+    ],
+    "failures": [],
+    "console": [],
+    "pageErrors": []
+  },
+  {
+    "browser": "chromium",
+    "test": "T-18",
+    "scenario": "normal-375",
+    "requests": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "method": "GET",
+        "type": "document"
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "method": "GET",
+        "type": "stylesheet"
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "method": "GET",
+        "type": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "method": "GET",
+        "type": "fetch"
+      }
+    ],
+    "responses": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "status": 200
+      }
+    ],
+    "failures": [],
+    "console": [],
+    "pageErrors": []
+  },
+  {
+    "browser": "chromium",
+    "test": "T-18",
+    "scenario": "normal-1440",
+    "requests": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "method": "GET",
+        "type": "document"
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "method": "GET",
+        "type": "stylesheet"
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "method": "GET",
+        "type": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "method": "GET",
+        "type": "fetch"
+      }
+    ],
+    "responses": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "status": 200
+      }
+    ],
+    "failures": [],
+    "console": [],
+    "pageErrors": []
+  },
+  {
+    "browser": "firefox",
+    "test": "T-18",
+    "scenario": "normal-375",
+    "requests": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "method": "GET",
+        "type": "document"
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "method": "GET",
+        "type": "stylesheet"
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "method": "GET",
+        "type": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "image"
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "method": "GET",
+        "type": "fetch"
+      }
+    ],
+    "responses": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "status": 200
+      }
+    ],
+    "failures": [],
+    "console": [],
+    "pageErrors": []
+  },
+  {
+    "browser": "firefox",
+    "test": "T-18",
+    "scenario": "normal-1440",
+    "requests": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "method": "GET",
+        "type": "document"
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "method": "GET",
+        "type": "stylesheet"
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "method": "GET",
+        "type": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "image"
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "method": "GET",
+        "type": "fetch"
+      }
+    ],
+    "responses": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "status": 200
+      }
+    ],
+    "failures": [],
+    "console": [],
+    "pageErrors": []
+  },
+  {
+    "browser": "chromium",
+    "test": "T-19",
+    "scenario": "all-locales",
+    "requests": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "method": "GET",
+        "type": "document"
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "method": "GET",
+        "type": "stylesheet"
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "method": "GET",
+        "type": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "method": "GET",
+        "type": "fetch"
+      }
+    ],
+    "responses": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "status": 200
+      }
+    ],
+    "failures": [],
+    "console": [],
+    "pageErrors": []
+  },
+  {
+    "browser": "firefox",
+    "test": "T-19",
+    "scenario": "all-locales",
+    "requests": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "method": "GET",
+        "type": "document"
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "method": "GET",
+        "type": "stylesheet"
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "method": "GET",
+        "type": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "image"
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "method": "GET",
+        "type": "fetch"
+      }
+    ],
+    "responses": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "status": 200
+      }
+    ],
+    "failures": [],
+    "console": [],
+    "pageErrors": []
+  },
+  {
+    "browser": "chromium",
+    "test": "T-20",
+    "scenario": "ru-label-375",
+    "requests": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "method": "GET",
+        "type": "document"
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "method": "GET",
+        "type": "stylesheet"
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "method": "GET",
+        "type": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "method": "GET",
+        "type": "fetch"
+      }
+    ],
+    "responses": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "status": 200
+      }
+    ],
+    "failures": [],
+    "console": [],
+    "pageErrors": []
+  },
+  {
+    "browser": "chromium",
+    "test": "T-20",
+    "scenario": "ru-label-320",
+    "requests": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "method": "GET",
+        "type": "document"
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "method": "GET",
+        "type": "stylesheet"
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "method": "GET",
+        "type": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "method": "GET",
+        "type": "fetch"
+      }
+    ],
+    "responses": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "status": 200
+      }
+    ],
+    "failures": [],
+    "console": [],
+    "pageErrors": []
+  },
+  {
+    "browser": "firefox",
+    "test": "T-20",
+    "scenario": "ru-label-375",
+    "requests": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "method": "GET",
+        "type": "document"
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "method": "GET",
+        "type": "stylesheet"
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "method": "GET",
+        "type": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "image"
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "method": "GET",
+        "type": "fetch"
+      }
+    ],
+    "responses": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "status": 200
+      }
+    ],
+    "failures": [],
+    "console": [],
+    "pageErrors": []
+  },
+  {
+    "browser": "firefox",
+    "test": "T-20",
+    "scenario": "ru-label-320",
+    "requests": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "method": "GET",
+        "type": "document"
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "method": "GET",
+        "type": "stylesheet"
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "method": "GET",
+        "type": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "image"
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "method": "GET",
+        "type": "fetch"
+      }
+    ],
+    "responses": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "status": 200
+      }
+    ],
+    "failures": [],
+    "console": [],
+    "pageErrors": []
+  },
+  {
+    "browser": "chromium",
+    "test": "T-21",
+    "scenario": "catalog-parity",
+    "requests": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "method": "GET",
+        "type": "document"
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "method": "GET",
+        "type": "stylesheet"
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "method": "GET",
+        "type": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "method": "GET",
+        "type": "fetch"
+      }
+    ],
+    "responses": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "status": 200
+      }
+    ],
+    "failures": [],
+    "console": [],
+    "pageErrors": []
+  },
+  {
+    "browser": "firefox",
+    "test": "T-21",
+    "scenario": "catalog-parity",
+    "requests": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "method": "GET",
+        "type": "document"
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "method": "GET",
+        "type": "stylesheet"
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "method": "GET",
+        "type": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "image"
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "method": "GET",
+        "type": "fetch"
+      }
+    ],
+    "responses": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "status": 200
+      }
+    ],
+    "failures": [],
+    "console": [],
+    "pageErrors": []
+  },
+  {
+    "browser": "chromium",
+    "test": "T-22",
+    "scenario": "candidate-files",
+    "requests": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "method": "GET",
+        "type": "document"
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "method": "GET",
+        "type": "stylesheet"
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "method": "GET",
+        "type": "script"
+      }
+    ],
+    "responses": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "status": 200
+      }
+    ],
+    "failures": [],
+    "console": [],
+    "pageErrors": []
+  },
+  {
+    "browser": "firefox",
+    "test": "T-22",
+    "scenario": "candidate-files",
+    "requests": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "method": "GET",
+        "type": "document"
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "method": "GET",
+        "type": "stylesheet"
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "method": "GET",
+        "type": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "image"
+      }
+    ],
+    "responses": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      }
+    ],
+    "failures": [],
+    "console": [],
+    "pageErrors": []
+  },
+  {
+    "browser": "chromium",
+    "test": "T-23",
+    "scenario": "capture-375",
+    "requests": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "method": "GET",
+        "type": "document"
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "method": "GET",
+        "type": "stylesheet"
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "method": "GET",
+        "type": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "method": "GET",
+        "type": "fetch"
+      }
+    ],
+    "responses": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "status": 200
+      }
+    ],
+    "failures": [],
+    "console": [],
+    "pageErrors": []
+  },
+  {
+    "browser": "chromium",
+    "test": "T-23",
+    "scenario": "capture-1440",
+    "requests": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "method": "GET",
+        "type": "document"
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "method": "GET",
+        "type": "stylesheet"
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "method": "GET",
+        "type": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "method": "GET",
+        "type": "fetch"
+      }
+    ],
+    "responses": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "status": 200
+      }
+    ],
+    "failures": [],
+    "console": [],
+    "pageErrors": []
+  },
+  {
+    "browser": "firefox",
+    "test": "T-23",
+    "scenario": "capture-375",
+    "requests": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "method": "GET",
+        "type": "document"
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "method": "GET",
+        "type": "stylesheet"
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "method": "GET",
+        "type": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "image"
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "method": "GET",
+        "type": "fetch"
+      }
+    ],
+    "responses": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "status": 200
+      }
+    ],
+    "failures": [],
+    "console": [],
+    "pageErrors": []
+  },
+  {
+    "browser": "firefox",
+    "test": "T-23",
+    "scenario": "capture-1440",
+    "requests": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "method": "GET",
+        "type": "document"
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "method": "GET",
+        "type": "stylesheet"
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "method": "GET",
+        "type": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "image"
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "method": "GET",
+        "type": "fetch"
+      }
+    ],
+    "responses": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "status": 200
+      }
+    ],
+    "failures": [],
+    "console": [],
+    "pageErrors": []
+  },
+  {
+    "browser": "chromium",
+    "test": "T-24",
+    "scenario": "overlapping-selection",
+    "requests": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "method": "GET",
+        "type": "document"
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "method": "GET",
+        "type": "stylesheet"
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "method": "GET",
+        "type": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "method": "GET",
+        "type": "fetch"
+      }
+    ],
+    "responses": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "status": 200
+      }
+    ],
+    "failures": [],
+    "console": [],
+    "pageErrors": []
+  },
+  {
+    "browser": "firefox",
+    "test": "T-24",
+    "scenario": "overlapping-selection",
+    "requests": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "method": "GET",
+        "type": "document"
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "method": "GET",
+        "type": "stylesheet"
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "method": "GET",
+        "type": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "image"
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "method": "GET",
+        "type": "fetch"
+      }
+    ],
+    "responses": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/translations.json",
+        "status": 200
+      }
+    ],
+    "failures": [],
+    "console": [],
+    "pageErrors": []
+  },
+  {
+    "browser": "chromium",
+    "test": "T-26",
+    "scenario": "github-public",
+    "requests": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "method": "GET",
+        "type": "document"
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "method": "GET",
+        "type": "stylesheet"
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "method": "GET",
+        "type": "script"
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "method": "GET",
+        "type": "other"
+      },
+      {
+        "url": "https://github.com/ImNotAKomkommer",
+        "method": "GET",
+        "type": "document"
+      }
+    ],
+    "responses": [
+      {
+        "url": "http://127.0.0.1:8000/",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/styles.css",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/site.js",
+        "status": 200
+      },
+      {
+        "url": "http://127.0.0.1:8000/favicon.png",
+        "status": 200
+      },
+      {
+        "url": "https://github.com/ImNotAKomkommer",
+        "status": 200
+      }
+    ],
+    "failures": [],
+    "console": [],
+    "pageErrors": []
+  }
+]

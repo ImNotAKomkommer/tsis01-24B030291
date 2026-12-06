@@ -1,0 +1,14 @@
+{"date":"2026-12-06","mode":"before","base":"http://127.0.0.1:8000/","node":"v24.13.1","platform":"win32","playwright":"1.65.2","commit":"d5a69e70071c107c89c420e4bcb3910df6f81291","browsers":{"chromium":"158.0.8127.108","firefox":"159.0"}}
+chromium en 320 px / grid / nav 280 px / Privacy 1 line(s), item 136.41 px, unwrapped 44.14 px / no overflow
+chromium ru 320 px / grid / nav 280 px / Privacy 2 line(s), item 136.41 px, unwrapped 141.47 px / no overflow
+chromium kk 320 px / grid / nav 280 px / Privacy 1 line(s), item 136.41 px, unwrapped 65.73 px / no overflow
+chromium en 375 px / grid / nav 335 px / Privacy 1 line(s), item 163.91 px, unwrapped 44.14 px / no overflow
+chromium ru 375 px / grid / nav 335 px / Privacy 1 line(s), item 163.91 px, unwrapped 141.47 px / no overflow
+chromium kk 375 px / grid / nav 335 px / Privacy 1 line(s), item 163.91 px, unwrapped 65.73 px / no overflow
+firefox en 320 px / grid / nav 280 px / Privacy 1 line(s), item 136.40 px, unwrapped 44.15 px / no overflow
+firefox ru 320 px / grid / nav 280 px / Privacy 2 line(s), item 136.40 px, unwrapped 141.53 px / no overflow
+firefox kk 320 px / grid / nav 280 px / Privacy 1 line(s), item 136.40 px, unwrapped 65.75 px / no overflow
+firefox en 375 px / grid / nav 335 px / Privacy 1 line(s), item 163.90 px, unwrapped 44.15 px / no overflow
+firefox ru 375 px / grid / nav 335 px / Privacy 1 line(s), item 163.90 px, unwrapped 141.53 px / no overflow
+firefox kk 375 px / grid / nav 335 px / Privacy 1 line(s), item 163.90 px, unwrapped 65.75 px / no overflow
+Reproduced D-01 in both engines at 320 px.
