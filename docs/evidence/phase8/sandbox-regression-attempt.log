@@ -1,0 +1,23 @@
+{"date":"2026-12-06","mode":"regression","base":"http://127.0.0.1:8000/","node":"v24.13.1","platform":"win32","playwright":"1.65.2","commit":"e1717f14fcbc6497336c0c61fb93a2f2757b6b44","browsers":{"chromium":"158.0.8127.108","firefox":"159.0"}}
+T-01 FAIL chromium PASS - kk at 1440 px retained #projects and button focus; copy, label, title and description matched. | firefox FAIL - browserContext.newPage: Target crashed
+T-02 FAIL chromium PASS - ru at 375 px retained #projects and button focus; copy, label, title and description matched. | firefox FAIL - browserContext.newPage: Target crashed
+T-03 FAIL chromium PASS - Both widths passed full locale cycles and English reload with no stale bindings. | firefox FAIL - browserContext.newPage: Target crashed
+T-04 FAIL chromium PASS - Approved name, university, program, previous school and two completed courses were present in all locales. | firefox FAIL - browserContext.newPage: Target crashed
+T-05 FAIL chromium PASS - Five described topics in the correct groups, four interests and four tools matched the approved content. | firefox FAIL - browserContext.newPage: Target crashed
+T-06 FAIL chromium PASS - Four ongoing descriptions and the confirmed future plan rendered in all locales; there were no project links. | firefox FAIL - browserContext.newPage: Target crashed
+T-08 FAIL chromium PASS - 96/96 anchor activations reached the intended section with no horizontal overflow at either width. | firefox FAIL - browserContext.newPage: Target crashed
+T-09 FAIL chromium PASS - Semantic structure, keyboard skip and button outline passed; minimum text 6.64:1, focus/control 3.67:1. | firefox FAIL - browserContext.newPage: Target crashed
+T-10 FAIL chromium PASS - Blocked, malformed and missing-key responses preserved English and recovered on retry; no-script navigation and copy passed. | firefox FAIL - browserContext.newPage: Target crashed
+T-11 FAIL chromium PASS - Only 5 local GETs. Zero forms, fields, frames, cookies, storage entries and service workers. Targeted credential/ID scan was clear. | firefox FAIL - browserContext.newPage: Target crashed
+T-13 FAIL chromium PASS - 25,261 bytes across /, /styles.css, /site.js, /favicon.png; packaged favicon adds at most 220 bytes if fetched outside page events. | firefox FAIL - browserContext.newPage: Target crashed
+T-16 FAIL chromium PASS - 15 width/locale combinations passed at 320, 375, 768, 1024, 1440 px. | firefox FAIL - browserContext.newPage: Target crashed
+T-17 FAIL chromium PASS - Hero animation and link transition were disabled after applying prefers-reduced-motion; switching remained operable. | firefox FAIL - browserContext.newPage: Target crashed
+T-18 FAIL chromium PASS - Two normal sessions had zero warnings, console errors, page errors, failed requests or 4xx/5xx responses. This was a local browser check. | firefox FAIL - browserContext.newPage: Target crashed
+T-19 FAIL chromium PASS - Exact email and HTTPS profile links plus privacy copy verified in all locales. Mail-client draft is T-07. | firefox FAIL - browserContext.newPage: Target crashed
+T-20 FAIL chromium PASS - The single-word Russian label stayed on one line at both widths. | firefox FAIL - browserContext.newPage: Target crashed
+T-21 FAIL chromium PASS - 63 identical non-empty keys per locale; all rendered bindings matched and no U+FFFD was detected. | firefox FAIL - browserContext.newPage: Target crashed
+T-22 FAIL chromium PASS - README command and five separate HTTP 200 resources verified on the candidate; no release tag was used. | firefox FAIL - browserContext.newPage: Target crashed
+T-23 FAIL chromium PASS - Six full-page screenshots captured, with all 8 sections for each locale at 375 and 1440 px. | firefox FAIL - browserContext.newPage: Target crashed
+T-24 FAIL chromium PASS - Russian won the overlapping KK→RU switch; exactly one catalog request. | firefox FAIL - browserContext.newPage: Target crashed
+T-26 OBSERVED, external and ungraded — page.waitForResponse: Timeout 15000ms exceeded while waiting for event "response"
+0/20 local regression cases passed. 1 external case observed without grading.

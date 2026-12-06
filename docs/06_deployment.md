@@ -6,7 +6,7 @@ The portfolio is reachable on InfinityFree over HTTPS. Its document root is `htd
 
 ## Public URL
 
-The student verified the public address in Chrome on 2026-12-06. Browser HTTPS verification passed. The hosted files differ from the current release candidate. [Public portfolio](https://imnotakomkommer.gamer.free/)
+The student verified the public address in Chrome on 2026-12-06. Browser HTTPS verification passed. The Phase 8 browser probe confirmed the hosted files still differ from the current release candidate. [Public portfolio](https://imnotakomkommer.gamer.free/)
 
 ## Release tag
 
@@ -15,6 +15,12 @@ The `v1.0` release tag and fresh tagged checkout check are pending.
 ## Launch date
 
 The final release date is pending. The student verified the existing hosted site on 2026-12-06.
+
+## Final candidate upload
+
+Upload the five files listed in the Phase 8 manifest directly to InfinityFree `htdocs` using File Manager. Keep the documentation, evidence, local references and submission metadata outside the web root. The manifest lists the exact byte length and SHA-256 of the tested local files. [Deployment manifest](evidence/phase8/deployment-manifest.json)
+
+After upload, rerun the [browser parity probe](evidence/deployment/check-parity.cjs) with certificate validation enabled in Chromium and Firefox. Compare all five hashes to the manifest, then run the full T-12 matrix on the matching hosted release. [Reproduction commands](evidence/phase8/README.md)
 
 ## Screenshots
 
@@ -37,10 +43,12 @@ The screenshots cover the security and certificate views. The functional checks 
 
 A separate read-only Playwright probe ran on 2026-12-06 with certificate checking enabled. Chromium 158.0.8127.108 and Firefox 159.0 loaded the hosted page at `/?i=1`. Both received HTTP 200 for the page, stylesheet, script, language catalog and favicon. The four text responses matched the Phase 6 commit `9d7b10c` byte for byte. The favicon differed from that commit. All five SHA-256 comparisons against the Phase 7B candidate differed in both browsers. [Probe script](evidence/deployment/check-parity.cjs) · [Probe results](evidence/deployment/hosted-parity-probe.json)
 
+The Phase 8 repeat used the same browsers with certificate checking enabled. Both reached the domain and received HTTP 200 for all five files. Each returned the same hosted hashes as the earlier probe. All five differ from the Phase 8 upload manifest, so the parity check T-81 failed. [Phase 8 browser parity](evidence/phase8/hosted-parity-probe.json)
+
 ### Command-line preflight history
 
 - `Resolve-DnsName -Name 'imnotakomkommer.gamer.free' -DnsOnly -NoHostsFile` returned one A record, `185.27.134.143`, from the local resolver. This is a local DNS observation.
-- `curl.exe --head --silent --show-error --max-time 12 https://imnotakomkommer.gamer.free/` failed with error 56 and `schannel: server closed abruptly (missing close_notify)`. The earlier GET probe with its response body discarded also ended with error 56 and reported HTTP code `000`. The exact cause of the curl failure remains unconfirmed. The browser checks above succeeded independently.
+- The student reported three `curl.exe` diagnostics on HTTPS, a HEAD request, a GET with verbose logging and a GET restricted to TLS 1.2. DNS resolution, TCP connection, initial TLS negotiation and HTTP request transmission succeeded. All three attempts ended with Schannel error 56 and `missing close_notify`. The earlier GET probe with its response body discarded also ended with error 56 and reported HTTP code `000`. The exact cause of the curl failure remains unconfirmed. Browser HTTPS and the five HTTP 200 responses were verified independently. [Student diagnostic report](../ai/exchange-09.md#exact-prompt)
 
 ## Hosting limitations
 

@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-06",
+  "url": "https://imnotakomkommer.gamer.free/",
+  "local": {
+    "index.html": "276505fddfb233b0942e321bdf01863eb92f72e7061b01d1bda6556ed7b50306",
+    "styles.css": "a2d3e6fa4bfd688070a802dc827c17f73a5b01f03714d0a2ae1babf740d26b8f",
+    "site.js": "5d7cee0558ffa528b4325d29a77f4d6ea83eb5a7bb61283cc5740d3ee71b8b43",
+    "translations.json": "020c490b368c99b47ceeb7b6749633628387047dd39b8558cc0289358b2650c5",
+    "favicon.png": "21d77bd3f4cf941a0bb0f3fe487bffc6f79b7897e0d7b5ee2ed1417f48887d69"
+  },
+  "engines": [
+    {
+      "engine": "chromium",
+      "version": "158.0.8127.108",
+      "status": 200,
+      "url": "https://imnotakomkommer.gamer.free/?i=1",
+      "candidateMatches": false,
+      "files": [
+        {
+          "file": "index.html",
+          "status": 200,
+          "sha256": "ff35a467d752894a10108288c4cd123e3c913993aa6187a9e5929cc4d2174e89",
+          "bytes": 10776,
+          "contentType": "text/html; charset=UTF-8",
+          "matches": false
+        },
+        {
+          "file": "styles.css",
+          "status": 200,
+          "sha256": "aeaf978d6c0a04fec5e6be77a2bcef95f9f8445f8ad25e45cd894489fe2a8fbb",
+          "bytes": 10939,
+          "contentType": "text/css",
+          "matches": false
+        },
+        {
+          "file": "site.js",
+          "status": 200,
+          "sha256": "5cb5462b0a47d41d6d2f4484f709ae509e910dab7e6fea0156644464ad5db60e",
+          "bytes": 2685,
+          "contentType": "application/javascript",
+          "matches": false
+        },
+        {
+          "file": "translations.json",
+          "status": 200,
+          "sha256": "b5e6da4f6e493265284aabd62b1cf6dd7c3a2879a18ae47bb0925e11cd648bf0",
+          "bytes": 15239,
+          "contentType": "application/json",
+          "matches": false
+        },
+        {
+          "file": "favicon.png",
+          "status": 200,
+          "sha256": "bdbb28e70290b2305cfa475193342145ddeb57375b997f24f14e22d254961cf4",
+          "bytes": 304,
+          "contentType": "image/png",
+          "matches": false
+        }
+      ],
+      "failed": []
+    },
+    {
+      "engine": "firefox",
+      "version": "159.0",
+      "status": 200,
+      "url": "https://imnotakomkommer.gamer.free/?i=1",
+      "candidateMatches": false,
+      "files": [
+        {
+          "file": "index.html",
+          "status": 200,
+          "sha256": "ff35a467d752894a10108288c4cd123e3c913993aa6187a9e5929cc4d2174e89",
+          "bytes": 10776,
+          "contentType": "text/html; charset=UTF-8",
+          "matches": false
+        },
+        {
+          "file": "styles.css",
+          "status": 200,
+          "sha256": "aeaf978d6c0a04fec5e6be77a2bcef95f9f8445f8ad25e45cd894489fe2a8fbb",
+          "bytes": 10939,
+          "contentType": "text/css",
+          "matches": false
+        },
+        {
+          "file": "site.js",
+          "status": 200,
+          "sha256": "5cb5462b0a47d41d6d2f4484f709ae509e910dab7e6fea0156644464ad5db60e",
+          "bytes": 2685,
+          "contentType": "application/javascript",
+          "matches": false
+        },
+        {
+          "file": "translations.json",
+          "status": 200,
+          "sha256": "b5e6da4f6e493265284aabd62b1cf6dd7c3a2879a18ae47bb0925e11cd648bf0",
+          "bytes": 15239,
+          "contentType": "application/json",
+          "matches": false
+        },
+        {
+          "file": "favicon.png",
+          "status": 200,
+          "sha256": "bdbb28e70290b2305cfa475193342145ddeb57375b997f24f14e22d254961cf4",
+          "bytes": 304,
+          "contentType": "image/png",
+          "matches": false
+        }
+      ],
+      "failed": []
+    }
+  ]
+}

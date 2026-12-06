@@ -1,5 +1,31 @@
 # Testing, security and quality
 
+## Phase 8 release candidate
+
+The final local run on 2026-12-06 used Playwright 1.65.2, Chromium 158.0.8127.108 and Firefox 159.0 over loopback HTTP. The first sandboxed attempt hit Firefox tab crashes before Firefox could exercise the site. The repeat with browser access outside the sandbox completed in both engines. [Run commands and logs](evidence/phase8/README.md)
+
+- All 20 existing local regression cases passed. The suite verified all section markers and language IDs, English initial load and reload, all locale transitions, the 63 bound strings per locale, metadata, accessible names, privacy text and exact contact destinations. It covered keyboard operation, visible focus, measured contrast, reduced motion, fallback and recovery, and the absence of unexpected console or network errors in routine sessions. The GitHub profile returned HTTP 200 as an ungraded external observation. [Regression results](evidence/phase8/regression/results.json)
+- The responsive sweep passed all 6,726 browser, language and viewport combinations. Every integer width from 320 through 1440 px had intact navigation labels and no horizontal overflow. Four requests stalled at headers or body and aborted after 7,997–8,005 ms. All four retries and four overlapping-selection or cancellation checks passed, preserving the visible locale while waiting. [Targeted results](evidence/phase8/targeted/results.json)
+- The source audit verified the five-file bundle, relative assets, exact markers, approved contacts, unchanged styling and absence of student ID and recognized credential patterns. Five catalog strings changed under student approval and the Kazakh Deadlock title already matched. T-25 records that student approval. The catalog is the only changed file in `src/`. [Source audit and manifest](evidence/phase8/README.md#source-audit-and-manifest)
+- T-81 recorded a hosted parity **FAIL**. Chromium and Firefox received HTTP 200 for all five files with certificate validation enabled. Every hosted hash differed from the local candidate. Browser HTTPS remains verified and T-12 remains pending. [Hosted parity](evidence/phase8/hosted-parity-probe.json)
+
+The [test register](tests.csv) preserves all 52 prior rows, including the original T-20 failure and the Phase 7B hosted parity result. Phase 8 appends 25 executed rows with 24 PASS results and one hosted parity FAIL. T-25 records student approval, T-58 through T-77 record the existing local suite, and T-78 through T-80 record the targeted retests. All 12 acceptance criteria retain executed mappings. [Pending manual and hosted tests](#remaining-tests)
+
+| Acceptance criterion | Phase 8 observations |
+| --- | --- |
+| AC-01 Language and metadata | T-25, T-58, T-59, T-60, T-74 PASS |
+| AC-02 Introduction and education | T-61 PASS |
+| AC-03 Learning and interests | T-62 PASS |
+| AC-04 Projects and plans | T-63 PASS |
+| AC-05 Contact and privacy statement | T-72 PASS for destinations and text. T-07 pending for the final deployed flow. |
+| AC-06 Navigation and responsiveness | T-64, T-69, T-73, T-76, T-78 PASS. Independent T-15 pending. |
+| AC-07 Accessibility | T-65 and T-70 PASS |
+| AC-08 Failure handling | T-66, T-77, T-79, T-80 PASS |
+| AC-09 Privacy | T-67 PASS |
+| AC-10 Hosted browser compatibility | T-71 PASS locally. Previously observed browser HTTPS PASS. T-81 parity FAIL. Full T-12 pending. |
+| AC-11 Cold-load size | T-68 PASS at 25,261 bytes in both engines |
+| AC-12 Source and preview | T-75 PASS locally. Tagged T-14 pending. |
+
 ## Phase 7B review corrections
 
 On 2026-12-06, the Phase 7B candidate ran over loopback HTTP with Playwright 1.65.2, Chromium 158.0.8127.108 and Firefox 159.0. [Commands and artifacts](evidence/phase7b/README.md)
@@ -31,7 +57,7 @@ Ran on 2026-12-06 from base commit `2974def54fc245b97744134347d3d381465d3228` ov
 | Header, palette and grading markers | The before and after probes each measured 30 browser, width and locale combinations. The corrected header used one name line at 768, 1024 and 1440 px in both engines. No horizontal overflow occurred at any checked width. The square icon, palette and exact grading markers were preserved. |
 | D-01 and keyboard | All 12 existing mobile configurations and both synthetic wide-label checks passed. The Russian Privacy link stayed intact, and the same run verified visible focus and keyboard activation. |
 | Language error handling | The catch now covers fetch, JSON parsing and validation. The existing failure, retry, no-JavaScript and overlapping-selection cases passed in both engines. DOM updates still use validated text values. |
-| Catalog audit | English, Kazakh and Russian each had 62 expected nonempty strings with no duplicate keys. Repeated strings such as a navigation label and its destination heading keep separate keys because their contexts can differ. The Phase 6 proposal is still pending approval. |
+| Catalog audit | English, Kazakh and Russian each had 62 expected nonempty strings with no duplicate keys. Repeated strings such as a navigation label and its destination heading keep separate keys because their contexts can differ. The wording proposal awaited student approval at the time. |
 | Full regression | All 20 local cases passed in Chromium 158.0.8127.108 and Firefox 159.0. The GitHub navigation was executed as an ungraded external observation. Cold load measured 24,620 bytes in both browsers. |
 
 At the end of Phase 6, hosted HTTPS, the tagged release, the independent-user session, the native email draft and student approval of wording were pending. The [deployment preflight history](06_deployment.md#command-line-preflight-history) records local DNS resolution and the failed curl probe. The [hosted verification](#hosted-verification-on-2026-12-06) records later observations.
@@ -101,7 +127,7 @@ The [reproduction guide](evidence/phase4/README.md) records the install and test
 
 ### Translation review
 
-Compared the English, Russian and Kazakh strings with the student-supplied Phase 3B facts and [content inventory](02_content_privacy.md). The three versions describe the two completed courses separately from learning topics, retain the four ongoing project statuses and express the future plan as an intention. No missing keys, obsolete entries, unsupported completion claims or untranslated sentences were found in the reviewed copy. Proper names and technology names remain as supplied. The terminology choices below are pending student review.
+Compared the English, Russian and Kazakh strings with the student-supplied Phase 3B facts and [content inventory](02_content_privacy.md). The three versions describe the two completed courses separately from learning topics, retain the four ongoing project statuses and express the future plan as an intention. No missing keys, obsolete entries, unsupported completion claims or untranslated sentences were found in the reviewed copy. Proper names and technology names remain as supplied. The table records the questions from Phase 4. T-25 records their resolution in Phase 8. [Approved terminology](02_content_privacy.md#student-approved-terminology)
 
 | Locale and catalog key | Student verification |
 | --- | --- |
@@ -122,7 +148,6 @@ The local application made only same-origin GET requests before an intentional G
 | T-12 | Browser HTTPS passed. After the final candidate is hosted, verify exact source parity and check both engines at desktop and mobile widths across all locales, glyphs, anchors, assets, contact links and mixed content. | Final file hashes, dated hosted run and browser evidence |
 | T-14 | Start the portfolio from a fresh checkout of the submitted tag using the README command. | Tag and full commit SHA, commands and outcome |
 | T-15 | Ask a separate participant to complete the [independent user checklist](evidence/phase4/independent-user-checklist.md). | Dated, anonymous observations |
-| T-25 | Review terminology and publication wording with the student. | Confirmed wording or corrections |
 
 ## Initial prototype smoke checks
 

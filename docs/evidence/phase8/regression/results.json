@@ -1,0 +1,488 @@
+{
+  "environment": {
+    "date": "2026-12-06",
+    "mode": "regression",
+    "base": "http://127.0.0.1:8000/",
+    "node": "v24.13.1",
+    "platform": "win32",
+    "playwright": "1.65.2",
+    "commit": "e1717f14fcbc6497336c0c61fb93a2f2757b6b44",
+    "browsers": {
+      "chromium": "158.0.8127.108",
+      "firefox": "159.0"
+    },
+    "fileHashes": {
+      "src/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "src/favicon.png": "21d77bd3f4cf941a0bb0f3fe487bffc6f79b7897e0d7b5ee2ed1417f48887d69",
+      "src/index.html": "276505fddfb233b0942e321bdf01863eb92f72e7061b01d1bda6556ed7b50306",
+      "src/site.js": "5d7cee0558ffa528b4325d29a77f4d6ea83eb5a7bb61283cc5740d3ee71b8b43",
+      "src/styles.css": "a2d3e6fa4bfd688070a802dc827c17f73a5b01f03714d0a2ae1babf740d26b8f",
+      "src/translations.json": "020c490b368c99b47ceeb7b6749633628387047dd39b8558cc0289358b2650c5",
+      "docs/requirements.csv": "d86926994c332b119b38e0bda6d045cd08651b308503dcad55835d4b620dfc10",
+      "docs/evidence/initial-prompt.md": "37b93a38b3af4a4c1eaac3ce4cd5ff26b5bff2cd931438106b293338d59ed110",
+      "docs/08_checkpoints.md": "5de2c5a6258ee6ae28238db8837891339c94f373c3a792c6e8bba3194a9455e1",
+      "docs/evidence/first-output/favicon.png": "5ee83ccb405b47a4b4fae122dbeb67b2b56553e03fa29cafc314ac3843c69dc9",
+      "docs/evidence/first-output/index.html": "4b5eb886c31e92e92ea00f59053b838a2308ada257067028833582dee1edbd5e",
+      "docs/evidence/first-output/site.js": "517e7bd161ae6acc60fc47fefafd1d5620ecb81a0f6cfbd47d15e55417d8c483",
+      "docs/evidence/first-output/styles.css": "8e85417b05ee6b2eceab0671cae457bc935b9e42d914d8cf0708a994f498f6eb",
+      "docs/evidence/first-output/translations.json": "435969f4230d0eb4cdf409f1c8abac5514055d7dd5fefafd613ce936931e4f18",
+      "ai/exchange-01.md": "cec5b71577dbc23c1e50033723d75e9eb2f778c4739b3ecfa2f80bab49ab03ef",
+      "ai/exchange-02.md": "7265572b50a6c12043a2025a869655dc3c0bc9f7c8007f3f9efcb0cfbba6cb67",
+      "ai/exchange-03.md": "1e2cde10304e2f87ae6cb6814418e48832f75bc9a65fe161f992ae62d37a01b1",
+      "ai/exchange-04.md": "437be273cfadeb5eca9c23f077a952ee879b28603748f954c39a82daf06100d4",
+      "docs/evidence/phase4/run-2026-12-06/results.json": "4fbf15b613534b436f68e8d0eae2246bcec337c5a56ea932167ae4f4ef6fc0f8",
+      "docs/evidence/phase4/run-2026-12-06/screenshots/failure-T-20-chromium-ru-label-320.png": "7405a1c568cc3797ad48eebd585f8771223f63221ea1f03a4dd26ed5e81f70df",
+      "docs/evidence/phase4/run-2026-12-06/screenshots/failure-T-20-firefox-ru-label-320.png": "444363b0be2afae2795041bc94b0bb31c5ae661d86c494fa318dcd5b3adbd1d8"
+    }
+  },
+  "measurements": [],
+  "caseResults": [
+    {
+      "test_id": "T-01",
+      "ac_id": "AC-01",
+      "category": "language",
+      "steps": "At 1440 px open #projects and select Kazakh with Enter.",
+      "expected": "Kazakh copy and metadata, lang=kk, one pressed button, same fragment and focus.",
+      "result": "PASS",
+      "actual": "chromium PASS - kk at 1440 px retained #projects and button focus; copy, label, title and description matched. | firefox PASS - kk at 1440 px retained #projects and button focus; copy, label, title and description matched.",
+      "outcomes": [
+        {
+          "engine": "chromium",
+          "result": "PASS",
+          "observation": "kk at 1440 px retained #projects and button focus; copy, label, title and description matched."
+        },
+        {
+          "engine": "firefox",
+          "result": "PASS",
+          "observation": "kk at 1440 px retained #projects and button focus; copy, label, title and description matched."
+        }
+      ],
+      "date": "2026-12-06"
+    },
+    {
+      "test_id": "T-02",
+      "ac_id": "AC-01",
+      "category": "language",
+      "steps": "At 375 px open #projects and select Russian with Enter.",
+      "expected": "Russian copy and metadata, lang=ru, one pressed button, same fragment and focus.",
+      "result": "PASS",
+      "actual": "chromium PASS - ru at 375 px retained #projects and button focus; copy, label, title and description matched. | firefox PASS - ru at 375 px retained #projects and button focus; copy, label, title and description matched.",
+      "outcomes": [
+        {
+          "engine": "chromium",
+          "result": "PASS",
+          "observation": "ru at 375 px retained #projects and button focus; copy, label, title and description matched."
+        },
+        {
+          "engine": "firefox",
+          "result": "PASS",
+          "observation": "ru at 375 px retained #projects and button focus; copy, label, title and description matched."
+        }
+      ],
+      "date": "2026-12-06"
+    },
+    {
+      "test_id": "T-03",
+      "ac_id": "AC-01",
+      "category": "language",
+      "steps": "At 375 and 1440 px cycle Kazakh, Russian and English using pointer input, then reload.",
+      "expected": "Each locale updates all rendered bindings and metadata, and reload returns to English.",
+      "result": "PASS",
+      "actual": "chromium PASS - Both widths passed full locale cycles and English reload with no stale bindings. | firefox PASS - Both widths passed full locale cycles and English reload with no stale bindings.",
+      "outcomes": [
+        {
+          "engine": "chromium",
+          "result": "PASS",
+          "observation": "Both widths passed full locale cycles and English reload with no stale bindings."
+        },
+        {
+          "engine": "firefox",
+          "result": "PASS",
+          "observation": "Both widths passed full locale cycles and English reload with no stale bindings."
+        }
+      ],
+      "date": "2026-12-06"
+    },
+    {
+      "test_id": "T-04",
+      "ac_id": "AC-02",
+      "category": "content",
+      "steps": "Read introduction and education in EN, RU and KK; compare school, program, and both confirmed courses.",
+      "expected": "The name and education facts agree with the student inventory in all locales.",
+      "result": "PASS",
+      "actual": "chromium PASS - Approved name, university, program, previous school and two completed courses were present in all locales. | firefox PASS - Approved name, university, program, previous school and two completed courses were present in all locales.",
+      "outcomes": [
+        {
+          "engine": "chromium",
+          "result": "PASS",
+          "observation": "Approved name, university, program, previous school and two completed courses were present in all locales."
+        },
+        {
+          "engine": "firefox",
+          "result": "PASS",
+          "observation": "Approved name, university, program, previous school and two completed courses were present in all locales."
+        }
+      ],
+      "date": "2026-12-06"
+    },
+    {
+      "test_id": "T-05",
+      "ac_id": "AC-03",
+      "category": "content",
+      "steps": "Compare academic and independent topic lists, descriptions, interests and tools in all three locales.",
+      "expected": "Two academic topics, three independent topics, four approved interests and four confirmed tools.",
+      "result": "PASS",
+      "actual": "chromium PASS - Five described topics in the correct groups, four interests and four tools matched the approved content. | firefox PASS - Five described topics in the correct groups, four interests and four tools matched the approved content.",
+      "outcomes": [
+        {
+          "engine": "chromium",
+          "result": "PASS",
+          "observation": "Five described topics in the correct groups, four interests and four tools matched the approved content."
+        },
+        {
+          "engine": "firefox",
+          "result": "PASS",
+          "observation": "Five described topics in the correct groups, four interests and four tools matched the approved content."
+        }
+      ],
+      "date": "2026-12-06"
+    },
+    {
+      "test_id": "T-06",
+      "ac_id": "AC-04",
+      "category": "content",
+      "steps": "Read each project, its status and future plans in all locales; count public project links.",
+      "expected": "Four approved descriptions marked ongoing, no unapproved links and a localized future intention.",
+      "result": "PASS",
+      "actual": "chromium PASS - Four ongoing descriptions and the confirmed future plan rendered in all locales; there were no project links. | firefox PASS - Four ongoing descriptions and the confirmed future plan rendered in all locales; there were no project links.",
+      "outcomes": [
+        {
+          "engine": "chromium",
+          "result": "PASS",
+          "observation": "Four ongoing descriptions and the confirmed future plan rendered in all locales; there were no project links."
+        },
+        {
+          "engine": "firefox",
+          "result": "PASS",
+          "observation": "Four ongoing descriptions and the confirmed future plan rendered in all locales; there were no project links."
+        }
+      ],
+      "date": "2026-12-06"
+    },
+    {
+      "test_id": "T-08",
+      "ac_id": "AC-06",
+      "category": "navigation",
+      "steps": "At 375 and 1440 px activate the eight navigation anchors with Enter and pointer in every locale.",
+      "expected": "Every anchor targets the correct section and viewport has no horizontal overflow.",
+      "result": "PASS",
+      "actual": "chromium PASS - 96/96 anchor activations reached the intended section with no horizontal overflow at either width. | firefox PASS - 96/96 anchor activations reached the intended section with no horizontal overflow at either width.",
+      "outcomes": [
+        {
+          "engine": "chromium",
+          "result": "PASS",
+          "observation": "96/96 anchor activations reached the intended section with no horizontal overflow at either width."
+        },
+        {
+          "engine": "firefox",
+          "result": "PASS",
+          "observation": "96/96 anchor activations reached the intended section with no horizontal overflow at either width."
+        }
+      ],
+      "date": "2026-12-06"
+    },
+    {
+      "test_id": "T-09",
+      "ac_id": "AC-07",
+      "category": "accessibility",
+      "steps": "Inspect landmarks, heading levels, images, metadata and measured contrast; Tab to skip link and language control.",
+      "expected": "Semantic structure, visible focus and skip link work, with text contrast ≥4.5:1 and tested control/focus contrast ≥3:1.",
+      "result": "PASS",
+      "actual": "chromium PASS - Semantic structure, keyboard skip and button outline passed; minimum text 6.64:1, focus/control 3.67:1. | firefox PASS - Semantic structure, keyboard skip and button outline passed; minimum text 6.64:1, focus/control 3.67:1.",
+      "outcomes": [
+        {
+          "engine": "chromium",
+          "result": "PASS",
+          "observation": "Semantic structure, keyboard skip and button outline passed; minimum text 6.64:1, focus/control 3.67:1."
+        },
+        {
+          "engine": "firefox",
+          "result": "PASS",
+          "observation": "Semantic structure, keyboard skip and button outline passed; minimum text 6.64:1, focus/control 3.67:1."
+        }
+      ],
+      "date": "2026-12-06"
+    },
+    {
+      "test_id": "T-10",
+      "ac_id": "AC-08",
+      "category": "resilience",
+      "steps": "Simulate a blocked request, malformed JSON, missing translation key and disabled JavaScript in fresh browser contexts.",
+      "expected": "The original copy remains complete, a localized error appears when scripts are enabled, retry succeeds and no-script content remains usable.",
+      "result": "PASS",
+      "actual": "chromium PASS - Blocked, malformed and missing-key responses preserved English and recovered on retry; no-script navigation and copy passed. | firefox PASS - Blocked, malformed and missing-key responses preserved English and recovered on retry; no-script navigation and copy passed.",
+      "outcomes": [
+        {
+          "engine": "chromium",
+          "result": "PASS",
+          "observation": "Blocked, malformed and missing-key responses preserved English and recovered on retry; no-script navigation and copy passed."
+        },
+        {
+          "engine": "firefox",
+          "result": "PASS",
+          "observation": "Blocked, malformed and missing-key responses preserved English and recovered on retry; no-script navigation and copy passed."
+        }
+      ],
+      "date": "2026-12-06"
+    },
+    {
+      "test_id": "T-11",
+      "ac_id": "AC-09",
+      "category": "privacy",
+      "steps": "Inspect deployable source, outbound requests, cookie jar and browser storage after visiting and switching languages.",
+      "expected": "Only approved local content resources load; no forms, auth, tracking, cookies, storage or private identifiers.",
+      "result": "PASS",
+      "actual": "chromium PASS - Only 5 local GETs. Zero forms, fields, frames, cookies, storage entries and service workers. Targeted credential/ID scan was clear. | firefox PASS - Only 5 local GETs. Zero forms, fields, frames, cookies, storage entries and service workers. Targeted credential/ID scan was clear.",
+      "outcomes": [
+        {
+          "engine": "chromium",
+          "result": "PASS",
+          "observation": "Only 5 local GETs. Zero forms, fields, frames, cookies, storage entries and service workers. Targeted credential/ID scan was clear."
+        },
+        {
+          "engine": "firefox",
+          "result": "PASS",
+          "observation": "Only 5 local GETs. Zero forms, fields, frames, cookies, storage entries and service workers. Targeted credential/ID scan was clear."
+        }
+      ],
+      "date": "2026-12-06"
+    },
+    {
+      "test_id": "T-13",
+      "ac_id": "AC-11",
+      "category": "performance",
+      "steps": "In a fresh browser context read cold-load network responses and sum their on-disk uncompressed sizes.",
+      "expected": "Initial candidate resources total under 500,000 bytes; any translations loaded on first render count.",
+      "result": "PASS",
+      "actual": "chromium PASS - 25,261 bytes across /, /styles.css, /site.js, /favicon.png; packaged favicon adds at most 220 bytes if fetched outside page events. | firefox PASS - 25,261 bytes across /, /styles.css, /site.js, /favicon.png; packaged favicon adds at most 220 bytes if fetched outside page events.",
+      "outcomes": [
+        {
+          "engine": "chromium",
+          "result": "PASS",
+          "observation": "25,261 bytes across /, /styles.css, /site.js, /favicon.png; packaged favicon adds at most 220 bytes if fetched outside page events."
+        },
+        {
+          "engine": "firefox",
+          "result": "PASS",
+          "observation": "25,261 bytes across /, /styles.css, /site.js, /favicon.png; packaged favicon adds at most 220 bytes if fetched outside page events."
+        }
+      ],
+      "date": "2026-12-06"
+    },
+    {
+      "test_id": "T-16",
+      "ac_id": "AC-06",
+      "category": "responsive",
+      "steps": "Measure page width and text rectangles at 320, 375, 768, 1024 and 1440 px for all three languages.",
+      "expected": "Exact requested width, zero horizontal overflow, no essential text rectangles outside viewport and three visible language controls.",
+      "result": "PASS",
+      "actual": "chromium PASS - 15 width/locale combinations passed at 320, 375, 768, 1024, 1440 px. | firefox PASS - 15 width/locale combinations passed at 320, 375, 768, 1024, 1440 px.",
+      "outcomes": [
+        {
+          "engine": "chromium",
+          "result": "PASS",
+          "observation": "15 width/locale combinations passed at 320, 375, 768, 1024, 1440 px."
+        },
+        {
+          "engine": "firefox",
+          "result": "PASS",
+          "observation": "15 width/locale combinations passed at 320, 375, 768, 1024, 1440 px."
+        }
+      ],
+      "date": "2026-12-06"
+    },
+    {
+      "test_id": "T-17",
+      "ac_id": "AC-07",
+      "category": "accessibility",
+      "steps": "Compare computed hero animation and contact transition with normal and reduced motion preferences.",
+      "expected": "Animation is present in normal mode and disabled in reduced mode; interactive controls remain available.",
+      "result": "PASS",
+      "actual": "chromium PASS - Hero animation and link transition were disabled after applying prefers-reduced-motion; switching remained operable. | firefox PASS - Hero animation and link transition were disabled after applying prefers-reduced-motion; switching remained operable.",
+      "outcomes": [
+        {
+          "engine": "chromium",
+          "result": "PASS",
+          "observation": "Hero animation and link transition were disabled after applying prefers-reduced-motion; switching remained operable."
+        },
+        {
+          "engine": "firefox",
+          "result": "PASS",
+          "observation": "Hero animation and link transition were disabled after applying prefers-reduced-motion; switching remained operable."
+        }
+      ],
+      "date": "2026-12-06"
+    },
+    {
+      "test_id": "T-18",
+      "ac_id": "AC-10",
+      "category": "compatibility-local",
+      "steps": "At 375 and 1440 px, load the local site, switch all languages, inspect browser console, network and errors.",
+      "expected": "Both engines run the local portfolio without missing resources, failed requests, runtime errors or unexpected console warnings.",
+      "result": "PASS",
+      "actual": "chromium PASS - Two normal sessions had zero warnings, console errors, page errors, failed requests or 4xx/5xx responses. This was a local browser check. | firefox PASS - Two normal sessions had zero warnings, console errors, page errors, failed requests or 4xx/5xx responses. This was a local browser check.",
+      "outcomes": [
+        {
+          "engine": "chromium",
+          "result": "PASS",
+          "observation": "Two normal sessions had zero warnings, console errors, page errors, failed requests or 4xx/5xx responses. This was a local browser check."
+        },
+        {
+          "engine": "firefox",
+          "result": "PASS",
+          "observation": "Two normal sessions had zero warnings, console errors, page errors, failed requests or 4xx/5xx responses. This was a local browser check."
+        }
+      ],
+      "date": "2026-12-06"
+    },
+    {
+      "test_id": "T-19",
+      "ac_id": "AC-05",
+      "category": "contact-local",
+      "steps": "Inspect the two visible contact destinations and privacy text in each language.",
+      "expected": "The approved mailto and HTTPS GitHub destinations and localized privacy statement are present.",
+      "result": "PASS",
+      "actual": "chromium PASS - Exact email and HTTPS profile links plus privacy copy verified in all locales. Mail-client draft is T-07. | firefox PASS - Exact email and HTTPS profile links plus privacy copy verified in all locales. Mail-client draft is T-07.",
+      "outcomes": [
+        {
+          "engine": "chromium",
+          "result": "PASS",
+          "observation": "Exact email and HTTPS profile links plus privacy copy verified in all locales. Mail-client draft is T-07."
+        },
+        {
+          "engine": "firefox",
+          "result": "PASS",
+          "observation": "Exact email and HTTPS profile links plus privacy copy verified in all locales. Mail-client draft is T-07."
+        }
+      ],
+      "date": "2026-12-06"
+    },
+    {
+      "test_id": "T-20",
+      "ac_id": "AC-06",
+      "category": "readability",
+      "steps": "At 320 px and 375 px inspect line boxes for the single-word Russian Privacy navigation label.",
+      "expected": "The single word Конфиденциальность remains intact on one line.",
+      "result": "PASS",
+      "actual": "chromium PASS - The single-word Russian label stayed on one line at both widths. | firefox PASS - The single-word Russian label stayed on one line at both widths.",
+      "outcomes": [
+        {
+          "engine": "chromium",
+          "result": "PASS",
+          "observation": "The single-word Russian label stayed on one line at both widths."
+        },
+        {
+          "engine": "firefox",
+          "result": "PASS",
+          "observation": "The single-word Russian label stayed on one line at both widths."
+        }
+      ],
+      "date": "2026-12-06"
+    },
+    {
+      "test_id": "T-21",
+      "ac_id": "AC-01",
+      "category": "translation",
+      "steps": "Compare required DOM bindings and metadata keys against all three catalog dictionaries and verify their rendered text.",
+      "expected": "Identical non-empty keys, exact English fallback and active locale bindings, with no replacement glyphs.",
+      "result": "PASS",
+      "actual": "chromium PASS - 63 identical non-empty keys per locale; all rendered bindings matched and no U+FFFD was detected. | firefox PASS - 63 identical non-empty keys per locale; all rendered bindings matched and no U+FFFD was detected.",
+      "outcomes": [
+        {
+          "engine": "chromium",
+          "result": "PASS",
+          "observation": "63 identical non-empty keys per locale; all rendered bindings matched and no U+FFFD was detected."
+        },
+        {
+          "engine": "firefox",
+          "result": "PASS",
+          "observation": "63 identical non-empty keys per locale; all rendered bindings matched and no U+FFFD was detected."
+        }
+      ],
+      "date": "2026-12-06"
+    },
+    {
+      "test_id": "T-22",
+      "ac_id": "AC-12",
+      "category": "packaging-local",
+      "steps": "Follow the README preview command on the candidate and request all five deployable files.",
+      "expected": "Local preview opens, repo instructions match, and HTML, CSS, JS, JSON and PNG are served separately.",
+      "result": "PASS",
+      "actual": "chromium PASS - README command and five separate HTTP 200 resources verified on the candidate; no release tag was used. | firefox PASS - README command and five separate HTTP 200 resources verified on the candidate; no release tag was used.",
+      "outcomes": [
+        {
+          "engine": "chromium",
+          "result": "PASS",
+          "observation": "README command and five separate HTTP 200 resources verified on the candidate; no release tag was used."
+        },
+        {
+          "engine": "firefox",
+          "result": "PASS",
+          "observation": "README command and five separate HTTP 200 resources verified on the candidate; no release tag was used."
+        }
+      ],
+      "date": "2026-12-06"
+    },
+    {
+      "test_id": "T-23",
+      "ac_id": "AC-06",
+      "category": "visual-evidence",
+      "steps": "Capture full-page snapshots of each language at 375 and 1440 px in each browser.",
+      "expected": "Every screenshot has the intended language and all eight sections visible in the page document.",
+      "result": "PASS",
+      "actual": "chromium PASS - Six full-page screenshots captured, with all 8 sections for each locale at 375 and 1440 px. | firefox PASS - Six full-page screenshots captured, with all 8 sections for each locale at 375 and 1440 px.",
+      "outcomes": [
+        {
+          "engine": "chromium",
+          "result": "PASS",
+          "observation": "Six full-page screenshots captured, with all 8 sections for each locale at 375 and 1440 px."
+        },
+        {
+          "engine": "firefox",
+          "result": "PASS",
+          "observation": "Six full-page screenshots captured, with all 8 sections for each locale at 375 and 1440 px."
+        }
+      ],
+      "date": "2026-12-06"
+    },
+    {
+      "test_id": "T-24",
+      "ac_id": "AC-08",
+      "category": "resilience",
+      "steps": "Hold the first catalog response while issuing two language selections; release it after the second selection.",
+      "expected": "The final selection wins and the catalog is requested only once.",
+      "result": "PASS",
+      "actual": "chromium PASS - Russian won the overlapping KK→RU switch; exactly one catalog request. | firefox PASS - Russian won the overlapping KK→RU switch; exactly one catalog request.",
+      "outcomes": [
+        {
+          "engine": "chromium",
+          "result": "PASS",
+          "observation": "Russian won the overlapping KK→RU switch; exactly one catalog request."
+        },
+        {
+          "engine": "firefox",
+          "result": "PASS",
+          "observation": "Russian won the overlapping KK→RU switch; exactly one catalog request."
+        }
+      ],
+      "date": "2026-12-06"
+    }
+  ],
+  "externalObservations": [
+    {
+      "test_id": "T-26",
+      "result": "OBSERVED",
+      "observation": "Followed the site link to the supplied public HTTPS GitHub profile and received HTTP 200."
+    }
+  ]
+}

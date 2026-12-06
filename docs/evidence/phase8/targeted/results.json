@@ -1,0 +1,240 @@
+{
+  "date": "2026-12-06",
+  "timeoutMs": 8000,
+  "browsers": {
+    "chromium": "158.0.8127.108",
+    "firefox": "159.0"
+  },
+  "sweeps": [
+    {
+      "browser": "chromium",
+      "locale": "en",
+      "from": 320,
+      "to": 1440,
+      "step": 1,
+      "checked": 1121,
+      "result": "PASS"
+    },
+    {
+      "browser": "chromium",
+      "locale": "ru",
+      "from": 320,
+      "to": 1440,
+      "step": 1,
+      "checked": 1121,
+      "result": "PASS"
+    },
+    {
+      "browser": "chromium",
+      "locale": "kk",
+      "from": 320,
+      "to": 1440,
+      "step": 1,
+      "checked": 1121,
+      "result": "PASS"
+    },
+    {
+      "browser": "firefox",
+      "locale": "ru",
+      "from": 320,
+      "to": 1440,
+      "step": 1,
+      "checked": 1121,
+      "result": "PASS"
+    },
+    {
+      "browser": "firefox",
+      "locale": "en",
+      "from": 320,
+      "to": 1440,
+      "step": 1,
+      "checked": 1121,
+      "result": "PASS"
+    },
+    {
+      "browser": "firefox",
+      "locale": "kk",
+      "from": 320,
+      "to": 1440,
+      "step": 1,
+      "checked": 1121,
+      "result": "PASS"
+    }
+  ],
+  "waits": [
+    {
+      "browser": "chromium",
+      "stalledAt": "body",
+      "abortAfterMs": 8005,
+      "requests": 2,
+      "initial": {
+        "lang": "en",
+        "title": "Yegor Gorokvodatskiy — Game Development and 3D Art",
+        "description": "Portfolio of Yegor Gorokvodatskiy, an Information Systems student at KBTU. Explore his ongoing work in game development, game design, and 3D art.",
+        "nav": "About",
+        "pressed": [
+          "en"
+        ],
+        "hash": "#projects"
+      },
+      "applied": {
+        "lang": "ru",
+        "title": "Yegor Gorokvodatskiy — Разработка игр и 3D-графика",
+        "description": "Портфолио Yegor Gorokvodatskiy, студента программы «Информационные системы» КБТУ. Текущие проекты по разработке игр, гейм-дизайну и 3D-графике.",
+        "nav": "Обо мне",
+        "pressed": [
+          "ru"
+        ],
+        "hash": "#projects"
+      },
+      "result": "PASS"
+    },
+    {
+      "browser": "chromium",
+      "stalledAt": "headers",
+      "abortAfterMs": 8004,
+      "requests": 2,
+      "initial": {
+        "lang": "en",
+        "title": "Yegor Gorokvodatskiy — Game Development and 3D Art",
+        "description": "Portfolio of Yegor Gorokvodatskiy, an Information Systems student at KBTU. Explore his ongoing work in game development, game design, and 3D art.",
+        "nav": "About",
+        "pressed": [
+          "en"
+        ],
+        "hash": "#projects"
+      },
+      "applied": {
+        "lang": "ru",
+        "title": "Yegor Gorokvodatskiy — Разработка игр и 3D-графика",
+        "description": "Портфолио Yegor Gorokvodatskiy, студента программы «Информационные системы» КБТУ. Текущие проекты по разработке игр, гейм-дизайну и 3D-графике.",
+        "nav": "Обо мне",
+        "pressed": [
+          "ru"
+        ],
+        "hash": "#projects"
+      },
+      "result": "PASS"
+    },
+    {
+      "browser": "firefox",
+      "stalledAt": "body",
+      "abortAfterMs": 7997,
+      "requests": 2,
+      "initial": {
+        "lang": "en",
+        "title": "Yegor Gorokvodatskiy — Game Development and 3D Art",
+        "description": "Portfolio of Yegor Gorokvodatskiy, an Information Systems student at KBTU. Explore his ongoing work in game development, game design, and 3D art.",
+        "nav": "About",
+        "pressed": [
+          "en"
+        ],
+        "hash": "#projects"
+      },
+      "applied": {
+        "lang": "ru",
+        "title": "Yegor Gorokvodatskiy — Разработка игр и 3D-графика",
+        "description": "Портфолио Yegor Gorokvodatskiy, студента программы «Информационные системы» КБТУ. Текущие проекты по разработке игр, гейм-дизайну и 3D-графике.",
+        "nav": "Обо мне",
+        "pressed": [
+          "ru"
+        ],
+        "hash": "#projects"
+      },
+      "result": "PASS"
+    },
+    {
+      "browser": "firefox",
+      "stalledAt": "headers",
+      "abortAfterMs": 7998,
+      "requests": 2,
+      "initial": {
+        "lang": "en",
+        "title": "Yegor Gorokvodatskiy — Game Development and 3D Art",
+        "description": "Portfolio of Yegor Gorokvodatskiy, an Information Systems student at KBTU. Explore his ongoing work in game development, game design, and 3D art.",
+        "nav": "About",
+        "pressed": [
+          "en"
+        ],
+        "hash": "#projects"
+      },
+      "applied": {
+        "lang": "ru",
+        "title": "Yegor Gorokvodatskiy — Разработка игр и 3D-графика",
+        "description": "Портфолио Yegor Gorokvodatskiy, студента программы «Информационные системы» КБТУ. Текущие проекты по разработке игр, гейм-дизайну и 3D-графике.",
+        "nav": "Обо мне",
+        "pressed": [
+          "ru"
+        ],
+        "hash": "#projects"
+      },
+      "result": "PASS"
+    }
+  ],
+  "conflicts": [
+    {
+      "browser": "chromium",
+      "keepCurrent": false,
+      "requests": 1,
+      "applied": {
+        "lang": "ru",
+        "title": "Yegor Gorokvodatskiy — Разработка игр и 3D-графика",
+        "description": "Портфолио Yegor Gorokvodatskiy, студента программы «Информационные системы» КБТУ. Текущие проекты по разработке игр, гейм-дизайну и 3D-графике.",
+        "nav": "Обо мне",
+        "pressed": [
+          "ru"
+        ],
+        "hash": "#projects"
+      },
+      "result": "PASS"
+    },
+    {
+      "browser": "chromium",
+      "keepCurrent": true,
+      "requests": 1,
+      "applied": {
+        "lang": "kk",
+        "title": "Yegor Gorokvodatskiy — Ойын әзірлеу және 3D графика",
+        "description": "ҚБТУ-да «Ақпараттық жүйелер» бағдарламасы бойынша оқитын Yegor Gorokvodatskiy-дің портфолиосы. Ойын әзірлеу, ойын дизайны және 3D графика бойынша қазіргі жобалары.",
+        "nav": "Мен туралы",
+        "pressed": [
+          "kk"
+        ],
+        "hash": "#projects"
+      },
+      "result": "PASS"
+    },
+    {
+      "browser": "firefox",
+      "keepCurrent": false,
+      "requests": 1,
+      "applied": {
+        "lang": "ru",
+        "title": "Yegor Gorokvodatskiy — Разработка игр и 3D-графика",
+        "description": "Портфолио Yegor Gorokvodatskiy, студента программы «Информационные системы» КБТУ. Текущие проекты по разработке игр, гейм-дизайну и 3D-графике.",
+        "nav": "Обо мне",
+        "pressed": [
+          "ru"
+        ],
+        "hash": "#projects"
+      },
+      "result": "PASS"
+    },
+    {
+      "browser": "firefox",
+      "keepCurrent": true,
+      "requests": 1,
+      "applied": {
+        "lang": "kk",
+        "title": "Yegor Gorokvodatskiy — Ойын әзірлеу және 3D графика",
+        "description": "ҚБТУ-да «Ақпараттық жүйелер» бағдарламасы бойынша оқитын Yegor Gorokvodatskiy-дің портфолиосы. Ойын әзірлеу, ойын дизайны және 3D графика бойынша қазіргі жобалары.",
+        "nav": "Мен туралы",
+        "pressed": [
+          "kk"
+        ],
+        "hash": "#projects"
+      },
+      "result": "PASS"
+    }
+  ]
+}

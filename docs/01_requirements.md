@@ -38,7 +38,7 @@ The CSV is the source for requirement and acceptance wording. It links every acc
 
 ## Prioritized backlog and iterations
 
-All CSV rows retain the template's high priority because they describe release requirements. Use this order to handle dependencies. Both iterations are planned.
+All CSV rows retain the template's high priority because they describe release requirements. This order records the dependencies for the two planned iterations. The first usable prototype and subsequent local quality checks are recorded. The remaining release and manual checks are tracked in the [current testing record](04_testing.md#remaining-tests).
 
 | Order | Iteration | Work and exit criteria |
 | --- | --- | --- |

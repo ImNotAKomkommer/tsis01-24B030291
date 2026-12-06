@@ -1,0 +1,22 @@
+Phase 3 first-output files and exact prompt are preserved in 55aa9c388024ccb560d7de6740f79b4550ae6870. No separate Phase 3 source commit was identified.
+phase4/run-2026-12-06: 17 source and protected-file hashes match 55aa9c388024ccb560d7de6740f79b4550ae6870. Saved evidence matches d5a69e70071c107c89c420e4bcb3910df6f81291.
+phase5/before: 21 source and protected-file hashes match d5a69e70071c107c89c420e4bcb3910df6f81291. Saved evidence matches 2974def54fc245b97744134347d3d381465d3228.
+phase5/after: 21 source and protected-file hashes match 2974def54fc245b97744134347d3d381465d3228. Saved evidence matches 2974def54fc245b97744134347d3d381465d3228.
+phase5/regression: 21 source and protected-file hashes match 2974def54fc245b97744134347d3d381465d3228. Saved evidence matches 2974def54fc245b97744134347d3d381465d3228.
+phase6/mobile: 21 source and protected-file hashes match 9d7b10c33674deb52466e52eb91eda79ce4e6393. Saved evidence matches 9d7b10c33674deb52466e52eb91eda79ce4e6393.
+phase6/regression: 21 source and protected-file hashes match 9d7b10c33674deb52466e52eb91eda79ce4e6393. Saved evidence matches 9d7b10c33674deb52466e52eb91eda79ce4e6393.
+phase7b/regression: 21 source and protected-file hashes match f609130a3dbaaa56293728360e769082f2dbcf0b. Saved evidence matches f609130a3dbaaa56293728360e769082f2dbcf0b.
+Phase 6 header before: all five source hashes match 2974def54fc245b97744134347d3d381465d3228.
+Phase 6 header after: all five source hashes match 9d7b10c33674deb52466e52eb91eda79ce4e6393.
+Run the original register verifier from d5a69e70071c107c89c420e4bcb3910df6f81291
+33 requirements rows, 12 criterion IDs with executed mappings
+21 executed, 20 passed, 1 failed, 5 pending
+T-07 AC-05: Verify the native email draft and complete the contact flow without sending mail.
+T-12 AC-10: Verify the deployed InfinityFree HTTPS URL, assets, links and all locales on both engines.
+T-14 AC-12: Start a fresh checkout of the tagged release using the README command.
+T-15 AC-06: Run the checklist with an independent participant and record their observations.
+T-25 AC-01: Have the student confirm the flagged localized terms and publication wording.
+Run the original register verifier from 2974def54fc245b97744134347d3d381465d3228
+Preserved 21 Phase 4 rows, including T-20 FAIL, and verified 22 Phase 5 retest rows.
+External T-26 was observed without a new graded row. Only src/styles.css differs across the recorded candidates.
+Verified both archived registers and preservation of the earlier exchanges and verifiers.

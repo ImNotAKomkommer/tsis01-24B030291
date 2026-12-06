@@ -39,7 +39,7 @@ The introduction and metadata emphasize game development and 3D art. Education l
 | Contact | `#contact` | `data-section="contact"` |
 | Privacy | `#privacy` | `data-section="privacy"` |
 
-Use native anchors with descriptive localized labels. Put a keyboard-visible skip link first in the focus order and give each section a heading. The header wraps as needed and stays in normal document flow so it does not cover fragment targets. At 375 px the same links occupy multiple rows and all content is in one column. Preserve DOM order and let long strings and the email address wrap. Verify focus visibility, full text and the absence of horizontal scrolling at 375 px and 1440 px in all locales.
+Use native anchors with descriptive localized labels. Put a keyboard-visible skip link first in the focus order and give each section a heading. The header wraps as needed and stays in normal document flow so it does not cover fragment targets. Navigation entries can grow to their intrinsic width and move to another row when they need more room. At 375 px the same links occupy multiple rows and all content is in one column. The [Phase 8 browser sweep](evidence/phase8/targeted/results.json) checks all labels at every integer width from 320 to 1440 px.
 
 The identity mark has an explicit inline size and a square aspect ratio. Its width therefore contributes to the link's intrinsic size in both browser engines. The name can still wrap when space is limited. The geometric plate uses the shared brass accent token for its outline.
 
@@ -54,9 +54,9 @@ The identity mark has an explicit inline size and a square aspect ratio. Its wid
 Keep the three native buttons visible at both sizes. The submission guide requires `data-testid="menu"` only if language controls are put inside a mobile menu. This design uses a wrapping header with direct controls.
 
 1. Start with complete English HTML and `<html lang="en">`. Enable the language buttons when the script has bound their controls, and expose the active choice through `aria-pressed`. Mark each language-name label with its own `lang` value.
-2. On selection, allow only `kk`, `ru` and `en`. Load the local catalog on demand and reuse a successful load in memory. Validate every required key in all three dictionaries before applying a switch. If selections overlap while loading, apply the most recent one.
+2. On selection, allow only `kk`, `ru` and `en`. Load the local catalog on demand and reuse a successful load in memory. While the shared request is in progress, announce loading in the current locale and keep its content and selected state. The latest selection wins. Reselecting the active locale cancels the pending switch and a successful catalog can still be reused.
 3. Update plain-text content, navigation labels, headings, accessible UI labels, status messages, the page title, description and HTML language together. Keep fragment targets, link destinations and button test IDs stable. Update existing DOM nodes so focus remains on the activated button and the visitor stays in the same section.
-4. On download, parsing or validation failure, retain the current complete locale and announce the error in that locale through an accessible status region. Retrying a language selection may reload failed data. The catalog error handler ends before applying the validated strings to the document. If scripting is unavailable, the English content, section links and contact links remain usable.
+4. An eight-second deadline covers the response headers and body. Validate the keys in all three dictionaries before applying a switch. On timeout, download, parsing or validation failure, retain the current complete locale and report the error through the accessible status region. Repeat the requested locale selection to retry. If scripting is unavailable, the English content, section links and contact links remain usable.
 
 The three dictionaries share one content structure and contain text values. Keep the locale keys and DOM bindings in sync. Review the English dictionary alongside the English HTML baseline whenever copy changes.
 

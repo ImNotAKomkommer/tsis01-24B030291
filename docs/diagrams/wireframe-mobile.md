@@ -45,4 +45,4 @@ Target viewport is 375 px. Navigation wraps, language controls stay visible, and
 +------------------------------------+
 ```
 
-The page scrolls vertically. A language-load error appears near the selector. Line breaks in the navigation vary with the selected language.
+The page scrolls vertically. Translation loading and retry feedback appear near the selector. Navigation links adapt to label widths and can flow onto another row.

@@ -2,7 +2,7 @@
   "student_id": "24B030291",
   "full_name": "Yegor Gorokvodatskiy",
   "group": "Tue, 13 - 16",
-  "site_url": "https://",
+  "site_url": "https://imnotakomkommer.gamer.free/",
   "repo_url": "https://github.com/ImNotAKomkommer/tsis01-24B030291",
   "release_tag": "v1.0",
   "vibe_platform": "ChatGPT + Codex",
@@ -14,6 +14,7 @@
   ],
   "has_auth": false,
   "known_limitations": [
-    "Deployment and verification pending."
+    "Browser HTTPS verified. The final candidate upload, deployed-source parity and full hosted checks are pending.",
+    "Independent user testing, native email recipient confirmation and the tagged checkout check are pending."
   ]
 }

@@ -1,4 +1,4 @@
-URL: https://
+URL: https://imnotakomkommer.gamer.free/
 Commit: v1.0
-Test credentials: see submission form / not required
-Known limitations:
+Test credentials: not required
+Known limitations: Browser HTTPS verified. Final upload and full hosted verification are pending. The v1.0 commit has yet to be created and verified.

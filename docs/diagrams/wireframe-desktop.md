@@ -33,4 +33,4 @@ Target viewport is 1440 px. The centered header and main content share a fluid w
 +----------------------------------------------------------------------------------+
 ```
 
-Buttons stay visible in the header. A language-load error appears near the selector. Brackets indicate controls or action links. Section IDs identify fragment targets.
+Buttons stay visible in the header. Translation loading and retry feedback appear near the selector. Brackets indicate controls or action links. Section IDs identify fragment targets.
