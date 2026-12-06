@@ -99,8 +99,9 @@ section[id] {
 
 .identity-mark {
   position: relative;
-  flex: 0 0 1.65rem;
-  height: 1.65rem;
+  flex: none;
+  inline-size: 1.65rem;
+  aspect-ratio: 1;
 }
 
 .identity-mark::before,
@@ -348,7 +349,7 @@ section[id] {
 
 .plate-top {
   --level: -19%;
-  border-color: #c6a46a;
+  border-color: var(--accent);
   background: #4e3e29;
 }
 
@@ -356,7 +357,7 @@ section[id] {
 .plate-top::after {
   content: "";
   position: absolute;
-  border: 1px solid #c6a46a;
+  border: 1px solid var(--accent);
 }
 
 .plate-top::before {

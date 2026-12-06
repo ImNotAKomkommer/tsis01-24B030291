@@ -62,31 +62,33 @@ async function selectLanguage(locale) {
     return;
   }
 
+  let catalog;
   try {
-    const catalog = await loadCatalog();
-    if (version !== selectionVersion) {
-      return;
-    }
-
-    const copy = catalog[locale];
-    for (const element of textBindings) {
-      element.textContent = copy[element.dataset.i18n];
-    }
-    for (const element of labelBindings) {
-      element.setAttribute("aria-label", copy[element.dataset.i18nLabel]);
-    }
-    document.title = copy.pageTitle;
-    description.content = copy.pageDescription;
-    document.documentElement.lang = locale;
-    activeError = copy.languageError;
-
-    for (const button of buttons) {
-      button.setAttribute("aria-pressed", String(button.value === locale));
-    }
+    catalog = await loadCatalog();
   } catch {
     if (version === selectionVersion) {
       status.textContent = activeError;
     }
+    return;
+  }
+  if (version !== selectionVersion) {
+    return;
+  }
+
+  const copy = catalog[locale];
+  for (const element of textBindings) {
+    element.textContent = copy[element.dataset.i18n];
+  }
+  for (const element of labelBindings) {
+    element.setAttribute("aria-label", copy[element.dataset.i18nLabel]);
+  }
+  document.title = copy.pageTitle;
+  description.content = copy.pageDescription;
+  document.documentElement.lang = locale;
+  activeError = copy.languageError;
+
+  for (const button of buttons) {
+    button.setAttribute("aria-pressed", String(button.value === locale));
   }
 }
 

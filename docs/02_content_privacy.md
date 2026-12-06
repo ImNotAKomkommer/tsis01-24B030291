@@ -31,6 +31,19 @@ The Phase 3B student review corrects the project list, education, learning topic
 
 Header links use short localized labels. The original geometric illustration is decorative and hidden from assistive technology. Any future content image requires appropriate alt text. The site has no form validation messages because it contains no form.
 
+### Phase 6 terminology review
+
+The following project wording is proposed for student approval. The live translation catalog still uses the wording in the inventory above.
+
+| Locale and context | Proposed wording |
+| --- | --- |
+| Russian, Magic Duel title | Игра с магическими дуэлями |
+| Kazakh, Magic Duel title | Сиқырлы дуэльдер ойыны |
+| Kazakh, Magic Duel description | Сиқырлы дуэльдерге, сиқыр қолдануға және интерактивті шайқас механикаларына бағытталған бірінші жақтан ойналатын ойын. |
+| Kazakh, Deadlock title | Deadlock модификациясы. The current title already uses this wording. |
+| Kazakh, Deadlock description | Valve компаниясының Deadlock ойынын модификациялау мен баптау тәсілдерін зерттеуге арналған жеке жоба. |
+| Kazakh, Blender collection title | Blender-дегі 3D ойын ресурстарының жинағы |
+
 ## Public, private and omitted
 
 | Detail or asset | Classification | Handling |

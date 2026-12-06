@@ -1,0 +1,5 @@
+chromium 320 px: 1 name line(s), 165.77 px text box, 165.77 px unwrapped, 202.55 px identity link.
+chromium 1440 px: 1 name line(s), 165.77 px text box, 165.77 px unwrapped, 202.55 px identity link.
+firefox 320 px: 1 name line(s), 165.78 px text box, 165.78 px unwrapped, 202.58 px identity link.
+firefox 1440 px: 1 name line(s), 165.78 px text box, 165.78 px unwrapped, 202.58 px identity link.
+30 cross-browser header scenarios completed with unchanged grading markers and no horizontal overflow.

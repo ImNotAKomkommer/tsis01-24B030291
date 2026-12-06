@@ -1,5 +1,20 @@
 # Testing, security and quality
 
+## Phase 6 header and refactoring checks
+
+Ran on 2026-12-06 from base commit `2974def54fc245b97744134347d3d381465d3228` over loopback HTTP. The [Phase 6 evidence guide](evidence/phase6/README.md) links the commands, measurements and run logs.
+
+| Finding or check | Observed result |
+| --- | --- |
+| Firefox desktop identity wrap | At 1440 px, the header had 857.10 px available for the identity link, but Firefox left its name text only 139.38 px of the 165.78 px it needed. The icon used a 26.4 px flex basis without an explicit inline width. Applying explicit width in a browser-only probe increased the link width by 26.4 px and reduced the name from two lines to one. The [original Firefox header](evidence/phase6/header-before/screenshots/firefox-en-1440.png) and [corrected header](evidence/phase6/header-after/screenshots/firefox-en-1440.png) show the change. |
+| Header, palette and grading markers | The before and after probes each measured 30 browser, width and locale combinations. The corrected header used one name line at 768, 1024 and 1440 px in both engines. No horizontal overflow occurred at any checked width. The square icon, palette and exact grading markers were preserved. |
+| D-01 and keyboard | All 12 existing mobile configurations and both synthetic wide-label checks passed. The Russian Privacy link stayed intact, and the same run verified visible focus and keyboard activation. |
+| Language error handling | The catch now covers fetch, JSON parsing and validation. The existing failure, retry, no-JavaScript and overlapping-selection cases passed in both engines. DOM updates still use validated text values. |
+| Catalog audit | English, Kazakh and Russian each had 62 expected nonempty strings with no duplicate keys. Repeated strings such as a navigation label and its destination heading keep separate keys because their contexts can differ. The Phase 6 proposal is still pending approval. |
+| Full regression | All 20 local cases passed in Chromium 158.0.8127.108 and Firefox 159.0. The GitHub navigation was executed as an ungraded external observation. Cold load measured 24,620 bytes in both browsers. |
+
+The [12 established acceptance mappings](#requirements-traceability) still apply. Hosted HTTPS, the tagged release, the independent-user session, the native email draft and student approval of wording remain pending. The [deployment preflight](06_deployment.md#checks-on-hosted-site) recorded local DNS resolution and a failed HTTPS probe.
+
 ## Phase 5 navigation correction
 
 ### D-01 root cause and change

@@ -1,0 +1,24 @@
+en: 62 required non-empty strings, no duplicate JSON keys.
+  Intentional context-specific repeat: navEducation, educationHeading
+  Intentional context-specific repeat: navActivities, activitiesHeading
+  Intentional context-specific repeat: navProjects, projectsHeading
+  Intentional context-specific repeat: navContact, contactHeading
+  Intentional context-specific repeat: navPrivacy, privacyHeading
+  Intentional context-specific repeat: subjectGameDesign, interestDesign
+  Intentional context-specific repeat: subjectGameDevelopment, interestGames
+ru: 62 required non-empty strings, no duplicate JSON keys.
+  Intentional context-specific repeat: navEducation, educationHeading
+  Intentional context-specific repeat: navActivities, activitiesHeading
+  Intentional context-specific repeat: navProjects, projectsHeading
+  Intentional context-specific repeat: navContact, contactHeading
+  Intentional context-specific repeat: navPrivacy, privacyHeading
+  Intentional context-specific repeat: subjectGameDesign, interestDesign
+  Intentional context-specific repeat: subjectGameDevelopment, interestGames
+kk: 62 required non-empty strings, no duplicate JSON keys.
+  Intentional context-specific repeat: navEducation, educationHeading
+  Intentional context-specific repeat: navActivities, activitiesHeading
+  Intentional context-specific repeat: navProjects, projectsHeading
+  Intentional context-specific repeat: navContact, contactHeading
+  Intentional context-specific repeat: navPrivacy, privacyHeading
+  Intentional context-specific repeat: subjectGameDesign, interestDesign
+  Intentional context-specific repeat: subjectGameDevelopment, interestGames
