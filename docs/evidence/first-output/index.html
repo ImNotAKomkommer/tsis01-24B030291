@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Personal portfolio of Yegor Gorokvodatskiy, an Information Systems student at KBTU. Explore his coursework, prototypes, and interests.">
+  <meta name="theme-color" content="#191d1b">
+  <title>Yegor Gorokvodatskiy — Personal portfolio</title>
+  <link rel="icon" href="./favicon.png" type="image/png">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skipLink">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="page-shell">
+      <div class="header-top">
+        <a class="identity" href="#intro">
+          <span class="identity-mark" aria-hidden="true"></span>
+          <span>Yegor Gorokvodatskiy</span>
+        </a>
+
+        <div class="language-area">
+          <div class="language-picker" role="group" aria-labelledby="language-label">
+            <span class="language-label" id="language-label" data-i18n="languageLabel">Language</span>
+            <div class="language-buttons">
+              <button type="button" data-testid="lang-kk" value="kk" lang="kk" aria-pressed="false" disabled>Қазақша</button>
+              <button type="button" data-testid="lang-ru" value="ru" lang="ru" aria-pressed="false" disabled>Русский</button>
+              <button type="button" data-testid="lang-en" value="en" lang="en" aria-pressed="true" disabled>English</button>
+            </div>
+          </div>
+          <p class="language-status" role="status" data-fallback="Could not switch languages. Try again."></p>
+        </div>
+      </div>
+
+      <nav class="section-nav" aria-label="Portfolio sections" data-i18n-label="navLabel">
+        <ul>
+          <li><a href="#intro" data-i18n="navIntro">About</a></li>
+          <li><a href="#education" data-i18n="navEducation">Education</a></li>
+          <li><a href="#subjects" data-i18n="navSubjects">Learning</a></li>
+          <li><a href="#activities" data-i18n="navActivities">Interests</a></li>
+          <li><a href="#projects" data-i18n="navProjects">Projects</a></li>
+          <li><a href="#plans" data-i18n="navPlans">Plans</a></li>
+          <li><a href="#contact" data-i18n="navContact">Contact</a></li>
+          <li><a href="#privacy" data-i18n="navPrivacy">Privacy</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-shell" id="main" tabindex="-1">
+    <section class="hero" id="intro" data-section="intro" aria-labelledby="intro-title" tabindex="-1">
+      <div class="hero-copy">
+        <p class="hero-field" data-i18n="introField">Information Systems · KBTU</p>
+        <h1 id="intro-title"><span>Yegor</span> <span>Gorokvodatskiy</span></h1>
+        <p class="hero-description" data-i18n="introBody">Through coursework and prototypes, I’m exploring programming and web development alongside my interests in games and 3D graphics.</p>
+        <div class="hero-links">
+          <a class="primary-link" href="#projects"><span data-i18n="introProjects">View projects</span><span class="arrow" aria-hidden="true">↗</span></a>
+          <a class="text-link" href="#contact" data-i18n="introContact">Get in touch</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="art-stack">
+          <span class="plate plate-bottom"></span>
+          <span class="plate plate-middle"></span>
+          <span class="plate plate-top"></span>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-grid">
+      <section class="portfolio-section" id="education" data-section="education" aria-labelledby="education-title" tabindex="-1">
+        <h2 id="education-title" data-i18n="educationHeading">Education</h2>
+        <ul class="detail-list">
+          <li>
+            <h3 data-i18n="educationUniversity">Kazakh-British Technical University</h3>
+            <p data-i18n="educationProgram">Information Systems program</p>
+          </li>
+          <li>
+            <h3 data-i18n="educationSchool">School No. 32</h3>
+            <p data-i18n="educationSchoolNote">Previous school</p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="portfolio-section" id="subjects" data-section="subjects" aria-labelledby="subjects-title" tabindex="-1">
+        <h2 id="subjects-title" data-i18n="subjectsHeading">Academic learning</h2>
+        <ul class="detail-list">
+          <li>
+            <h3 data-i18n="subjectProgramming">Programming</h3>
+            <p data-i18n="subjectProgrammingDetail">Code structure and problem solving.</p>
+          </li>
+          <li>
+            <h3 data-i18n="subjectAlgorithms">Algorithms and data structures</h3>
+            <p data-i18n="subjectAlgorithmsDetail">Ways to organize data and solve computational problems.</p>
+          </li>
+          <li>
+            <h3 data-i18n="subjectDatabases">Databases</h3>
+            <p data-i18n="subjectDatabasesDetail">Relational data, schemas, and queries.</p>
+          </li>
+          <li>
+            <h3 data-i18n="subjectNetworks">Computer networks</h3>
+            <p data-i18n="subjectNetworksDetail">How computers communicate over networks.</p>
+          </li>
+          <li>
+            <h3 data-i18n="subjectWeb">Web development</h3>
+            <p data-i18n="subjectWebDetail">Web interfaces and how they connect to services.</p>
+          </li>
+        </ul>
+      </section>
+    </div>
+
+    <div class="section-grid">
+      <section class="portfolio-section" id="activities" data-section="activities" aria-labelledby="activities-title" tabindex="-1">
+        <h2 id="activities-title" data-i18n="activitiesHeading">Interests</h2>
+        <ul class="interest-list">
+          <li data-i18n="interestGames">Game development</li>
+          <li data-i18n="interestGraphics">Computer graphics</li>
+          <li data-i18n="interestEngineering">Software engineering</li>
+          <li data-i18n="interestModelling">3D modelling</li>
+        </ul>
+
+        <h3 class="skills-heading" data-i18n="skillsHeading">Technical experience</h3>
+        <ul class="skills-list">
+          <li>Python</li>
+          <li>C#</li>
+          <li>Unity</li>
+          <li>Blender</li>
+          <li>JavaScript</li>
+          <li>Angular</li>
+          <li>Django</li>
+          <li>PostgreSQL</li>
+        </ul>
+      </section>
+
+      <section class="portfolio-section" id="projects" data-section="projects" aria-labelledby="projects-title" tabindex="-1">
+        <h2 id="projects-title" data-i18n="projectsHeading">Projects</h2>
+        <ul class="project-list">
+          <li>
+            <article>
+              <p class="project-status" data-i18n="projectPrototype">Prototype</p>
+              <h3 data-i18n="projectUnityTitle">Magic combat game</h3>
+              <p data-i18n="projectUnityBody">A Unity prototype exploring magic-based combat.</p>
+            </article>
+          </li>
+          <li>
+            <article>
+              <p class="project-status" data-i18n="projectCoursework">Coursework</p>
+              <h3 data-i18n="projectCampusTitle">Smart Campus Room Availability</h3>
+              <p data-i18n="projectCampusBody">An academic project about finding available rooms on campus.</p>
+            </article>
+          </li>
+          <li>
+            <article>
+              <p class="project-status" data-i18n="projectCoursework">Coursework</p>
+              <h3 data-i18n="projectMovieTitle">Movie platform</h3>
+              <p data-i18n="projectMovieBody">An academic web platform project using Django and Angular.</p>
+            </article>
+          </li>
+          <li>
+            <article>
+              <p class="project-status" data-i18n="projectCoursework">Coursework</p>
+              <h3 data-i18n="projectPythonTitle">Python and Pygame applications</h3>
+              <p data-i18n="projectPythonBody">Applications developed as coursework with Python and Pygame.</p>
+            </article>
+          </li>
+        </ul>
+      </section>
+    </div>
+
+    <section class="portfolio-section plans" id="plans" data-section="plans" aria-labelledby="plans-title" tabindex="-1">
+      <h2 id="plans-title" data-i18n="plansHeading">Future plans</h2>
+      <p data-i18n="plansBody">I plan to develop my skills in software engineering and game development.</p>
+    </section>
+
+    <section class="portfolio-section" id="contact" data-section="contact" aria-labelledby="contact-title" tabindex="-1">
+      <h2 id="contact-title" data-i18n="contactHeading">Contact</h2>
+      <ul class="contact-list">
+        <li>
+          <a href="mailto:y_gorokhvodatskiuy@kbtu.kz">
+            <span data-i18n="contactEmail">University email</span>
+            <strong>y_gorokhvodatskiuy@kbtu.kz</strong>
+            <span class="arrow" aria-hidden="true">↗</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://github.com/ImNotAKomkommer">
+            <span data-i18n="contactGithub">GitHub profile</span>
+            <strong>ImNotAKomkommer</strong>
+            <span class="arrow" aria-hidden="true">↗</span>
+          </a>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="page-shell">
+      <section id="privacy" data-section="privacy" aria-labelledby="privacy-title" tabindex="-1">
+        <h2 id="privacy-title" data-i18n="privacyHeading">Privacy</h2>
+        <p data-i18n="privacyBody">This portfolio has no forms or analytics. The site code sets no cookies and keeps your language choice only until the page reloads. GitHub and your email provider handle interactions under their own privacy policies.</p>
+      </section>
+    </div>
+  </footer>
+</body>
+</html>

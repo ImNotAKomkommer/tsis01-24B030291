@@ -10,7 +10,7 @@ Repository: https://github.com/ImNotAKomkommer/tsis01-24B030291 (planned). Hoste
 Static multilingual personal portfolio; requirements in docs/requirements.csv.
 
 ## How to run
-After implementation, run `python -m http.server 8000 --directory src` from the repository root and open localhost:8000 in a browser.
+Run `python -m http.server 8000 --directory src` from the repository root, then open `http://localhost:8000/`. The site opens in English. Use the header buttons to switch to Kazakh or Russian.
 
 ## Repository map
 - src/: deployable website

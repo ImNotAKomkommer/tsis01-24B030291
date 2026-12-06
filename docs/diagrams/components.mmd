@@ -4,17 +4,20 @@ flowchart LR
         Styles["styles.css"]
         Script["site.js"]
         Catalog["translations.json"]
+        Icon["favicon.png"]
     end
 
     subgraph Browser["Visitor's browser"]
         DOM["Semantic page, navigation and controls"]
         Locale["Locale controller and in-memory state"]
+        Tab["Browser tab"]
     end
 
     Page -->|HTML and English fallback| DOM
     Styles -->|Responsive styles and focus indicators| DOM
     Script -->|Initializes| Locale
     Catalog -->|Provides locale strings on demand| Locale
+    Icon -->|Tab icon| Tab
     DOM -->|Language selection| Locale
     Locale -->|Text, metadata and HTML language| DOM
     DOM -.->|mailto link| Mail["Mail client"]
