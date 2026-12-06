@@ -1,6 +1,75 @@
 # Testing, security and quality
 
-## Automated checks
+## Phase 4 formal test run
+
+### Environment and methodology
+
+The candidate was the committed brass-and-graphite site at commit `55aa9c388024ccb560d7de6740f79b4550ae6870`. The run took place on 2026-12-06 on Windows, using Python 3.14.3 for the local server, Node.js 24.13.1 and Playwright 1.65.2. The browser engines were Chromium via Chrome 158.0.8127.108 and Playwright Firefox 159.0.
+
+The candidate ran at `http://127.0.0.1:8000/` using `python -m http.server 8000 --bind 127.0.0.1 --directory src`. Each scenario used a clean browser context. Both engines tested English, Russian and Kazakh at 320, 375, 768, 1024 and 1440 px. The 375 and 1440 px cases also exercised all eight anchors with keyboard and pointer input. The public GitHub navigation was exercised in Chromium. Network faults were injected using Playwright routes for the local translation file. Neither the candidate nor the original evidence was edited.
+
+The [reproduction guide](evidence/phase4/README.md) records the install and test commands. [Results](evidence/phase4/run-2026-12-06/results.json) identifies the candidate and protected files by SHA-256 and contains the observations per browser. [The run log](evidence/phase4/run-2026-12-06/run.log), [browser events](evidence/phase4/run-2026-12-06/browser-events.json), and [screenshots](evidence/phase4/run-2026-12-06/screenshots/) are retained from the run.
+
+### Results
+
+**21 executed, 20 passed, 1 failed and 5 pending.** Counts are test IDs. A multi-browser case fails if either engine fails. The [CSV register](tests.csv) contains the 21 executed cases and keeps the exact required header. The requirements register has its original headers, rows, IDs and relationships. The test register includes at least one executed mapping for each of the 12 acceptance criteria. The full mail-client, hosted and tagged-release checks still need separate evidence.
+
+- **Responsive and navigation.** All 30 browser, width and language combinations fit without horizontal scrolling or essential text extending outside the viewport. Each browser passed 96 anchor activations. T-20 found a separate mid-word break at 320 px.
+- **Language and resilience.** All three catalogs had 62 nonempty keys and the rendered text matched the active dictionary. Language, title, description, accessible labels, active state and focus passed the automated checks. A blocked catalog, malformed JSON and a missing key each left readable English in place and allowed retry. Disabling JavaScript preserved the English content and navigation. The final choice won when two language requests overlapped.
+- **Accessibility.** Landmarks, heading order, visible focus and the skip link passed the tested cases. The minimum measured contrast was 6.64:1 for the selected text pairs and 3.67:1 for the selected focus and control pairs. The motion preference disabled the tested animation and transitions. The candidate uses a decorative CSS illustration and has no content images.
+- **Console and network.** The 58 routine contexts recorded 392 requests and responses with zero failed requests, console warnings or errors, or uncaught page errors. The deliberate catalog block produced one failed request in each browser. Chromium also logged its expected resource error. Both browsers recovered. The five static files returned HTTP 200.
+- **Size and evidence.** Cold load used 24,463 uncompressed bytes in both browsers, including the favicon and with translations fetched on demand. The suite captured 12 full-page language screenshots and two failure screenshots.
+
+### Requirements traceability
+
+| Criterion | Executed case IDs and outcome | Pending case |
+| --- | --- | --- |
+| AC-01 Language and metadata | T-01, T-02, T-03, T-21 PASS | T-25 student language review |
+| AC-02 Introduction and education | T-04 PASS | |
+| AC-03 Learning and interests | T-05 PASS | |
+| AC-04 Projects and plans | T-06 PASS | |
+| AC-05 Contact and privacy statement | T-19, T-26 PASS for the link targets, live GitHub navigation and copy | T-07 native email draft |
+| AC-06 Navigation and responsiveness | T-08, T-16, T-23 PASS. T-20 FAIL at 320 px | T-15 independent user session |
+| AC-07 Accessibility | T-09, T-17 PASS for the measured checks | |
+| AC-08 Failure handling | T-10, T-24 PASS | |
+| AC-09 Privacy | T-11 PASS for the local candidate | |
+| AC-10 Hosted browser compatibility | T-18 PASS under local HTTP in both engines | T-12 deployed HTTPS verification |
+| AC-11 Cold-load size | T-13 PASS | |
+| AC-12 Source and preview | T-22 PASS for the candidate preview and source layout | T-14 fresh checkout of the tagged release |
+
+### Current defects and observations
+
+| Finding | Severity | Evidence | Proposed debugging action |
+| --- | --- | --- | --- |
+| **D-01.** In Russian at 320 px the header's Privacy label breaks before its final letter. The link remains operable. At 375 px it fits on one line. | Low, text readability | T-20 and the [Chromium](evidence/phase4/run-2026-12-06/screenshots/failure-T-20-chromium-ru-label-320.png) and [Firefox](evidence/phase4/run-2026-12-06/screenshots/failure-T-20-firefox-ru-label-320.png) captures | Preserve the full privacy heading. With student approval, use a shorter Russian navigation label such as «Приватность», or let that link span the row at narrow widths. Recheck all locales at 320 and 375 px. |
+| The name in the header wraps to two lines in [Firefox](evidence/phase4/run-2026-12-06/screenshots/firefox-kk-1440.png) at 1440 px, while the same [Chromium view](evidence/phase4/run-2026-12-06/screenshots/chromium-kk-1440.png) uses one line. Both show the full name. | Cosmetic observation | T-23 visual evidence | If one-line desktop parity is desired, review the header identity link's intrinsic width while allowing it to wrap on small screens. |
+
+### Translation review
+
+Compared the English, Russian and Kazakh strings with the student-supplied Phase 3B facts and [content inventory](02_content_privacy.md). The three versions describe the two completed courses separately from learning topics, retain the four ongoing project statuses and express the future plan as an intention. No missing keys, obsolete entries, unsupported completion claims or untranslated sentences were found in the reviewed copy. Proper names and technology names remain as supplied. The terminology choices below are pending student review.
+
+| Locale and catalog key | Student verification |
+| --- | --- |
+| KK, `projectDuelBody` | Confirm that «арбауларды қолдануға» conveys casting spells in this game. «Сиқыр қолдану» is a plainer option. |
+| KK, `projectDeadlockTitle` and `projectDeadlockBody` | Decide whether to use the same term throughout for game modding. The current title uses «модификациясы» and the description uses «моддинг». |
+| KK, `projectBlenderTitle` and `projectBlenderBody` | Decide whether «3D ойын ресурстары» should also appear in the title so both lines explicitly refer to game assets. |
+| RU, `projectDuelTitle` | Confirm whether «Игра о магических дуэлях» should be retained or phrased more naturally as «Игра с магическими дуэлями» while preserving the meaning. |
+
+### Security and dependability
+
+The local application made only same-origin GET requests before an intentional GitHub navigation. A clean session had no forms, editable fields, embedded frames, cookies, local or session storage entries, or service workers. A targeted source scan checked for the student ID and common credential markers. The site uses no authentication. The sole public web link inspected is HTTPS and the live Chromium navigation received HTTP 200. A native mail draft was not opened. The browser validated malformed and incomplete catalog scenarios without losing the English view. The original prompt, first output, earlier AI exchanges, checkpoint log and current source matched their pre-run hashes. HTTPS behavior, mixed content, hosting-specific headers and the tagged backup require release verification.
+
+### Remaining tests
+
+| ID | What remains | Evidence needed |
+| --- | --- | --- |
+| T-07 | Confirm the email draft opens with the intended recipient. Verify the contact flow without sending mail. | Native mail client observation |
+| T-12 | Open the real InfinityFree HTTPS URL in both engines at desktop and mobile widths and check all locales, assets, links and mixed content. | Hosted URL, dated run and browser evidence |
+| T-14 | Start the portfolio from a fresh checkout of the submitted tag using the README command. | Tag and full commit SHA, commands and outcome |
+| T-15 | Ask a separate participant to complete the [independent user checklist](evidence/phase4/independent-user-checklist.md). | Dated, anonymous observations |
+| T-25 | Review terminology and publication wording with the student. | Confirmed wording or corrections |
+
+## Initial prototype smoke checks
 
 Phase 3 local smoke check ran on 2026-12-06 against the initial implementation. These checks cover the local portions of the listed acceptance criteria. The release test register is reserved for executed release test cases with results and evidence.
 
@@ -23,7 +92,7 @@ Ran on 2026-12-06 against the refined portfolio.
 
 ## Manual user testing
 
-Inspected the initial and refined English layouts in local Chrome screenshots at 375 px and 1440 px. An independent user test and student review of the revised translations remain pending.
+Inspected the initial and refined English layouts in local Chrome screenshots at 375 px and 1440 px. The student's feedback below relates to the initial prototype. The independent session is tracked as T-15.
 
 ### Student prototype feedback
 
@@ -40,6 +109,6 @@ The student manually reviewed the initial website and supplied the corrections b
 
 During Phase 3, headless Chrome needed to run outside the workspace sandbox for its renderer to start. The smoke script was corrected to compare the document width against the content viewport excluding its scrollbar, and to send the text associated with the Enter keystroke. Phase 3B reused these corrections and checked the refined content while preserving the original snapshot.
 
-## HTTPS, input validation, secrets, authentication, failure handling, backup
+## Initial prototype privacy and failure checks
 
-The local scope check verified the displayed email and GitHub targets and the absence of forms and client-side persistence. The email client handoff and live GitHub destination still need verification. The portfolio uses no authentication. The blocked-catalog check exercised the retry path. Invalid-catalog injection, Firefox compatibility, hosted HTTPS and a fresh checkout of the release tag are pending. Preserve the [first implementation](evidence/first-output/) for comparison when testing the release.
+The local scope check verified the displayed email and GitHub targets and the absence of forms and client-side persistence. At that stage only the link targets were checked. The portfolio uses no authentication. The blocked-catalog check exercised the retry path. The Phase 4 results above supersede the local browser and catalog checks. Preserve the [first implementation](evidence/first-output/) for comparison when testing the release.

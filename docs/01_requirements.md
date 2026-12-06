@@ -53,7 +53,7 @@ Assignment slide 49 defines the sequence as requirements, design, prototype, qua
 
 ## Acceptance-test plan
 
-These are future test cases. Run the implemented site locally with `python -m http.server 8000 --directory src` and exercise the deployed URL separately. After a run, record the actual command or manual steps, expected and actual outcomes, date, evidence, any fix and a ruling of `PASS` or `FAIL` in [the test register](tests.csv). Keep the original failure evidence when retesting a fix.
+These are the baseline test cases. [The formal testing record](04_testing.md#requirements-traceability) maps the baseline and additional Phase 4 cases, including pending manual and hosted work. Run the implemented site locally with `python -m http.server 8000 --directory src` and exercise the deployed URL separately. Record the executed steps, expected and actual outcomes, date, evidence, any fix and a ruling of `PASS` or `FAIL` in [the test register](tests.csv). Keep the original failure evidence when retesting a fix.
 
 | Planned test | AC | Related requirements | Check |
 | --- | --- | --- | --- |
