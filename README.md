@@ -4,7 +4,7 @@
 Yegor Gorokvodatskiy — Information Systems, KBTU.
 
 ## Links
-The portfolio uses InfinityFree. Earlier hosted behavior checks passed. The latest browser check reached the provider's HTTP 403 page, leaving final hosted acceptance pending. [Repository](https://github.com/ImNotAKomkommer/tsis01-24B030291) · [Portfolio](https://imnotakomkommer.gamer.free/) · [Deployment record](docs/06_deployment.md)
+The portfolio uses InfinityFree. After the student restored index.html, both hosted browsers passed the three-language desktop and mobile checks. The favicon has identical pixels and a different file hash. Final binary parity remains open. [Repository](https://github.com/ImNotAKomkommer/tsis01-24B030291) · [Portfolio](https://imnotakomkommer.gamer.free/) · [Deployment record](docs/06_deployment.md)
 
 ## Scope
 This is a static personal portfolio in English, Russian and Kazakh. The site uses semantic HTML, CSS, vanilla JavaScript and separate UTF-8 translation data. [Requirements](docs/01_requirements.md) · [Acceptance criteria](docs/requirements.csv)

@@ -1,12 +1,22 @@
 # Testing, security and quality
 
+## Phase 10C recovery and final verification
+
+| Case | Result | Observed outcome |
+| --- | --- | --- |
+| T-93 · Recovered availability and hosted behavior | PASS | Chromium and Firefox loaded the restored homepage and direct index with valid HTTPS. All 36 language/viewport combinations passed across 320, 375, 480, 768, 1024 and 1440 px. GitHub returned 200, and privacy and routine diagnostics passed. |
+| T-94 · Five-file binary parity | FAIL | Both browsers returned HTTP 200 for each file. Four hashes matched, and the 304-byte favicon differed from the 220-byte frozen PNG. Cache-busted fetches confirmed the same hashes. |
+| T-95 · Favicon pixel comparison | PASS | Both PNG files decode to 32 × 32. All 1,024 RGBA pixel values match. |
+
+The current register has **92 executed rows, 85 PASS and 7 FAIL**. The 36 hosted combinations are inputs to T-93. T-12 remains pending on exact binary parity. T-14 awaits the fresh tagged checkout, and T-15 awaits the independent mobile session. [Hosted results](evidence/phase10c/hosted/results.json) · [Decoded pixel comparison](evidence/phase10c/pixels.json)
+
 ## Phase 10B final preparation
 
 **T-91 · FAIL.** In fresh Chromium and Firefox sessions with certificate validation enabled, InfinityFree's HTTPS bootstrap redirected to its HTTP 403 error page. The portfolio introduction never appeared. The runner verified all five local hashes. It could not collect new hosted file hashes, privacy scans or viewport results. T-12 remains pending. [Hosted evidence](evidence/phase10b/hosted/results.json)
 
 **T-92 · PASS.** The student’s English Chrome emulation screenshot shows 400 × 858 px. Education, the two additional courses, the learning heading and the academic topics fit the column. The heading wraps across two lines. The visible excerpt has consistent margins and no apparent horizontal clipping. It does not measure the entire page or establish who operated the browser. T-90 remains the completed independent desktop session. The planned independent phone or 375 px test, T-15, remains pending. [Screenshot](evidence/phase10b/chrome-en-400x858.png)
 
-The register contains 89 executed rows across all phases, with 83 PASS and 6 FAIL. All 12 acceptance criteria have executed mappings. T-12, T-14 and T-15 remain open.
+At the close of Phase 10B, the register contained 89 executed rows across all phases, with 83 PASS and 6 FAIL. All 12 acceptance criteria have executed mappings. T-12, T-14 and T-15 remain open.
 
 ## Phase 10A follow-up observations
 
@@ -177,7 +187,7 @@ The local application made only same-origin GET requests before an intentional G
 
 | ID | What remains | Evidence needed |
 | --- | --- | --- |
-| T-12 | Repeat the hosted checker once the host serves the portfolio again. Verify all five file hashes and hosted behavior in both browsers. | Matching hashes and a successful hosted matrix |
+| T-12 | Phase 10C verified hosted behavior after recovery. The two favicon images are pixel-identical. Verify five matching file hashes to close the binary criterion. | Matching hashes and a successful hosted matrix |
 | T-14 | Start the portfolio from a fresh checkout of the submitted tag using the README command. | Tag and full commit SHA, commands and outcome |
 | T-15 | Complete the [independent user checklist](evidence/phase4/independent-user-checklist.md) on a phone or at 375 px. T-90 records the completed desktop session. | Dated, anonymous mobile observations |
 

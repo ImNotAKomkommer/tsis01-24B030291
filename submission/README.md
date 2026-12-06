@@ -12,7 +12,7 @@ The course submission guide requires a public repository with the five files bel
 | Implementation and evidence | The Phase 3 prompt and first usable output are preserved. The local browser checks and Phase 9 hosted functionality passed. [First output](../docs/evidence/first-output/) · [Hosted evidence](../docs/evidence/phase9/) |
 | Testing | Executed traceability covers all 12 criteria. T-07 passed for the native email recipient and T-90 passed with an independent desktop participant. Hosted parity T-12, independent mobile T-15 and fresh tagged checkout T-14 remain pending. [Testing](../docs/04_testing.md#remaining-tests) |
 | AI workflow | Ten genuine exchanges cover the required phases. The review record has seven Accepted, one Corrected and one Rejected student decisions with implementation and verification outcomes. [Decisions](../docs/05_ai_review.md) · [Exchanges](../ai/) |
-| Deployment | The student uploaded the candidate. Phase 9 passed hosted behavior. The latest full run reached InfinityFree’s 403 page in both engines. Final parity, accepted launch date and release SHA remain open. [Deployment](../docs/06_deployment.md) |
+| Deployment | The student uploaded the candidate. Phase 10C verified restored access and passed all hosted behavior checks. Favicon pixels match, file bytes differ and T-12 remains open. The final tag SHA is pending. [Deployment](../docs/06_deployment.md) |
 | Reflection and supervision | The student's approved 506-word reflection is included in the report. The five supervision headings exist without verified records. Add actual dates, teacher feedback and resulting changes if genuine checkpoint evidence exists. [Reflection](../docs/07_reflection.md) · [Checkpoints](../docs/08_checkpoints.md) |
 | Repository instructions and metadata | The public repository, README preview command and required files were inspected. The verified public URL and current limitations are populated. A safe project link for the vibe-coding platform has not been supplied. A pre-existing Git console transcript is tracked at the root and is outside the guide's required structure. [README](../README.md) · [Agent instructions](../AGENTS.md) · [Metadata](../submission.json) |
 
@@ -26,8 +26,8 @@ The course submission guide requires a public repository with the five files bel
 
 ## Release and form
 
-1. Restore access to the portfolio and confirm the exact frozen favicon is served from `htdocs/favicon.png`. Recheck browser SHA-256 parity for all five files and rerun the hosted acceptance matrix in Chromium and Firefox. Record the accepted release date.
+1. The portfolio is reachable and all hosted behavior checks passed. Record the known favicon binary discrepancy for hand-in. T-12 can close after an exact five-file match.
 2. Complete the independent participant's phone or 375 px check. The desktop tasks and native draft recipient have recorded results.
 3. Refresh the five deliverables and root `submission.json` against final evidence. Include actual supervision records if available. Keep the assignment PDFs local.
-4. Follow the [manual release and fresh-checkout commands](../docs/evidence/phase10b/release-commands.md). After authorizing the final commit, tag it `v1.0` and verify a fresh checkout using the README command. Confirm the tag is pushed and resolves to the intended SHA with `git rev-parse v1.0`.
+4. Follow the [manual release and fresh-checkout commands](../docs/evidence/phase10c/release-commands.md). After authorizing the final commit, tag it `v1.0` and verify a fresh checkout using the README command. Confirm the tag is pushed and resolves to the intended SHA with `git rev-parse v1.0`.
 5. Submit the student ID, full name, group, website and repository HTTPS URLs, full tag SHA, and vibe-coding platform name through the Microsoft Forms link in MS Teams. This site has no login. The course guide keeps `submission.json` in the repository root.

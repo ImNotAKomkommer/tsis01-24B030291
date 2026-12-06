@@ -2,11 +2,11 @@
 
 ## Hosting platforms (all must use HTTPS)
 
-The InfinityFree document root is `htdocs`. On the latest check, the host redirected both browsers to its HTTP 403 page.
+The InfinityFree document root is `htdocs`. The student restored index.html. Phase 10C verified the portfolio over trusted HTTPS in both engines.
 
 ## Public URL
 
-The student verified the address in Chrome on 2026-12-06. Phase 9 confirmed trusted HTTPS in Chromium and Firefox. Phase 10A last measured four matching files and a different favicon. The Phase 10B availability failure prevents a current parity determination. [Public portfolio](https://imnotakomkommer.gamer.free/) · [Latest run](evidence/phase10b/hosted/results.json)
+The student verified the address in Chrome on 2026-12-06. Phase 9 confirmed trusted HTTPS in Chromium and Firefox. Phase 10A last measured four matching files and a different favicon. Phase 10B recorded the availability failure. Phase 10C confirmed recovery and again matched four files. The favicon’s decoded pixels match exactly. [Public portfolio](https://imnotakomkommer.gamer.free/) · [Latest run](evidence/phase10c/hosted/results.json)
 
 ## Release tag
 
@@ -14,11 +14,11 @@ The `v1.0` release tag and fresh tagged checkout check are pending.
 
 ## Launch date
 
-The student reported uploading the Phase 8 candidate for Phase 9 verification on 2026-12-06. The final accepted release date remains pending.
+The student reported uploading the Phase 8 candidate for Phase 9 verification on 2026-12-06. Hosted availability was verified again on 2026-12-06. Final binary acceptance remains pending.
 
 ## Final candidate upload
 
-The student reported uploading the five manifest files to InfinityFree `htdocs`. Phase 9 verified the bytes of all five local files and four live files. Verify that File Manager has the frozen 220-byte `favicon.png` at `htdocs/favicon.png`, then rerun the browser checker on the canonical URL. [Deployment manifest](evidence/phase8/deployment-manifest.json) · [Reproduction commands](evidence/phase9/README.md#reproduce)
+The student reported uploading the five manifest files to InfinityFree `htdocs`. Phase 9 verified the bytes of all five local files and four live files. The Phase 10C File Manager capture shows all five files directly in htdocs and lists the favicon at 304 bytes. [Deployment manifest](evidence/phase8/deployment-manifest.json) · [Reproduction commands](evidence/phase9/README.md#reproduce)
 
 Keep the documentation, evidence, local references and submission metadata outside the web root. The verification script compares every asset to the manifest and reruns the hosted matrix after the icon is corrected. [Phase 9 runner](evidence/phase9/check.cjs)
 
@@ -77,5 +77,11 @@ The subsequent Phase 10B browser probe timed out before reaching the introductio
 
 ## Hosting limitations
 
-T-12 requires a reachable portfolio, exact file parity and a successful hosted matrix. T-07 passed through the Phase 9 browser checks and the student's native draft confirmation. The tagged release remains pending. [Outstanding tests](04_testing.md#remaining-tests)
+### Phase 10C recovery
+
+The student reported that index.html was absent from htdocs during the earlier 403 and 404 errors and that they restored the frozen file. Chrome captures show the English homepage, direct index.html, raw stylesheet and all five entries directly in htdocs. File Manager lists the favicon as 304 bytes. [Home](evidence/phase10c/manual-home.png) · [Direct index](evidence/phase10c/manual-index.png) · [Stylesheet](evidence/phase10c/manual-styles.png) · [File Manager](evidence/phase10c/manual-htdocs.png)
+
+Chromium 158.0.8127.108 and Firefox 159.0 verified trusted HTTPS and the restored index. Each returned HTTP 200 for every file and passed all six viewports in three languages. Four files matched the frozen manifest byte-for-byte. The favicon hashes remained the same as the Phase 9 measurements above. Direct and cache-busted requests in both browsers returned the same PNG. Its decoded RGBA bytes match the frozen icon at every pixel. The cause of the binary difference is unconfirmed. [New HTTP statuses and hashes](evidence/phase10c/hosted/results.json) · [Pixel evidence](evidence/phase10c/pixels.json)
+
+Phase 10C verified a reachable portfolio and a successful hosted behavior matrix. T-12 remains open on the favicon file hash. T-07 passed through the Phase 9 browser checks and the student's native draft confirmation. The tagged release remains pending. [Outstanding tests](04_testing.md#remaining-tests)
 

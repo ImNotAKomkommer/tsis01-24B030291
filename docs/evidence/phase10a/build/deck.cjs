@@ -167,14 +167,14 @@ function item(slide, title, detail, x, y, width) {
   const slide = newSlide("Hosted release verification");
   text(slide, site, 0.74, 1.37, 11.7, 0.38,
     { color: C.brass, fontSize: 18, hyperlink: { url: site } });
-  text(slide, "HTTP 403", 0.74, 2.08, 6.8, 1.2, { color: C.brass, bold: true, fontSize: 64 });
-  text(slide, "Both browsers reached a hosting error", 0.75, 3.42, 7.35, 0.48, { fontSize: 23, bold: true });
-  text(slide, "The previous check matched four of five files. The latest check stopped before either browser could read portfolio files.", 0.75, 4.2, 6.93, 1.22, { fontSize: 18 });
-  text(slide, "T-12 awaits a successful hosted check.", 0.75, 5.72, 7.1, 0.5, { color: C.muted, fontSize: 17 });
+  text(slide, "4 of 5", 0.74, 2.08, 6.8, 1.2, { color: C.brass, bold: true, fontSize: 64 });
+  text(slide, "Hosted files match the frozen manifest", 0.75, 3.42, 7.35, 0.48, { fontSize: 23, bold: true });
+  text(slide, "Restoring index.html recovered HTTPS access. Both browsers passed all 36 hosted combinations. The favicon has identical pixels but different PNG bytes.", 0.75, 4.2, 6.93, 1.22, { fontSize: 18 });
+  text(slide, "T-12 still requires identical file bytes.", 0.75, 5.72, 7.1, 0.5, { color: C.muted, fontSize: 17 });
   picture(slide, "https", 8.03, 2.39, 4.23, 2.7, "Student Chrome capture showing a secure connection");
   text(slide, "Recorded Chrome HTTPS confirmation", 8.03, 5.22, 4.23, 0.40, { color: C.muted, fontSize: 13, align: "center" });
-  cue(slide, 40, ["The certificate capture and the four matching files are earlier observations. The current favicon hash could not be measured after the hosting service returned 403."],
-    ["docs/06_deployment.md", "docs/evidence/phase8/deployment-manifest.json", "docs/evidence/phase10b/hosted/results.json"]);
+  cue(slide, 40, ["All five files returned HTTP 200. Both browsers measured the same hashes. The two 32 × 32 icons had zero differing RGBA pixels."],
+    ["docs/06_deployment.md", "docs/evidence/phase8/deployment-manifest.json", "docs/evidence/phase10c/hosted/results.json"]);
 }
 
 {
@@ -182,7 +182,7 @@ function item(slide, title, detail, x, y, width) {
   label(slide, "DEMONSTRATE", 0.75, 1.65, 5.58);
   label(slide, "COMPLETE BEFORE HAND-IN", 6.93, 1.65, 5.63);
   const left = ["Open the portfolio at mobile width", "Switch English → Kazakh → Russian", "Navigate to Projects and Privacy"];
-  const right = ["Verify hosting and all five hashes", "Run the independent 375 px check", "Verify the tag and submit its SHA"];
+  const right = ["Record the favicon parity limitation", "Run the independent 375 px check", "Verify the tag and submit its SHA"];
   for (let index = 0; index < left.length; index++) {
     const y = 2.23 + 1.01 * index;
     text(slide, left[index], 0.75, y, 5.61, 0.7, { fontSize: 21 });

@@ -1,0 +1,5513 @@
+{
+  "date": "2026-12-06",
+  "site": "https://imnotakomkommer.gamer.free/",
+  "passed": false,
+  "local": [
+    {
+      "path": "src/index.html",
+      "bytes": 10834,
+      "sha256": "276505fddfb233b0942e321bdf01863eb92f72e7061b01d1bda6556ed7b50306",
+      "name": "index.html",
+      "observedBytes": 10834,
+      "observedSha256": "276505fddfb233b0942e321bdf01863eb92f72e7061b01d1bda6556ed7b50306",
+      "matches": true
+    },
+    {
+      "path": "src/styles.css",
+      "bytes": 10931,
+      "sha256": "a2d3e6fa4bfd688070a802dc827c17f73a5b01f03714d0a2ae1babf740d26b8f",
+      "name": "styles.css",
+      "observedBytes": 10931,
+      "observedSha256": "a2d3e6fa4bfd688070a802dc827c17f73a5b01f03714d0a2ae1babf740d26b8f",
+      "matches": true
+    },
+    {
+      "path": "src/site.js",
+      "bytes": 3276,
+      "sha256": "5d7cee0558ffa528b4325d29a77f4d6ea83eb5a7bb61283cc5740d3ee71b8b43",
+      "name": "site.js",
+      "observedBytes": 3276,
+      "observedSha256": "5d7cee0558ffa528b4325d29a77f4d6ea83eb5a7bb61283cc5740d3ee71b8b43",
+      "matches": true
+    },
+    {
+      "path": "src/translations.json",
+      "bytes": 15428,
+      "sha256": "020c490b368c99b47ceeb7b6749633628387047dd39b8558cc0289358b2650c5",
+      "name": "translations.json",
+      "observedBytes": 15428,
+      "observedSha256": "020c490b368c99b47ceeb7b6749633628387047dd39b8558cc0289358b2650c5",
+      "matches": true
+    },
+    {
+      "path": "src/favicon.png",
+      "bytes": 220,
+      "sha256": "21d77bd3f4cf941a0bb0f3fe487bffc6f79b7897e0d7b5ee2ed1417f48887d69",
+      "name": "favicon.png",
+      "observedBytes": 220,
+      "observedSha256": "21d77bd3f4cf941a0bb0f3fe487bffc6f79b7897e0d7b5ee2ed1417f48887d69",
+      "matches": true
+    }
+  ],
+  "engines": [
+    {
+      "engine": "chromium",
+      "widths": [
+        {
+          "width": 320,
+          "status": 200,
+          "reloadStatus": 200,
+          "initialEnglish": true,
+          "reloadEnglish": true,
+          "initialFocusChecks": 0,
+          "locales": [
+            {
+              "locale": "en",
+              "width": 320,
+              "title": "Yegor Gorokvodatskiy — Game Development and 3D Art",
+              "description": "Portfolio of Yegor Gorokvodatskiy, an Information Systems student at KBTU. Explore his ongoing work in game development, game design, and 3D art.",
+              "navLabel": "Portfolio sections",
+              "languageLabel": "Language",
+              "keys": 63,
+              "sections": [
+                [
+                  "intro",
+                  "intro"
+                ],
+                [
+                  "education",
+                  "education"
+                ],
+                [
+                  "subjects",
+                  "subjects"
+                ],
+                [
+                  "activities",
+                  "activities"
+                ],
+                [
+                  "projects",
+                  "projects"
+                ],
+                [
+                  "plans",
+                  "plans"
+                ],
+                [
+                  "contact",
+                  "contact"
+                ],
+                [
+                  "privacy",
+                  "privacy"
+                ]
+              ],
+              "navigation": [
+                {
+                  "hash": "#intro",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#education",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#subjects",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#activities",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#projects",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#plans",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#contact",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#privacy",
+                  "lines": 1,
+                  "fits": true
+                }
+              ],
+              "clientWidth": 320,
+              "scrollWidth": 320,
+              "emailRecipient": "y_gorokhvodatskiuy@kbtu.kz",
+              "github": "https://github.com/ImNotAKomkommer",
+              "privacy": "This portfolio has no forms or analytics. The site code sets no cookies and keeps your language choice only until the page reloads. GitHub and your email provider handle interactions under their own privacy policies.",
+              "projectTerms": {
+                "projectDuelTitle": "Magic Duel Game",
+                "projectDuelBody": "A first-person magic combat game focused on spellcasting, magical duels, and interactive combat mechanics.",
+                "projectDeadlockTitle": "Deadlock Mod Project",
+                "projectDeadlockBody": "A personal modding project for Valve’s Deadlock, exploring game modification and customization.",
+                "projectBlenderTitle": "Blender Asset Collection",
+                "projectBlenderBody": "A collection of original 3D game assets in development in Blender, focused on modelling and game-ready geometry."
+              },
+              "kazakhLetters": false,
+              "cyrillicLetters": false,
+              "replacementGlyphs": false
+            },
+            {
+              "locale": "ru",
+              "width": 320,
+              "title": "Yegor Gorokvodatskiy — Разработка игр и 3D-графика",
+              "description": "Портфолио Yegor Gorokvodatskiy, студента программы «Информационные системы» КБТУ. Текущие проекты по разработке игр, гейм-дизайну и 3D-графике.",
+              "navLabel": "Разделы портфолио",
+              "languageLabel": "Язык",
+              "keys": 63,
+              "sections": [
+                [
+                  "intro",
+                  "intro"
+                ],
+                [
+                  "education",
+                  "education"
+                ],
+                [
+                  "subjects",
+                  "subjects"
+                ],
+                [
+                  "activities",
+                  "activities"
+                ],
+                [
+                  "projects",
+                  "projects"
+                ],
+                [
+                  "plans",
+                  "plans"
+                ],
+                [
+                  "contact",
+                  "contact"
+                ],
+                [
+                  "privacy",
+                  "privacy"
+                ]
+              ],
+              "navigation": [
+                {
+                  "hash": "#intro",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#education",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#subjects",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#activities",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#projects",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#plans",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#contact",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#privacy",
+                  "lines": 1,
+                  "fits": true
+                }
+              ],
+              "clientWidth": 320,
+              "scrollWidth": 320,
+              "emailRecipient": "y_gorokhvodatskiuy@kbtu.kz",
+              "github": "https://github.com/ImNotAKomkommer",
+              "privacy": "В портфолио нет форм и аналитики. Код сайта не устанавливает файлы cookie, а выбор языка действует до перезагрузки страницы. При переходе на GitHub или использовании почты действуют правила конфиденциальности этих сервисов.",
+              "projectTerms": {
+                "projectDuelTitle": "Игра с магическими дуэлями",
+                "projectDuelBody": "Игра от первого лица с применением заклинаний, магическими дуэлями и интерактивными боевыми механиками.",
+                "projectDeadlockTitle": "Мод для Deadlock",
+                "projectDeadlockBody": "Личный проект по моддингу Deadlock от Valve, в котором я изучаю способы изменять и настраивать игру.",
+                "projectBlenderTitle": "Коллекция 3D-ассетов в Blender",
+                "projectBlenderBody": "Коллекция оригинальных 3D-ассетов для игр, которую я создаю в Blender с упором на моделирование и подготовку геометрии для игр."
+              },
+              "kazakhLetters": false,
+              "cyrillicLetters": true,
+              "replacementGlyphs": false
+            },
+            {
+              "locale": "kk",
+              "width": 320,
+              "title": "Yegor Gorokvodatskiy — Ойын әзірлеу және 3D графика",
+              "description": "ҚБТУ-да «Ақпараттық жүйелер» бағдарламасы бойынша оқитын Yegor Gorokvodatskiy-дің портфолиосы. Ойын әзірлеу, ойын дизайны және 3D графика бойынша қазіргі жобалары.",
+              "navLabel": "Портфолио бөлімдері",
+              "languageLabel": "Тіл",
+              "keys": 63,
+              "sections": [
+                [
+                  "intro",
+                  "intro"
+                ],
+                [
+                  "education",
+                  "education"
+                ],
+                [
+                  "subjects",
+                  "subjects"
+                ],
+                [
+                  "activities",
+                  "activities"
+                ],
+                [
+                  "projects",
+                  "projects"
+                ],
+                [
+                  "plans",
+                  "plans"
+                ],
+                [
+                  "contact",
+                  "contact"
+                ],
+                [
+                  "privacy",
+                  "privacy"
+                ]
+              ],
+              "navigation": [
+                {
+                  "hash": "#intro",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#education",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#subjects",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#activities",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#projects",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#plans",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#contact",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#privacy",
+                  "lines": 1,
+                  "fits": true
+                }
+              ],
+              "clientWidth": 320,
+              "scrollWidth": 320,
+              "emailRecipient": "y_gorokhvodatskiuy@kbtu.kz",
+              "github": "https://github.com/ImNotAKomkommer",
+              "privacy": "Портфолиода дерек енгізу нысандары мен аналитика жоқ. Сайт коды cookie файлдарын орнатпайды, ал тіл таңдауы бет қайта жүктелгенге дейін ғана сақталады. GitHub пен электрондық пошта қызметінің өз құпиялық ережелері бар.",
+              "projectTerms": {
+                "projectDuelTitle": "Сиқырлы дуэльдер ойыны",
+                "projectDuelBody": "Сиқыр қолдануға, сиқырлы дуэльдерге және интерактивті шайқас механикаларына бағытталған бірінші жақтан ойналатын ойын.",
+                "projectDeadlockTitle": "Deadlock модификациясы",
+                "projectDeadlockBody": "Valve компаниясының Deadlock ойынын модификациялау және баптау жолдарын зерттейтін жеке жоба.",
+                "projectBlenderTitle": "Blender-дегі 3D ойын ресурстарының жинағы",
+                "projectBlenderBody": "Blender-де әзірленіп жатқан түпнұсқа 3D ойын ресурстарының жинағы. Негізгі бағыттары — модельдеу және ойынға дайын геометрия."
+              },
+              "kazakhLetters": true,
+              "cyrillicLetters": true,
+              "replacementGlyphs": false
+            }
+          ]
+        },
+        {
+          "width": 375,
+          "status": 200,
+          "reloadStatus": 200,
+          "initialEnglish": true,
+          "reloadEnglish": true,
+          "initialFocusChecks": 13,
+          "locales": [
+            {
+              "locale": "en",
+              "width": 375,
+              "title": "Yegor Gorokvodatskiy — Game Development and 3D Art",
+              "description": "Portfolio of Yegor Gorokvodatskiy, an Information Systems student at KBTU. Explore his ongoing work in game development, game design, and 3D art.",
+              "navLabel": "Portfolio sections",
+              "languageLabel": "Language",
+              "keys": 63,
+              "sections": [
+                [
+                  "intro",
+                  "intro"
+                ],
+                [
+                  "education",
+                  "education"
+                ],
+                [
+                  "subjects",
+                  "subjects"
+                ],
+                [
+                  "activities",
+                  "activities"
+                ],
+                [
+                  "projects",
+                  "projects"
+                ],
+                [
+                  "plans",
+                  "plans"
+                ],
+                [
+                  "contact",
+                  "contact"
+                ],
+                [
+                  "privacy",
+                  "privacy"
+                ]
+              ],
+              "navigation": [
+                {
+                  "hash": "#intro",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#education",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#subjects",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#activities",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#projects",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#plans",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#contact",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#privacy",
+                  "lines": 1,
+                  "fits": true
+                }
+              ],
+              "clientWidth": 375,
+              "scrollWidth": 375,
+              "emailRecipient": "y_gorokhvodatskiuy@kbtu.kz",
+              "github": "https://github.com/ImNotAKomkommer",
+              "privacy": "This portfolio has no forms or analytics. The site code sets no cookies and keeps your language choice only until the page reloads. GitHub and your email provider handle interactions under their own privacy policies.",
+              "projectTerms": {
+                "projectDuelTitle": "Magic Duel Game",
+                "projectDuelBody": "A first-person magic combat game focused on spellcasting, magical duels, and interactive combat mechanics.",
+                "projectDeadlockTitle": "Deadlock Mod Project",
+                "projectDeadlockBody": "A personal modding project for Valve’s Deadlock, exploring game modification and customization.",
+                "projectBlenderTitle": "Blender Asset Collection",
+                "projectBlenderBody": "A collection of original 3D game assets in development in Blender, focused on modelling and game-ready geometry."
+              },
+              "kazakhLetters": false,
+              "cyrillicLetters": false,
+              "replacementGlyphs": false,
+              "screenshot": "screenshots/chromium-en-375.png",
+              "activations": {
+                "pointer": 8,
+                "keyboard": 8
+              }
+            },
+            {
+              "locale": "ru",
+              "width": 375,
+              "title": "Yegor Gorokvodatskiy — Разработка игр и 3D-графика",
+              "description": "Портфолио Yegor Gorokvodatskiy, студента программы «Информационные системы» КБТУ. Текущие проекты по разработке игр, гейм-дизайну и 3D-графике.",
+              "navLabel": "Разделы портфолио",
+              "languageLabel": "Язык",
+              "keys": 63,
+              "sections": [
+                [
+                  "intro",
+                  "intro"
+                ],
+                [
+                  "education",
+                  "education"
+                ],
+                [
+                  "subjects",
+                  "subjects"
+                ],
+                [
+                  "activities",
+                  "activities"
+                ],
+                [
+                  "projects",
+                  "projects"
+                ],
+                [
+                  "plans",
+                  "plans"
+                ],
+                [
+                  "contact",
+                  "contact"
+                ],
+                [
+                  "privacy",
+                  "privacy"
+                ]
+              ],
+              "navigation": [
+                {
+                  "hash": "#intro",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#education",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#subjects",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#activities",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#projects",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#plans",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#contact",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#privacy",
+                  "lines": 1,
+                  "fits": true
+                }
+              ],
+              "clientWidth": 375,
+              "scrollWidth": 375,
+              "emailRecipient": "y_gorokhvodatskiuy@kbtu.kz",
+              "github": "https://github.com/ImNotAKomkommer",
+              "privacy": "В портфолио нет форм и аналитики. Код сайта не устанавливает файлы cookie, а выбор языка действует до перезагрузки страницы. При переходе на GitHub или использовании почты действуют правила конфиденциальности этих сервисов.",
+              "projectTerms": {
+                "projectDuelTitle": "Игра с магическими дуэлями",
+                "projectDuelBody": "Игра от первого лица с применением заклинаний, магическими дуэлями и интерактивными боевыми механиками.",
+                "projectDeadlockTitle": "Мод для Deadlock",
+                "projectDeadlockBody": "Личный проект по моддингу Deadlock от Valve, в котором я изучаю способы изменять и настраивать игру.",
+                "projectBlenderTitle": "Коллекция 3D-ассетов в Blender",
+                "projectBlenderBody": "Коллекция оригинальных 3D-ассетов для игр, которую я создаю в Blender с упором на моделирование и подготовку геометрии для игр."
+              },
+              "kazakhLetters": false,
+              "cyrillicLetters": true,
+              "replacementGlyphs": false,
+              "screenshot": "screenshots/chromium-ru-375.png",
+              "activations": {
+                "pointer": 8,
+                "keyboard": 8
+              }
+            },
+            {
+              "locale": "kk",
+              "width": 375,
+              "title": "Yegor Gorokvodatskiy — Ойын әзірлеу және 3D графика",
+              "description": "ҚБТУ-да «Ақпараттық жүйелер» бағдарламасы бойынша оқитын Yegor Gorokvodatskiy-дің портфолиосы. Ойын әзірлеу, ойын дизайны және 3D графика бойынша қазіргі жобалары.",
+              "navLabel": "Портфолио бөлімдері",
+              "languageLabel": "Тіл",
+              "keys": 63,
+              "sections": [
+                [
+                  "intro",
+                  "intro"
+                ],
+                [
+                  "education",
+                  "education"
+                ],
+                [
+                  "subjects",
+                  "subjects"
+                ],
+                [
+                  "activities",
+                  "activities"
+                ],
+                [
+                  "projects",
+                  "projects"
+                ],
+                [
+                  "plans",
+                  "plans"
+                ],
+                [
+                  "contact",
+                  "contact"
+                ],
+                [
+                  "privacy",
+                  "privacy"
+                ]
+              ],
+              "navigation": [
+                {
+                  "hash": "#intro",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#education",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#subjects",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#activities",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#projects",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#plans",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#contact",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#privacy",
+                  "lines": 1,
+                  "fits": true
+                }
+              ],
+              "clientWidth": 375,
+              "scrollWidth": 375,
+              "emailRecipient": "y_gorokhvodatskiuy@kbtu.kz",
+              "github": "https://github.com/ImNotAKomkommer",
+              "privacy": "Портфолиода дерек енгізу нысандары мен аналитика жоқ. Сайт коды cookie файлдарын орнатпайды, ал тіл таңдауы бет қайта жүктелгенге дейін ғана сақталады. GitHub пен электрондық пошта қызметінің өз құпиялық ережелері бар.",
+              "projectTerms": {
+                "projectDuelTitle": "Сиқырлы дуэльдер ойыны",
+                "projectDuelBody": "Сиқыр қолдануға, сиқырлы дуэльдерге және интерактивті шайқас механикаларына бағытталған бірінші жақтан ойналатын ойын.",
+                "projectDeadlockTitle": "Deadlock модификациясы",
+                "projectDeadlockBody": "Valve компаниясының Deadlock ойынын модификациялау және баптау жолдарын зерттейтін жеке жоба.",
+                "projectBlenderTitle": "Blender-дегі 3D ойын ресурстарының жинағы",
+                "projectBlenderBody": "Blender-де әзірленіп жатқан түпнұсқа 3D ойын ресурстарының жинағы. Негізгі бағыттары — модельдеу және ойынға дайын геометрия."
+              },
+              "kazakhLetters": true,
+              "cyrillicLetters": true,
+              "replacementGlyphs": false,
+              "screenshot": "screenshots/chromium-kk-375.png",
+              "activations": {
+                "pointer": 8,
+                "keyboard": 8
+              }
+            }
+          ]
+        },
+        {
+          "width": 480,
+          "status": 200,
+          "reloadStatus": 200,
+          "initialEnglish": true,
+          "reloadEnglish": true,
+          "initialFocusChecks": 0,
+          "locales": [
+            {
+              "locale": "en",
+              "width": 480,
+              "title": "Yegor Gorokvodatskiy — Game Development and 3D Art",
+              "description": "Portfolio of Yegor Gorokvodatskiy, an Information Systems student at KBTU. Explore his ongoing work in game development, game design, and 3D art.",
+              "navLabel": "Portfolio sections",
+              "languageLabel": "Language",
+              "keys": 63,
+              "sections": [
+                [
+                  "intro",
+                  "intro"
+                ],
+                [
+                  "education",
+                  "education"
+                ],
+                [
+                  "subjects",
+                  "subjects"
+                ],
+                [
+                  "activities",
+                  "activities"
+                ],
+                [
+                  "projects",
+                  "projects"
+                ],
+                [
+                  "plans",
+                  "plans"
+                ],
+                [
+                  "contact",
+                  "contact"
+                ],
+                [
+                  "privacy",
+                  "privacy"
+                ]
+              ],
+              "navigation": [
+                {
+                  "hash": "#intro",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#education",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#subjects",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#activities",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#projects",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#plans",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#contact",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#privacy",
+                  "lines": 1,
+                  "fits": true
+                }
+              ],
+              "clientWidth": 480,
+              "scrollWidth": 480,
+              "emailRecipient": "y_gorokhvodatskiuy@kbtu.kz",
+              "github": "https://github.com/ImNotAKomkommer",
+              "privacy": "This portfolio has no forms or analytics. The site code sets no cookies and keeps your language choice only until the page reloads. GitHub and your email provider handle interactions under their own privacy policies.",
+              "projectTerms": {
+                "projectDuelTitle": "Magic Duel Game",
+                "projectDuelBody": "A first-person magic combat game focused on spellcasting, magical duels, and interactive combat mechanics.",
+                "projectDeadlockTitle": "Deadlock Mod Project",
+                "projectDeadlockBody": "A personal modding project for Valve’s Deadlock, exploring game modification and customization.",
+                "projectBlenderTitle": "Blender Asset Collection",
+                "projectBlenderBody": "A collection of original 3D game assets in development in Blender, focused on modelling and game-ready geometry."
+              },
+              "kazakhLetters": false,
+              "cyrillicLetters": false,
+              "replacementGlyphs": false
+            },
+            {
+              "locale": "ru",
+              "width": 480,
+              "title": "Yegor Gorokvodatskiy — Разработка игр и 3D-графика",
+              "description": "Портфолио Yegor Gorokvodatskiy, студента программы «Информационные системы» КБТУ. Текущие проекты по разработке игр, гейм-дизайну и 3D-графике.",
+              "navLabel": "Разделы портфолио",
+              "languageLabel": "Язык",
+              "keys": 63,
+              "sections": [
+                [
+                  "intro",
+                  "intro"
+                ],
+                [
+                  "education",
+                  "education"
+                ],
+                [
+                  "subjects",
+                  "subjects"
+                ],
+                [
+                  "activities",
+                  "activities"
+                ],
+                [
+                  "projects",
+                  "projects"
+                ],
+                [
+                  "plans",
+                  "plans"
+                ],
+                [
+                  "contact",
+                  "contact"
+                ],
+                [
+                  "privacy",
+                  "privacy"
+                ]
+              ],
+              "navigation": [
+                {
+                  "hash": "#intro",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#education",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#subjects",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#activities",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#projects",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#plans",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#contact",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#privacy",
+                  "lines": 1,
+                  "fits": true
+                }
+              ],
+              "clientWidth": 480,
+              "scrollWidth": 480,
+              "emailRecipient": "y_gorokhvodatskiuy@kbtu.kz",
+              "github": "https://github.com/ImNotAKomkommer",
+              "privacy": "В портфолио нет форм и аналитики. Код сайта не устанавливает файлы cookie, а выбор языка действует до перезагрузки страницы. При переходе на GitHub или использовании почты действуют правила конфиденциальности этих сервисов.",
+              "projectTerms": {
+                "projectDuelTitle": "Игра с магическими дуэлями",
+                "projectDuelBody": "Игра от первого лица с применением заклинаний, магическими дуэлями и интерактивными боевыми механиками.",
+                "projectDeadlockTitle": "Мод для Deadlock",
+                "projectDeadlockBody": "Личный проект по моддингу Deadlock от Valve, в котором я изучаю способы изменять и настраивать игру.",
+                "projectBlenderTitle": "Коллекция 3D-ассетов в Blender",
+                "projectBlenderBody": "Коллекция оригинальных 3D-ассетов для игр, которую я создаю в Blender с упором на моделирование и подготовку геометрии для игр."
+              },
+              "kazakhLetters": false,
+              "cyrillicLetters": true,
+              "replacementGlyphs": false
+            },
+            {
+              "locale": "kk",
+              "width": 480,
+              "title": "Yegor Gorokvodatskiy — Ойын әзірлеу және 3D графика",
+              "description": "ҚБТУ-да «Ақпараттық жүйелер» бағдарламасы бойынша оқитын Yegor Gorokvodatskiy-дің портфолиосы. Ойын әзірлеу, ойын дизайны және 3D графика бойынша қазіргі жобалары.",
+              "navLabel": "Портфолио бөлімдері",
+              "languageLabel": "Тіл",
+              "keys": 63,
+              "sections": [
+                [
+                  "intro",
+                  "intro"
+                ],
+                [
+                  "education",
+                  "education"
+                ],
+                [
+                  "subjects",
+                  "subjects"
+                ],
+                [
+                  "activities",
+                  "activities"
+                ],
+                [
+                  "projects",
+                  "projects"
+                ],
+                [
+                  "plans",
+                  "plans"
+                ],
+                [
+                  "contact",
+                  "contact"
+                ],
+                [
+                  "privacy",
+                  "privacy"
+                ]
+              ],
+              "navigation": [
+                {
+                  "hash": "#intro",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#education",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#subjects",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#activities",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#projects",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#plans",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#contact",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#privacy",
+                  "lines": 1,
+                  "fits": true
+                }
+              ],
+              "clientWidth": 480,
+              "scrollWidth": 480,
+              "emailRecipient": "y_gorokhvodatskiuy@kbtu.kz",
+              "github": "https://github.com/ImNotAKomkommer",
+              "privacy": "Портфолиода дерек енгізу нысандары мен аналитика жоқ. Сайт коды cookie файлдарын орнатпайды, ал тіл таңдауы бет қайта жүктелгенге дейін ғана сақталады. GitHub пен электрондық пошта қызметінің өз құпиялық ережелері бар.",
+              "projectTerms": {
+                "projectDuelTitle": "Сиқырлы дуэльдер ойыны",
+                "projectDuelBody": "Сиқыр қолдануға, сиқырлы дуэльдерге және интерактивті шайқас механикаларына бағытталған бірінші жақтан ойналатын ойын.",
+                "projectDeadlockTitle": "Deadlock модификациясы",
+                "projectDeadlockBody": "Valve компаниясының Deadlock ойынын модификациялау және баптау жолдарын зерттейтін жеке жоба.",
+                "projectBlenderTitle": "Blender-дегі 3D ойын ресурстарының жинағы",
+                "projectBlenderBody": "Blender-де әзірленіп жатқан түпнұсқа 3D ойын ресурстарының жинағы. Негізгі бағыттары — модельдеу және ойынға дайын геометрия."
+              },
+              "kazakhLetters": true,
+              "cyrillicLetters": true,
+              "replacementGlyphs": false
+            }
+          ]
+        },
+        {
+          "width": 768,
+          "status": 200,
+          "reloadStatus": 200,
+          "initialEnglish": true,
+          "reloadEnglish": true,
+          "initialFocusChecks": 0,
+          "locales": [
+            {
+              "locale": "en",
+              "width": 768,
+              "title": "Yegor Gorokvodatskiy — Game Development and 3D Art",
+              "description": "Portfolio of Yegor Gorokvodatskiy, an Information Systems student at KBTU. Explore his ongoing work in game development, game design, and 3D art.",
+              "navLabel": "Portfolio sections",
+              "languageLabel": "Language",
+              "keys": 63,
+              "sections": [
+                [
+                  "intro",
+                  "intro"
+                ],
+                [
+                  "education",
+                  "education"
+                ],
+                [
+                  "subjects",
+                  "subjects"
+                ],
+                [
+                  "activities",
+                  "activities"
+                ],
+                [
+                  "projects",
+                  "projects"
+                ],
+                [
+                  "plans",
+                  "plans"
+                ],
+                [
+                  "contact",
+                  "contact"
+                ],
+                [
+                  "privacy",
+                  "privacy"
+                ]
+              ],
+              "navigation": [
+                {
+                  "hash": "#intro",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#education",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#subjects",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#activities",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#projects",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#plans",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#contact",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#privacy",
+                  "lines": 1,
+                  "fits": true
+                }
+              ],
+              "clientWidth": 768,
+              "scrollWidth": 768,
+              "emailRecipient": "y_gorokhvodatskiuy@kbtu.kz",
+              "github": "https://github.com/ImNotAKomkommer",
+              "privacy": "This portfolio has no forms or analytics. The site code sets no cookies and keeps your language choice only until the page reloads. GitHub and your email provider handle interactions under their own privacy policies.",
+              "projectTerms": {
+                "projectDuelTitle": "Magic Duel Game",
+                "projectDuelBody": "A first-person magic combat game focused on spellcasting, magical duels, and interactive combat mechanics.",
+                "projectDeadlockTitle": "Deadlock Mod Project",
+                "projectDeadlockBody": "A personal modding project for Valve’s Deadlock, exploring game modification and customization.",
+                "projectBlenderTitle": "Blender Asset Collection",
+                "projectBlenderBody": "A collection of original 3D game assets in development in Blender, focused on modelling and game-ready geometry."
+              },
+              "kazakhLetters": false,
+              "cyrillicLetters": false,
+              "replacementGlyphs": false
+            },
+            {
+              "locale": "ru",
+              "width": 768,
+              "title": "Yegor Gorokvodatskiy — Разработка игр и 3D-графика",
+              "description": "Портфолио Yegor Gorokvodatskiy, студента программы «Информационные системы» КБТУ. Текущие проекты по разработке игр, гейм-дизайну и 3D-графике.",
+              "navLabel": "Разделы портфолио",
+              "languageLabel": "Язык",
+              "keys": 63,
+              "sections": [
+                [
+                  "intro",
+                  "intro"
+                ],
+                [
+                  "education",
+                  "education"
+                ],
+                [
+                  "subjects",
+                  "subjects"
+                ],
+                [
+                  "activities",
+                  "activities"
+                ],
+                [
+                  "projects",
+                  "projects"
+                ],
+                [
+                  "plans",
+                  "plans"
+                ],
+                [
+                  "contact",
+                  "contact"
+                ],
+                [
+                  "privacy",
+                  "privacy"
+                ]
+              ],
+              "navigation": [
+                {
+                  "hash": "#intro",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#education",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#subjects",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#activities",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#projects",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#plans",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#contact",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#privacy",
+                  "lines": 1,
+                  "fits": true
+                }
+              ],
+              "clientWidth": 768,
+              "scrollWidth": 768,
+              "emailRecipient": "y_gorokhvodatskiuy@kbtu.kz",
+              "github": "https://github.com/ImNotAKomkommer",
+              "privacy": "В портфолио нет форм и аналитики. Код сайта не устанавливает файлы cookie, а выбор языка действует до перезагрузки страницы. При переходе на GitHub или использовании почты действуют правила конфиденциальности этих сервисов.",
+              "projectTerms": {
+                "projectDuelTitle": "Игра с магическими дуэлями",
+                "projectDuelBody": "Игра от первого лица с применением заклинаний, магическими дуэлями и интерактивными боевыми механиками.",
+                "projectDeadlockTitle": "Мод для Deadlock",
+                "projectDeadlockBody": "Личный проект по моддингу Deadlock от Valve, в котором я изучаю способы изменять и настраивать игру.",
+                "projectBlenderTitle": "Коллекция 3D-ассетов в Blender",
+                "projectBlenderBody": "Коллекция оригинальных 3D-ассетов для игр, которую я создаю в Blender с упором на моделирование и подготовку геометрии для игр."
+              },
+              "kazakhLetters": false,
+              "cyrillicLetters": true,
+              "replacementGlyphs": false
+            },
+            {
+              "locale": "kk",
+              "width": 768,
+              "title": "Yegor Gorokvodatskiy — Ойын әзірлеу және 3D графика",
+              "description": "ҚБТУ-да «Ақпараттық жүйелер» бағдарламасы бойынша оқитын Yegor Gorokvodatskiy-дің портфолиосы. Ойын әзірлеу, ойын дизайны және 3D графика бойынша қазіргі жобалары.",
+              "navLabel": "Портфолио бөлімдері",
+              "languageLabel": "Тіл",
+              "keys": 63,
+              "sections": [
+                [
+                  "intro",
+                  "intro"
+                ],
+                [
+                  "education",
+                  "education"
+                ],
+                [
+                  "subjects",
+                  "subjects"
+                ],
+                [
+                  "activities",
+                  "activities"
+                ],
+                [
+                  "projects",
+                  "projects"
+                ],
+                [
+                  "plans",
+                  "plans"
+                ],
+                [
+                  "contact",
+                  "contact"
+                ],
+                [
+                  "privacy",
+                  "privacy"
+                ]
+              ],
+              "navigation": [
+                {
+                  "hash": "#intro",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#education",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#subjects",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#activities",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#projects",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#plans",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#contact",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#privacy",
+                  "lines": 1,
+                  "fits": true
+                }
+              ],
+              "clientWidth": 768,
+              "scrollWidth": 768,
+              "emailRecipient": "y_gorokhvodatskiuy@kbtu.kz",
+              "github": "https://github.com/ImNotAKomkommer",
+              "privacy": "Портфолиода дерек енгізу нысандары мен аналитика жоқ. Сайт коды cookie файлдарын орнатпайды, ал тіл таңдауы бет қайта жүктелгенге дейін ғана сақталады. GitHub пен электрондық пошта қызметінің өз құпиялық ережелері бар.",
+              "projectTerms": {
+                "projectDuelTitle": "Сиқырлы дуэльдер ойыны",
+                "projectDuelBody": "Сиқыр қолдануға, сиқырлы дуэльдерге және интерактивті шайқас механикаларына бағытталған бірінші жақтан ойналатын ойын.",
+                "projectDeadlockTitle": "Deadlock модификациясы",
+                "projectDeadlockBody": "Valve компаниясының Deadlock ойынын модификациялау және баптау жолдарын зерттейтін жеке жоба.",
+                "projectBlenderTitle": "Blender-дегі 3D ойын ресурстарының жинағы",
+                "projectBlenderBody": "Blender-де әзірленіп жатқан түпнұсқа 3D ойын ресурстарының жинағы. Негізгі бағыттары — модельдеу және ойынға дайын геометрия."
+              },
+              "kazakhLetters": true,
+              "cyrillicLetters": true,
+              "replacementGlyphs": false
+            }
+          ]
+        },
+        {
+          "width": 1024,
+          "status": 200,
+          "reloadStatus": 200,
+          "initialEnglish": true,
+          "reloadEnglish": true,
+          "initialFocusChecks": 0,
+          "locales": [
+            {
+              "locale": "en",
+              "width": 1024,
+              "title": "Yegor Gorokvodatskiy — Game Development and 3D Art",
+              "description": "Portfolio of Yegor Gorokvodatskiy, an Information Systems student at KBTU. Explore his ongoing work in game development, game design, and 3D art.",
+              "navLabel": "Portfolio sections",
+              "languageLabel": "Language",
+              "keys": 63,
+              "sections": [
+                [
+                  "intro",
+                  "intro"
+                ],
+                [
+                  "education",
+                  "education"
+                ],
+                [
+                  "subjects",
+                  "subjects"
+                ],
+                [
+                  "activities",
+                  "activities"
+                ],
+                [
+                  "projects",
+                  "projects"
+                ],
+                [
+                  "plans",
+                  "plans"
+                ],
+                [
+                  "contact",
+                  "contact"
+                ],
+                [
+                  "privacy",
+                  "privacy"
+                ]
+              ],
+              "navigation": [
+                {
+                  "hash": "#intro",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#education",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#subjects",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#activities",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#projects",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#plans",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#contact",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#privacy",
+                  "lines": 1,
+                  "fits": true
+                }
+              ],
+              "clientWidth": 1024,
+              "scrollWidth": 1024,
+              "emailRecipient": "y_gorokhvodatskiuy@kbtu.kz",
+              "github": "https://github.com/ImNotAKomkommer",
+              "privacy": "This portfolio has no forms or analytics. The site code sets no cookies and keeps your language choice only until the page reloads. GitHub and your email provider handle interactions under their own privacy policies.",
+              "projectTerms": {
+                "projectDuelTitle": "Magic Duel Game",
+                "projectDuelBody": "A first-person magic combat game focused on spellcasting, magical duels, and interactive combat mechanics.",
+                "projectDeadlockTitle": "Deadlock Mod Project",
+                "projectDeadlockBody": "A personal modding project for Valve’s Deadlock, exploring game modification and customization.",
+                "projectBlenderTitle": "Blender Asset Collection",
+                "projectBlenderBody": "A collection of original 3D game assets in development in Blender, focused on modelling and game-ready geometry."
+              },
+              "kazakhLetters": false,
+              "cyrillicLetters": false,
+              "replacementGlyphs": false
+            },
+            {
+              "locale": "ru",
+              "width": 1024,
+              "title": "Yegor Gorokvodatskiy — Разработка игр и 3D-графика",
+              "description": "Портфолио Yegor Gorokvodatskiy, студента программы «Информационные системы» КБТУ. Текущие проекты по разработке игр, гейм-дизайну и 3D-графике.",
+              "navLabel": "Разделы портфолио",
+              "languageLabel": "Язык",
+              "keys": 63,
+              "sections": [
+                [
+                  "intro",
+                  "intro"
+                ],
+                [
+                  "education",
+                  "education"
+                ],
+                [
+                  "subjects",
+                  "subjects"
+                ],
+                [
+                  "activities",
+                  "activities"
+                ],
+                [
+                  "projects",
+                  "projects"
+                ],
+                [
+                  "plans",
+                  "plans"
+                ],
+                [
+                  "contact",
+                  "contact"
+                ],
+                [
+                  "privacy",
+                  "privacy"
+                ]
+              ],
+              "navigation": [
+                {
+                  "hash": "#intro",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#education",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#subjects",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#activities",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#projects",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#plans",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#contact",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#privacy",
+                  "lines": 1,
+                  "fits": true
+                }
+              ],
+              "clientWidth": 1024,
+              "scrollWidth": 1024,
+              "emailRecipient": "y_gorokhvodatskiuy@kbtu.kz",
+              "github": "https://github.com/ImNotAKomkommer",
+              "privacy": "В портфолио нет форм и аналитики. Код сайта не устанавливает файлы cookie, а выбор языка действует до перезагрузки страницы. При переходе на GitHub или использовании почты действуют правила конфиденциальности этих сервисов.",
+              "projectTerms": {
+                "projectDuelTitle": "Игра с магическими дуэлями",
+                "projectDuelBody": "Игра от первого лица с применением заклинаний, магическими дуэлями и интерактивными боевыми механиками.",
+                "projectDeadlockTitle": "Мод для Deadlock",
+                "projectDeadlockBody": "Личный проект по моддингу Deadlock от Valve, в котором я изучаю способы изменять и настраивать игру.",
+                "projectBlenderTitle": "Коллекция 3D-ассетов в Blender",
+                "projectBlenderBody": "Коллекция оригинальных 3D-ассетов для игр, которую я создаю в Blender с упором на моделирование и подготовку геометрии для игр."
+              },
+              "kazakhLetters": false,
+              "cyrillicLetters": true,
+              "replacementGlyphs": false
+            },
+            {
+              "locale": "kk",
+              "width": 1024,
+              "title": "Yegor Gorokvodatskiy — Ойын әзірлеу және 3D графика",
+              "description": "ҚБТУ-да «Ақпараттық жүйелер» бағдарламасы бойынша оқитын Yegor Gorokvodatskiy-дің портфолиосы. Ойын әзірлеу, ойын дизайны және 3D графика бойынша қазіргі жобалары.",
+              "navLabel": "Портфолио бөлімдері",
+              "languageLabel": "Тіл",
+              "keys": 63,
+              "sections": [
+                [
+                  "intro",
+                  "intro"
+                ],
+                [
+                  "education",
+                  "education"
+                ],
+                [
+                  "subjects",
+                  "subjects"
+                ],
+                [
+                  "activities",
+                  "activities"
+                ],
+                [
+                  "projects",
+                  "projects"
+                ],
+                [
+                  "plans",
+                  "plans"
+                ],
+                [
+                  "contact",
+                  "contact"
+                ],
+                [
+                  "privacy",
+                  "privacy"
+                ]
+              ],
+              "navigation": [
+                {
+                  "hash": "#intro",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#education",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#subjects",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#activities",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#projects",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#plans",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#contact",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#privacy",
+                  "lines": 1,
+                  "fits": true
+                }
+              ],
+              "clientWidth": 1024,
+              "scrollWidth": 1024,
+              "emailRecipient": "y_gorokhvodatskiuy@kbtu.kz",
+              "github": "https://github.com/ImNotAKomkommer",
+              "privacy": "Портфолиода дерек енгізу нысандары мен аналитика жоқ. Сайт коды cookie файлдарын орнатпайды, ал тіл таңдауы бет қайта жүктелгенге дейін ғана сақталады. GitHub пен электрондық пошта қызметінің өз құпиялық ережелері бар.",
+              "projectTerms": {
+                "projectDuelTitle": "Сиқырлы дуэльдер ойыны",
+                "projectDuelBody": "Сиқыр қолдануға, сиқырлы дуэльдерге және интерактивті шайқас механикаларына бағытталған бірінші жақтан ойналатын ойын.",
+                "projectDeadlockTitle": "Deadlock модификациясы",
+                "projectDeadlockBody": "Valve компаниясының Deadlock ойынын модификациялау және баптау жолдарын зерттейтін жеке жоба.",
+                "projectBlenderTitle": "Blender-дегі 3D ойын ресурстарының жинағы",
+                "projectBlenderBody": "Blender-де әзірленіп жатқан түпнұсқа 3D ойын ресурстарының жинағы. Негізгі бағыттары — модельдеу және ойынға дайын геометрия."
+              },
+              "kazakhLetters": true,
+              "cyrillicLetters": true,
+              "replacementGlyphs": false
+            }
+          ]
+        },
+        {
+          "width": 1440,
+          "status": 200,
+          "reloadStatus": 200,
+          "initialEnglish": true,
+          "reloadEnglish": true,
+          "initialFocusChecks": 13,
+          "locales": [
+            {
+              "locale": "en",
+              "width": 1440,
+              "title": "Yegor Gorokvodatskiy — Game Development and 3D Art",
+              "description": "Portfolio of Yegor Gorokvodatskiy, an Information Systems student at KBTU. Explore his ongoing work in game development, game design, and 3D art.",
+              "navLabel": "Portfolio sections",
+              "languageLabel": "Language",
+              "keys": 63,
+              "sections": [
+                [
+                  "intro",
+                  "intro"
+                ],
+                [
+                  "education",
+                  "education"
+                ],
+                [
+                  "subjects",
+                  "subjects"
+                ],
+                [
+                  "activities",
+                  "activities"
+                ],
+                [
+                  "projects",
+                  "projects"
+                ],
+                [
+                  "plans",
+                  "plans"
+                ],
+                [
+                  "contact",
+                  "contact"
+                ],
+                [
+                  "privacy",
+                  "privacy"
+                ]
+              ],
+              "navigation": [
+                {
+                  "hash": "#intro",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#education",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#subjects",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#activities",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#projects",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#plans",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#contact",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#privacy",
+                  "lines": 1,
+                  "fits": true
+                }
+              ],
+              "clientWidth": 1440,
+              "scrollWidth": 1440,
+              "emailRecipient": "y_gorokhvodatskiuy@kbtu.kz",
+              "github": "https://github.com/ImNotAKomkommer",
+              "privacy": "This portfolio has no forms or analytics. The site code sets no cookies and keeps your language choice only until the page reloads. GitHub and your email provider handle interactions under their own privacy policies.",
+              "projectTerms": {
+                "projectDuelTitle": "Magic Duel Game",
+                "projectDuelBody": "A first-person magic combat game focused on spellcasting, magical duels, and interactive combat mechanics.",
+                "projectDeadlockTitle": "Deadlock Mod Project",
+                "projectDeadlockBody": "A personal modding project for Valve’s Deadlock, exploring game modification and customization.",
+                "projectBlenderTitle": "Blender Asset Collection",
+                "projectBlenderBody": "A collection of original 3D game assets in development in Blender, focused on modelling and game-ready geometry."
+              },
+              "kazakhLetters": false,
+              "cyrillicLetters": false,
+              "replacementGlyphs": false,
+              "screenshot": "screenshots/chromium-en-1440.png",
+              "activations": {
+                "pointer": 8,
+                "keyboard": 8
+              }
+            },
+            {
+              "locale": "ru",
+              "width": 1440,
+              "title": "Yegor Gorokvodatskiy — Разработка игр и 3D-графика",
+              "description": "Портфолио Yegor Gorokvodatskiy, студента программы «Информационные системы» КБТУ. Текущие проекты по разработке игр, гейм-дизайну и 3D-графике.",
+              "navLabel": "Разделы портфолио",
+              "languageLabel": "Язык",
+              "keys": 63,
+              "sections": [
+                [
+                  "intro",
+                  "intro"
+                ],
+                [
+                  "education",
+                  "education"
+                ],
+                [
+                  "subjects",
+                  "subjects"
+                ],
+                [
+                  "activities",
+                  "activities"
+                ],
+                [
+                  "projects",
+                  "projects"
+                ],
+                [
+                  "plans",
+                  "plans"
+                ],
+                [
+                  "contact",
+                  "contact"
+                ],
+                [
+                  "privacy",
+                  "privacy"
+                ]
+              ],
+              "navigation": [
+                {
+                  "hash": "#intro",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#education",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#subjects",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#activities",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#projects",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#plans",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#contact",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#privacy",
+                  "lines": 1,
+                  "fits": true
+                }
+              ],
+              "clientWidth": 1440,
+              "scrollWidth": 1440,
+              "emailRecipient": "y_gorokhvodatskiuy@kbtu.kz",
+              "github": "https://github.com/ImNotAKomkommer",
+              "privacy": "В портфолио нет форм и аналитики. Код сайта не устанавливает файлы cookie, а выбор языка действует до перезагрузки страницы. При переходе на GitHub или использовании почты действуют правила конфиденциальности этих сервисов.",
+              "projectTerms": {
+                "projectDuelTitle": "Игра с магическими дуэлями",
+                "projectDuelBody": "Игра от первого лица с применением заклинаний, магическими дуэлями и интерактивными боевыми механиками.",
+                "projectDeadlockTitle": "Мод для Deadlock",
+                "projectDeadlockBody": "Личный проект по моддингу Deadlock от Valve, в котором я изучаю способы изменять и настраивать игру.",
+                "projectBlenderTitle": "Коллекция 3D-ассетов в Blender",
+                "projectBlenderBody": "Коллекция оригинальных 3D-ассетов для игр, которую я создаю в Blender с упором на моделирование и подготовку геометрии для игр."
+              },
+              "kazakhLetters": false,
+              "cyrillicLetters": true,
+              "replacementGlyphs": false,
+              "screenshot": "screenshots/chromium-ru-1440.png",
+              "activations": {
+                "pointer": 8,
+                "keyboard": 8
+              }
+            },
+            {
+              "locale": "kk",
+              "width": 1440,
+              "title": "Yegor Gorokvodatskiy — Ойын әзірлеу және 3D графика",
+              "description": "ҚБТУ-да «Ақпараттық жүйелер» бағдарламасы бойынша оқитын Yegor Gorokvodatskiy-дің портфолиосы. Ойын әзірлеу, ойын дизайны және 3D графика бойынша қазіргі жобалары.",
+              "navLabel": "Портфолио бөлімдері",
+              "languageLabel": "Тіл",
+              "keys": 63,
+              "sections": [
+                [
+                  "intro",
+                  "intro"
+                ],
+                [
+                  "education",
+                  "education"
+                ],
+                [
+                  "subjects",
+                  "subjects"
+                ],
+                [
+                  "activities",
+                  "activities"
+                ],
+                [
+                  "projects",
+                  "projects"
+                ],
+                [
+                  "plans",
+                  "plans"
+                ],
+                [
+                  "contact",
+                  "contact"
+                ],
+                [
+                  "privacy",
+                  "privacy"
+                ]
+              ],
+              "navigation": [
+                {
+                  "hash": "#intro",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#education",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#subjects",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#activities",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#projects",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#plans",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#contact",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#privacy",
+                  "lines": 1,
+                  "fits": true
+                }
+              ],
+              "clientWidth": 1440,
+              "scrollWidth": 1440,
+              "emailRecipient": "y_gorokhvodatskiuy@kbtu.kz",
+              "github": "https://github.com/ImNotAKomkommer",
+              "privacy": "Портфолиода дерек енгізу нысандары мен аналитика жоқ. Сайт коды cookie файлдарын орнатпайды, ал тіл таңдауы бет қайта жүктелгенге дейін ғана сақталады. GitHub пен электрондық пошта қызметінің өз құпиялық ережелері бар.",
+              "projectTerms": {
+                "projectDuelTitle": "Сиқырлы дуэльдер ойыны",
+                "projectDuelBody": "Сиқыр қолдануға, сиқырлы дуэльдерге және интерактивті шайқас механикаларына бағытталған бірінші жақтан ойналатын ойын.",
+                "projectDeadlockTitle": "Deadlock модификациясы",
+                "projectDeadlockBody": "Valve компаниясының Deadlock ойынын модификациялау және баптау жолдарын зерттейтін жеке жоба.",
+                "projectBlenderTitle": "Blender-дегі 3D ойын ресурстарының жинағы",
+                "projectBlenderBody": "Blender-де әзірленіп жатқан түпнұсқа 3D ойын ресурстарының жинағы. Негізгі бағыттары — модельдеу және ойынға дайын геометрия."
+              },
+              "kazakhLetters": true,
+              "cyrillicLetters": true,
+              "replacementGlyphs": false,
+              "screenshot": "screenshots/chromium-kk-1440.png",
+              "activations": {
+                "pointer": 8,
+                "keyboard": 8
+              }
+            }
+          ]
+        }
+      ],
+      "errors": [],
+      "version": "158.0.8127.108",
+      "bootstrap": {
+        "responses": [
+          {
+            "url": "https://imnotakomkommer.gamer.free/",
+            "status": 200,
+            "resource": "document"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/aes.js",
+            "status": 200,
+            "resource": "script"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/?i=1",
+            "status": 200,
+            "resource": "document"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/styles.css",
+            "status": 200,
+            "resource": "stylesheet"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/site.js",
+            "status": 200,
+            "resource": "script"
+          }
+        ],
+        "failures": [],
+        "console": [],
+        "errors": []
+      },
+      "https": {
+        "certificateValidation": true,
+        "secureContext": true,
+        "landingUrl": "https://imnotakomkommer.gamer.free/?i=1"
+      },
+      "files": [
+        {
+          "name": "index.html",
+          "request": "/index.html",
+          "expectedBytes": 10834,
+          "expectedSha256": "276505fddfb233b0942e321bdf01863eb92f72e7061b01d1bda6556ed7b50306",
+          "status": 200,
+          "finalUrl": "https://imnotakomkommer.gamer.free/index.html",
+          "contentType": "text/html; charset=UTF-8",
+          "cacheControl": "max-age=2592000, public, proxy-revalidate",
+          "age": null,
+          "observedBytes": 10834,
+          "observedSha256": "276505fddfb233b0942e321bdf01863eb92f72e7061b01d1bda6556ed7b50306",
+          "protection": false,
+          "containsStudentId": false,
+          "containsCredentialPattern": false,
+          "matches": true
+        },
+        {
+          "name": "styles.css",
+          "request": "/styles.css",
+          "expectedBytes": 10931,
+          "expectedSha256": "a2d3e6fa4bfd688070a802dc827c17f73a5b01f03714d0a2ae1babf740d26b8f",
+          "status": 200,
+          "finalUrl": "https://imnotakomkommer.gamer.free/styles.css",
+          "contentType": "text/css",
+          "cacheControl": "max-age=2592000, public, proxy-revalidate, must-revalidate",
+          "age": null,
+          "observedBytes": 10931,
+          "observedSha256": "a2d3e6fa4bfd688070a802dc827c17f73a5b01f03714d0a2ae1babf740d26b8f",
+          "protection": false,
+          "containsStudentId": false,
+          "containsCredentialPattern": false,
+          "matches": true
+        },
+        {
+          "name": "site.js",
+          "request": "/site.js",
+          "expectedBytes": 3276,
+          "expectedSha256": "5d7cee0558ffa528b4325d29a77f4d6ea83eb5a7bb61283cc5740d3ee71b8b43",
+          "status": 200,
+          "finalUrl": "https://imnotakomkommer.gamer.free/site.js",
+          "contentType": "application/javascript",
+          "cacheControl": "max-age=2592000, public, proxy-revalidate, must-revalidate",
+          "age": null,
+          "observedBytes": 3276,
+          "observedSha256": "5d7cee0558ffa528b4325d29a77f4d6ea83eb5a7bb61283cc5740d3ee71b8b43",
+          "protection": false,
+          "containsStudentId": false,
+          "containsCredentialPattern": false,
+          "matches": true
+        },
+        {
+          "name": "translations.json",
+          "request": "/translations.json",
+          "expectedBytes": 15428,
+          "expectedSha256": "020c490b368c99b47ceeb7b6749633628387047dd39b8558cc0289358b2650c5",
+          "status": 200,
+          "finalUrl": "https://imnotakomkommer.gamer.free/translations.json",
+          "contentType": "application/json",
+          "cacheControl": "max-age=0",
+          "age": null,
+          "observedBytes": 15428,
+          "observedSha256": "020c490b368c99b47ceeb7b6749633628387047dd39b8558cc0289358b2650c5",
+          "protection": false,
+          "containsStudentId": false,
+          "containsCredentialPattern": false,
+          "matches": true
+        },
+        {
+          "name": "favicon.png",
+          "request": "/favicon.png",
+          "expectedBytes": 220,
+          "expectedSha256": "21d77bd3f4cf941a0bb0f3fe487bffc6f79b7897e0d7b5ee2ed1417f48887d69",
+          "status": 200,
+          "finalUrl": "https://imnotakomkommer.gamer.free/favicon.png",
+          "contentType": "image/png",
+          "cacheControl": "max-age=2592000, public, proxy-revalidate",
+          "age": null,
+          "observedBytes": 304,
+          "observedSha256": "bdbb28e70290b2305cfa475193342145ddeb57375b997f24f14e22d254961cf4",
+          "protection": false,
+          "containsStudentId": false,
+          "containsCredentialPattern": false,
+          "matches": false
+        },
+        {
+          "name": "index.html",
+          "request": "/",
+          "expectedBytes": 10834,
+          "expectedSha256": "276505fddfb233b0942e321bdf01863eb92f72e7061b01d1bda6556ed7b50306",
+          "status": 200,
+          "finalUrl": "https://imnotakomkommer.gamer.free/",
+          "contentType": "text/html; charset=UTF-8",
+          "cacheControl": "max-age=2592000, public, proxy-revalidate",
+          "age": null,
+          "observedBytes": 10834,
+          "observedSha256": "276505fddfb233b0942e321bdf01863eb92f72e7061b01d1bda6556ed7b50306",
+          "protection": false,
+          "containsStudentId": false,
+          "containsCredentialPattern": false,
+          "matches": true
+        },
+        {
+          "name": "index.html",
+          "request": "/index.html?phase9=1796575566762",
+          "expectedBytes": 10834,
+          "expectedSha256": "276505fddfb233b0942e321bdf01863eb92f72e7061b01d1bda6556ed7b50306",
+          "cacheBusted": true,
+          "status": 200,
+          "finalUrl": "https://imnotakomkommer.gamer.free/index.html?phase9=1796575566762",
+          "contentType": "text/html; charset=UTF-8",
+          "cacheControl": "max-age=2592000, public, proxy-revalidate",
+          "age": null,
+          "observedBytes": 10834,
+          "observedSha256": "276505fddfb233b0942e321bdf01863eb92f72e7061b01d1bda6556ed7b50306",
+          "protection": false,
+          "containsStudentId": false,
+          "containsCredentialPattern": false,
+          "matches": true
+        },
+        {
+          "name": "styles.css",
+          "request": "/styles.css?phase9=1796575566762",
+          "expectedBytes": 10931,
+          "expectedSha256": "a2d3e6fa4bfd688070a802dc827c17f73a5b01f03714d0a2ae1babf740d26b8f",
+          "cacheBusted": true,
+          "status": 200,
+          "finalUrl": "https://imnotakomkommer.gamer.free/styles.css?phase9=1796575566762",
+          "contentType": "text/css",
+          "cacheControl": "max-age=2592000, public, proxy-revalidate, must-revalidate",
+          "age": null,
+          "observedBytes": 10931,
+          "observedSha256": "a2d3e6fa4bfd688070a802dc827c17f73a5b01f03714d0a2ae1babf740d26b8f",
+          "protection": false,
+          "containsStudentId": false,
+          "containsCredentialPattern": false,
+          "matches": true
+        },
+        {
+          "name": "site.js",
+          "request": "/site.js?phase9=1796575566762",
+          "expectedBytes": 3276,
+          "expectedSha256": "5d7cee0558ffa528b4325d29a77f4d6ea83eb5a7bb61283cc5740d3ee71b8b43",
+          "cacheBusted": true,
+          "status": 200,
+          "finalUrl": "https://imnotakomkommer.gamer.free/site.js?phase9=1796575566762",
+          "contentType": "application/javascript",
+          "cacheControl": "max-age=2592000, public, proxy-revalidate, must-revalidate",
+          "age": null,
+          "observedBytes": 3276,
+          "observedSha256": "5d7cee0558ffa528b4325d29a77f4d6ea83eb5a7bb61283cc5740d3ee71b8b43",
+          "protection": false,
+          "containsStudentId": false,
+          "containsCredentialPattern": false,
+          "matches": true
+        },
+        {
+          "name": "translations.json",
+          "request": "/translations.json?phase9=1796575566762",
+          "expectedBytes": 15428,
+          "expectedSha256": "020c490b368c99b47ceeb7b6749633628387047dd39b8558cc0289358b2650c5",
+          "cacheBusted": true,
+          "status": 200,
+          "finalUrl": "https://imnotakomkommer.gamer.free/translations.json?phase9=1796575566762",
+          "contentType": "application/json",
+          "cacheControl": "max-age=0",
+          "age": null,
+          "observedBytes": 15428,
+          "observedSha256": "020c490b368c99b47ceeb7b6749633628387047dd39b8558cc0289358b2650c5",
+          "protection": false,
+          "containsStudentId": false,
+          "containsCredentialPattern": false,
+          "matches": true
+        },
+        {
+          "name": "favicon.png",
+          "request": "/favicon.png?phase9=1796575566762",
+          "expectedBytes": 220,
+          "expectedSha256": "21d77bd3f4cf941a0bb0f3fe487bffc6f79b7897e0d7b5ee2ed1417f48887d69",
+          "cacheBusted": true,
+          "status": 200,
+          "finalUrl": "https://imnotakomkommer.gamer.free/favicon.png?phase9=1796575566762",
+          "contentType": "image/png",
+          "cacheControl": "max-age=2592000, public, proxy-revalidate",
+          "age": null,
+          "observedBytes": 304,
+          "observedSha256": "bdbb28e70290b2305cfa475193342145ddeb57375b997f24f14e22d254961cf4",
+          "protection": false,
+          "containsStudentId": false,
+          "containsCredentialPattern": false,
+          "matches": false
+        }
+      ],
+      "parity": false,
+      "sourceScan": true,
+      "parityTraffic": {
+        "responses": [
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/index.html",
+            "status": 200,
+            "resource": "fetch"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/styles.css",
+            "status": 200,
+            "resource": "fetch"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/site.js",
+            "status": 200,
+            "resource": "fetch"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/translations.json",
+            "status": 200,
+            "resource": "fetch"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "fetch"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/index.html?phase9=1796575566762",
+            "status": 200,
+            "resource": "fetch"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/",
+            "status": 200,
+            "resource": "fetch"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/styles.css?phase9=1796575566762",
+            "status": 200,
+            "resource": "fetch"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/site.js?phase9=1796575566762",
+            "status": 200,
+            "resource": "fetch"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/translations.json?phase9=1796575566762",
+            "status": 200,
+            "resource": "fetch"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png?phase9=1796575566762",
+            "status": 200,
+            "resource": "fetch"
+          }
+        ],
+        "failures": [],
+        "console": [],
+        "errors": []
+      },
+      "application": {
+        "responses": [
+          {
+            "url": "https://imnotakomkommer.gamer.free/",
+            "status": 200,
+            "resource": "document"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/styles.css",
+            "status": 200,
+            "resource": "stylesheet"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/site.js",
+            "status": 200,
+            "resource": "script"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/translations.json",
+            "status": 200,
+            "resource": "fetch"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/",
+            "status": 200,
+            "resource": "document"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/styles.css",
+            "status": 200,
+            "resource": "stylesheet"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/site.js",
+            "status": 200,
+            "resource": "script"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/",
+            "status": 200,
+            "resource": "document"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/styles.css",
+            "status": 200,
+            "resource": "stylesheet"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/site.js",
+            "status": 200,
+            "resource": "script"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/translations.json",
+            "status": 200,
+            "resource": "fetch"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/",
+            "status": 200,
+            "resource": "document"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/styles.css",
+            "status": 200,
+            "resource": "stylesheet"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/site.js",
+            "status": 200,
+            "resource": "script"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/",
+            "status": 200,
+            "resource": "document"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/styles.css",
+            "status": 200,
+            "resource": "stylesheet"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/site.js",
+            "status": 200,
+            "resource": "script"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/translations.json",
+            "status": 200,
+            "resource": "fetch"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/",
+            "status": 200,
+            "resource": "document"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/styles.css",
+            "status": 200,
+            "resource": "stylesheet"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/site.js",
+            "status": 200,
+            "resource": "script"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/",
+            "status": 200,
+            "resource": "document"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/styles.css",
+            "status": 200,
+            "resource": "stylesheet"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/site.js",
+            "status": 200,
+            "resource": "script"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/translations.json",
+            "status": 200,
+            "resource": "fetch"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/",
+            "status": 200,
+            "resource": "document"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/styles.css",
+            "status": 200,
+            "resource": "stylesheet"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/site.js",
+            "status": 200,
+            "resource": "script"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/",
+            "status": 200,
+            "resource": "document"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/styles.css",
+            "status": 200,
+            "resource": "stylesheet"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/site.js",
+            "status": 200,
+            "resource": "script"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/translations.json",
+            "status": 200,
+            "resource": "fetch"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/",
+            "status": 200,
+            "resource": "document"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/styles.css",
+            "status": 200,
+            "resource": "stylesheet"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/site.js",
+            "status": 200,
+            "resource": "script"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/",
+            "status": 200,
+            "resource": "document"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/styles.css",
+            "status": 200,
+            "resource": "stylesheet"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/site.js",
+            "status": 200,
+            "resource": "script"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/translations.json",
+            "status": 200,
+            "resource": "fetch"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/",
+            "status": 200,
+            "resource": "document"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/styles.css",
+            "status": 200,
+            "resource": "stylesheet"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/site.js",
+            "status": 200,
+            "resource": "script"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "other"
+          }
+        ],
+        "failures": [],
+        "console": [],
+        "errors": []
+      },
+      "clean": true,
+      "github": {
+        "status": 200,
+        "url": "https://github.com/ImNotAKomkommer"
+      }
+    },
+    {
+      "engine": "firefox",
+      "widths": [
+        {
+          "width": 320,
+          "status": 200,
+          "reloadStatus": 304,
+          "initialEnglish": true,
+          "reloadEnglish": true,
+          "initialFocusChecks": 0,
+          "locales": [
+            {
+              "locale": "en",
+              "width": 320,
+              "title": "Yegor Gorokvodatskiy — Game Development and 3D Art",
+              "description": "Portfolio of Yegor Gorokvodatskiy, an Information Systems student at KBTU. Explore his ongoing work in game development, game design, and 3D art.",
+              "navLabel": "Portfolio sections",
+              "languageLabel": "Language",
+              "keys": 63,
+              "sections": [
+                [
+                  "intro",
+                  "intro"
+                ],
+                [
+                  "education",
+                  "education"
+                ],
+                [
+                  "subjects",
+                  "subjects"
+                ],
+                [
+                  "activities",
+                  "activities"
+                ],
+                [
+                  "projects",
+                  "projects"
+                ],
+                [
+                  "plans",
+                  "plans"
+                ],
+                [
+                  "contact",
+                  "contact"
+                ],
+                [
+                  "privacy",
+                  "privacy"
+                ]
+              ],
+              "navigation": [
+                {
+                  "hash": "#intro",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#education",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#subjects",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#activities",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#projects",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#plans",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#contact",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#privacy",
+                  "lines": 1,
+                  "fits": true
+                }
+              ],
+              "clientWidth": 320,
+              "scrollWidth": 320,
+              "emailRecipient": "y_gorokhvodatskiuy@kbtu.kz",
+              "github": "https://github.com/ImNotAKomkommer",
+              "privacy": "This portfolio has no forms or analytics. The site code sets no cookies and keeps your language choice only until the page reloads. GitHub and your email provider handle interactions under their own privacy policies.",
+              "projectTerms": {
+                "projectDuelTitle": "Magic Duel Game",
+                "projectDuelBody": "A first-person magic combat game focused on spellcasting, magical duels, and interactive combat mechanics.",
+                "projectDeadlockTitle": "Deadlock Mod Project",
+                "projectDeadlockBody": "A personal modding project for Valve’s Deadlock, exploring game modification and customization.",
+                "projectBlenderTitle": "Blender Asset Collection",
+                "projectBlenderBody": "A collection of original 3D game assets in development in Blender, focused on modelling and game-ready geometry."
+              },
+              "kazakhLetters": false,
+              "cyrillicLetters": false,
+              "replacementGlyphs": false
+            },
+            {
+              "locale": "ru",
+              "width": 320,
+              "title": "Yegor Gorokvodatskiy — Разработка игр и 3D-графика",
+              "description": "Портфолио Yegor Gorokvodatskiy, студента программы «Информационные системы» КБТУ. Текущие проекты по разработке игр, гейм-дизайну и 3D-графике.",
+              "navLabel": "Разделы портфолио",
+              "languageLabel": "Язык",
+              "keys": 63,
+              "sections": [
+                [
+                  "intro",
+                  "intro"
+                ],
+                [
+                  "education",
+                  "education"
+                ],
+                [
+                  "subjects",
+                  "subjects"
+                ],
+                [
+                  "activities",
+                  "activities"
+                ],
+                [
+                  "projects",
+                  "projects"
+                ],
+                [
+                  "plans",
+                  "plans"
+                ],
+                [
+                  "contact",
+                  "contact"
+                ],
+                [
+                  "privacy",
+                  "privacy"
+                ]
+              ],
+              "navigation": [
+                {
+                  "hash": "#intro",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#education",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#subjects",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#activities",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#projects",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#plans",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#contact",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#privacy",
+                  "lines": 1,
+                  "fits": true
+                }
+              ],
+              "clientWidth": 320,
+              "scrollWidth": 320,
+              "emailRecipient": "y_gorokhvodatskiuy@kbtu.kz",
+              "github": "https://github.com/ImNotAKomkommer",
+              "privacy": "В портфолио нет форм и аналитики. Код сайта не устанавливает файлы cookie, а выбор языка действует до перезагрузки страницы. При переходе на GitHub или использовании почты действуют правила конфиденциальности этих сервисов.",
+              "projectTerms": {
+                "projectDuelTitle": "Игра с магическими дуэлями",
+                "projectDuelBody": "Игра от первого лица с применением заклинаний, магическими дуэлями и интерактивными боевыми механиками.",
+                "projectDeadlockTitle": "Мод для Deadlock",
+                "projectDeadlockBody": "Личный проект по моддингу Deadlock от Valve, в котором я изучаю способы изменять и настраивать игру.",
+                "projectBlenderTitle": "Коллекция 3D-ассетов в Blender",
+                "projectBlenderBody": "Коллекция оригинальных 3D-ассетов для игр, которую я создаю в Blender с упором на моделирование и подготовку геометрии для игр."
+              },
+              "kazakhLetters": false,
+              "cyrillicLetters": true,
+              "replacementGlyphs": false
+            },
+            {
+              "locale": "kk",
+              "width": 320,
+              "title": "Yegor Gorokvodatskiy — Ойын әзірлеу және 3D графика",
+              "description": "ҚБТУ-да «Ақпараттық жүйелер» бағдарламасы бойынша оқитын Yegor Gorokvodatskiy-дің портфолиосы. Ойын әзірлеу, ойын дизайны және 3D графика бойынша қазіргі жобалары.",
+              "navLabel": "Портфолио бөлімдері",
+              "languageLabel": "Тіл",
+              "keys": 63,
+              "sections": [
+                [
+                  "intro",
+                  "intro"
+                ],
+                [
+                  "education",
+                  "education"
+                ],
+                [
+                  "subjects",
+                  "subjects"
+                ],
+                [
+                  "activities",
+                  "activities"
+                ],
+                [
+                  "projects",
+                  "projects"
+                ],
+                [
+                  "plans",
+                  "plans"
+                ],
+                [
+                  "contact",
+                  "contact"
+                ],
+                [
+                  "privacy",
+                  "privacy"
+                ]
+              ],
+              "navigation": [
+                {
+                  "hash": "#intro",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#education",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#subjects",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#activities",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#projects",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#plans",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#contact",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#privacy",
+                  "lines": 1,
+                  "fits": true
+                }
+              ],
+              "clientWidth": 320,
+              "scrollWidth": 320,
+              "emailRecipient": "y_gorokhvodatskiuy@kbtu.kz",
+              "github": "https://github.com/ImNotAKomkommer",
+              "privacy": "Портфолиода дерек енгізу нысандары мен аналитика жоқ. Сайт коды cookie файлдарын орнатпайды, ал тіл таңдауы бет қайта жүктелгенге дейін ғана сақталады. GitHub пен электрондық пошта қызметінің өз құпиялық ережелері бар.",
+              "projectTerms": {
+                "projectDuelTitle": "Сиқырлы дуэльдер ойыны",
+                "projectDuelBody": "Сиқыр қолдануға, сиқырлы дуэльдерге және интерактивті шайқас механикаларына бағытталған бірінші жақтан ойналатын ойын.",
+                "projectDeadlockTitle": "Deadlock модификациясы",
+                "projectDeadlockBody": "Valve компаниясының Deadlock ойынын модификациялау және баптау жолдарын зерттейтін жеке жоба.",
+                "projectBlenderTitle": "Blender-дегі 3D ойын ресурстарының жинағы",
+                "projectBlenderBody": "Blender-де әзірленіп жатқан түпнұсқа 3D ойын ресурстарының жинағы. Негізгі бағыттары — модельдеу және ойынға дайын геометрия."
+              },
+              "kazakhLetters": true,
+              "cyrillicLetters": true,
+              "replacementGlyphs": false
+            }
+          ]
+        },
+        {
+          "width": 375,
+          "status": 200,
+          "reloadStatus": 304,
+          "initialEnglish": true,
+          "reloadEnglish": true,
+          "initialFocusChecks": 13,
+          "locales": [
+            {
+              "locale": "en",
+              "width": 375,
+              "title": "Yegor Gorokvodatskiy — Game Development and 3D Art",
+              "description": "Portfolio of Yegor Gorokvodatskiy, an Information Systems student at KBTU. Explore his ongoing work in game development, game design, and 3D art.",
+              "navLabel": "Portfolio sections",
+              "languageLabel": "Language",
+              "keys": 63,
+              "sections": [
+                [
+                  "intro",
+                  "intro"
+                ],
+                [
+                  "education",
+                  "education"
+                ],
+                [
+                  "subjects",
+                  "subjects"
+                ],
+                [
+                  "activities",
+                  "activities"
+                ],
+                [
+                  "projects",
+                  "projects"
+                ],
+                [
+                  "plans",
+                  "plans"
+                ],
+                [
+                  "contact",
+                  "contact"
+                ],
+                [
+                  "privacy",
+                  "privacy"
+                ]
+              ],
+              "navigation": [
+                {
+                  "hash": "#intro",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#education",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#subjects",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#activities",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#projects",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#plans",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#contact",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#privacy",
+                  "lines": 1,
+                  "fits": true
+                }
+              ],
+              "clientWidth": 375,
+              "scrollWidth": 375,
+              "emailRecipient": "y_gorokhvodatskiuy@kbtu.kz",
+              "github": "https://github.com/ImNotAKomkommer",
+              "privacy": "This portfolio has no forms or analytics. The site code sets no cookies and keeps your language choice only until the page reloads. GitHub and your email provider handle interactions under their own privacy policies.",
+              "projectTerms": {
+                "projectDuelTitle": "Magic Duel Game",
+                "projectDuelBody": "A first-person magic combat game focused on spellcasting, magical duels, and interactive combat mechanics.",
+                "projectDeadlockTitle": "Deadlock Mod Project",
+                "projectDeadlockBody": "A personal modding project for Valve’s Deadlock, exploring game modification and customization.",
+                "projectBlenderTitle": "Blender Asset Collection",
+                "projectBlenderBody": "A collection of original 3D game assets in development in Blender, focused on modelling and game-ready geometry."
+              },
+              "kazakhLetters": false,
+              "cyrillicLetters": false,
+              "replacementGlyphs": false,
+              "screenshot": "screenshots/firefox-en-375.png",
+              "activations": {
+                "pointer": 8,
+                "keyboard": 8
+              }
+            },
+            {
+              "locale": "ru",
+              "width": 375,
+              "title": "Yegor Gorokvodatskiy — Разработка игр и 3D-графика",
+              "description": "Портфолио Yegor Gorokvodatskiy, студента программы «Информационные системы» КБТУ. Текущие проекты по разработке игр, гейм-дизайну и 3D-графике.",
+              "navLabel": "Разделы портфолио",
+              "languageLabel": "Язык",
+              "keys": 63,
+              "sections": [
+                [
+                  "intro",
+                  "intro"
+                ],
+                [
+                  "education",
+                  "education"
+                ],
+                [
+                  "subjects",
+                  "subjects"
+                ],
+                [
+                  "activities",
+                  "activities"
+                ],
+                [
+                  "projects",
+                  "projects"
+                ],
+                [
+                  "plans",
+                  "plans"
+                ],
+                [
+                  "contact",
+                  "contact"
+                ],
+                [
+                  "privacy",
+                  "privacy"
+                ]
+              ],
+              "navigation": [
+                {
+                  "hash": "#intro",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#education",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#subjects",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#activities",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#projects",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#plans",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#contact",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#privacy",
+                  "lines": 1,
+                  "fits": true
+                }
+              ],
+              "clientWidth": 375,
+              "scrollWidth": 375,
+              "emailRecipient": "y_gorokhvodatskiuy@kbtu.kz",
+              "github": "https://github.com/ImNotAKomkommer",
+              "privacy": "В портфолио нет форм и аналитики. Код сайта не устанавливает файлы cookie, а выбор языка действует до перезагрузки страницы. При переходе на GitHub или использовании почты действуют правила конфиденциальности этих сервисов.",
+              "projectTerms": {
+                "projectDuelTitle": "Игра с магическими дуэлями",
+                "projectDuelBody": "Игра от первого лица с применением заклинаний, магическими дуэлями и интерактивными боевыми механиками.",
+                "projectDeadlockTitle": "Мод для Deadlock",
+                "projectDeadlockBody": "Личный проект по моддингу Deadlock от Valve, в котором я изучаю способы изменять и настраивать игру.",
+                "projectBlenderTitle": "Коллекция 3D-ассетов в Blender",
+                "projectBlenderBody": "Коллекция оригинальных 3D-ассетов для игр, которую я создаю в Blender с упором на моделирование и подготовку геометрии для игр."
+              },
+              "kazakhLetters": false,
+              "cyrillicLetters": true,
+              "replacementGlyphs": false,
+              "screenshot": "screenshots/firefox-ru-375.png",
+              "activations": {
+                "pointer": 8,
+                "keyboard": 8
+              }
+            },
+            {
+              "locale": "kk",
+              "width": 375,
+              "title": "Yegor Gorokvodatskiy — Ойын әзірлеу және 3D графика",
+              "description": "ҚБТУ-да «Ақпараттық жүйелер» бағдарламасы бойынша оқитын Yegor Gorokvodatskiy-дің портфолиосы. Ойын әзірлеу, ойын дизайны және 3D графика бойынша қазіргі жобалары.",
+              "navLabel": "Портфолио бөлімдері",
+              "languageLabel": "Тіл",
+              "keys": 63,
+              "sections": [
+                [
+                  "intro",
+                  "intro"
+                ],
+                [
+                  "education",
+                  "education"
+                ],
+                [
+                  "subjects",
+                  "subjects"
+                ],
+                [
+                  "activities",
+                  "activities"
+                ],
+                [
+                  "projects",
+                  "projects"
+                ],
+                [
+                  "plans",
+                  "plans"
+                ],
+                [
+                  "contact",
+                  "contact"
+                ],
+                [
+                  "privacy",
+                  "privacy"
+                ]
+              ],
+              "navigation": [
+                {
+                  "hash": "#intro",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#education",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#subjects",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#activities",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#projects",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#plans",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#contact",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#privacy",
+                  "lines": 1,
+                  "fits": true
+                }
+              ],
+              "clientWidth": 375,
+              "scrollWidth": 375,
+              "emailRecipient": "y_gorokhvodatskiuy@kbtu.kz",
+              "github": "https://github.com/ImNotAKomkommer",
+              "privacy": "Портфолиода дерек енгізу нысандары мен аналитика жоқ. Сайт коды cookie файлдарын орнатпайды, ал тіл таңдауы бет қайта жүктелгенге дейін ғана сақталады. GitHub пен электрондық пошта қызметінің өз құпиялық ережелері бар.",
+              "projectTerms": {
+                "projectDuelTitle": "Сиқырлы дуэльдер ойыны",
+                "projectDuelBody": "Сиқыр қолдануға, сиқырлы дуэльдерге және интерактивті шайқас механикаларына бағытталған бірінші жақтан ойналатын ойын.",
+                "projectDeadlockTitle": "Deadlock модификациясы",
+                "projectDeadlockBody": "Valve компаниясының Deadlock ойынын модификациялау және баптау жолдарын зерттейтін жеке жоба.",
+                "projectBlenderTitle": "Blender-дегі 3D ойын ресурстарының жинағы",
+                "projectBlenderBody": "Blender-де әзірленіп жатқан түпнұсқа 3D ойын ресурстарының жинағы. Негізгі бағыттары — модельдеу және ойынға дайын геометрия."
+              },
+              "kazakhLetters": true,
+              "cyrillicLetters": true,
+              "replacementGlyphs": false,
+              "screenshot": "screenshots/firefox-kk-375.png",
+              "activations": {
+                "pointer": 8,
+                "keyboard": 8
+              }
+            }
+          ]
+        },
+        {
+          "width": 480,
+          "status": 200,
+          "reloadStatus": 304,
+          "initialEnglish": true,
+          "reloadEnglish": true,
+          "initialFocusChecks": 0,
+          "locales": [
+            {
+              "locale": "en",
+              "width": 480,
+              "title": "Yegor Gorokvodatskiy — Game Development and 3D Art",
+              "description": "Portfolio of Yegor Gorokvodatskiy, an Information Systems student at KBTU. Explore his ongoing work in game development, game design, and 3D art.",
+              "navLabel": "Portfolio sections",
+              "languageLabel": "Language",
+              "keys": 63,
+              "sections": [
+                [
+                  "intro",
+                  "intro"
+                ],
+                [
+                  "education",
+                  "education"
+                ],
+                [
+                  "subjects",
+                  "subjects"
+                ],
+                [
+                  "activities",
+                  "activities"
+                ],
+                [
+                  "projects",
+                  "projects"
+                ],
+                [
+                  "plans",
+                  "plans"
+                ],
+                [
+                  "contact",
+                  "contact"
+                ],
+                [
+                  "privacy",
+                  "privacy"
+                ]
+              ],
+              "navigation": [
+                {
+                  "hash": "#intro",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#education",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#subjects",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#activities",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#projects",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#plans",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#contact",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#privacy",
+                  "lines": 1,
+                  "fits": true
+                }
+              ],
+              "clientWidth": 480,
+              "scrollWidth": 480,
+              "emailRecipient": "y_gorokhvodatskiuy@kbtu.kz",
+              "github": "https://github.com/ImNotAKomkommer",
+              "privacy": "This portfolio has no forms or analytics. The site code sets no cookies and keeps your language choice only until the page reloads. GitHub and your email provider handle interactions under their own privacy policies.",
+              "projectTerms": {
+                "projectDuelTitle": "Magic Duel Game",
+                "projectDuelBody": "A first-person magic combat game focused on spellcasting, magical duels, and interactive combat mechanics.",
+                "projectDeadlockTitle": "Deadlock Mod Project",
+                "projectDeadlockBody": "A personal modding project for Valve’s Deadlock, exploring game modification and customization.",
+                "projectBlenderTitle": "Blender Asset Collection",
+                "projectBlenderBody": "A collection of original 3D game assets in development in Blender, focused on modelling and game-ready geometry."
+              },
+              "kazakhLetters": false,
+              "cyrillicLetters": false,
+              "replacementGlyphs": false
+            },
+            {
+              "locale": "ru",
+              "width": 480,
+              "title": "Yegor Gorokvodatskiy — Разработка игр и 3D-графика",
+              "description": "Портфолио Yegor Gorokvodatskiy, студента программы «Информационные системы» КБТУ. Текущие проекты по разработке игр, гейм-дизайну и 3D-графике.",
+              "navLabel": "Разделы портфолио",
+              "languageLabel": "Язык",
+              "keys": 63,
+              "sections": [
+                [
+                  "intro",
+                  "intro"
+                ],
+                [
+                  "education",
+                  "education"
+                ],
+                [
+                  "subjects",
+                  "subjects"
+                ],
+                [
+                  "activities",
+                  "activities"
+                ],
+                [
+                  "projects",
+                  "projects"
+                ],
+                [
+                  "plans",
+                  "plans"
+                ],
+                [
+                  "contact",
+                  "contact"
+                ],
+                [
+                  "privacy",
+                  "privacy"
+                ]
+              ],
+              "navigation": [
+                {
+                  "hash": "#intro",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#education",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#subjects",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#activities",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#projects",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#plans",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#contact",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#privacy",
+                  "lines": 1,
+                  "fits": true
+                }
+              ],
+              "clientWidth": 480,
+              "scrollWidth": 480,
+              "emailRecipient": "y_gorokhvodatskiuy@kbtu.kz",
+              "github": "https://github.com/ImNotAKomkommer",
+              "privacy": "В портфолио нет форм и аналитики. Код сайта не устанавливает файлы cookie, а выбор языка действует до перезагрузки страницы. При переходе на GitHub или использовании почты действуют правила конфиденциальности этих сервисов.",
+              "projectTerms": {
+                "projectDuelTitle": "Игра с магическими дуэлями",
+                "projectDuelBody": "Игра от первого лица с применением заклинаний, магическими дуэлями и интерактивными боевыми механиками.",
+                "projectDeadlockTitle": "Мод для Deadlock",
+                "projectDeadlockBody": "Личный проект по моддингу Deadlock от Valve, в котором я изучаю способы изменять и настраивать игру.",
+                "projectBlenderTitle": "Коллекция 3D-ассетов в Blender",
+                "projectBlenderBody": "Коллекция оригинальных 3D-ассетов для игр, которую я создаю в Blender с упором на моделирование и подготовку геометрии для игр."
+              },
+              "kazakhLetters": false,
+              "cyrillicLetters": true,
+              "replacementGlyphs": false
+            },
+            {
+              "locale": "kk",
+              "width": 480,
+              "title": "Yegor Gorokvodatskiy — Ойын әзірлеу және 3D графика",
+              "description": "ҚБТУ-да «Ақпараттық жүйелер» бағдарламасы бойынша оқитын Yegor Gorokvodatskiy-дің портфолиосы. Ойын әзірлеу, ойын дизайны және 3D графика бойынша қазіргі жобалары.",
+              "navLabel": "Портфолио бөлімдері",
+              "languageLabel": "Тіл",
+              "keys": 63,
+              "sections": [
+                [
+                  "intro",
+                  "intro"
+                ],
+                [
+                  "education",
+                  "education"
+                ],
+                [
+                  "subjects",
+                  "subjects"
+                ],
+                [
+                  "activities",
+                  "activities"
+                ],
+                [
+                  "projects",
+                  "projects"
+                ],
+                [
+                  "plans",
+                  "plans"
+                ],
+                [
+                  "contact",
+                  "contact"
+                ],
+                [
+                  "privacy",
+                  "privacy"
+                ]
+              ],
+              "navigation": [
+                {
+                  "hash": "#intro",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#education",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#subjects",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#activities",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#projects",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#plans",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#contact",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#privacy",
+                  "lines": 1,
+                  "fits": true
+                }
+              ],
+              "clientWidth": 480,
+              "scrollWidth": 480,
+              "emailRecipient": "y_gorokhvodatskiuy@kbtu.kz",
+              "github": "https://github.com/ImNotAKomkommer",
+              "privacy": "Портфолиода дерек енгізу нысандары мен аналитика жоқ. Сайт коды cookie файлдарын орнатпайды, ал тіл таңдауы бет қайта жүктелгенге дейін ғана сақталады. GitHub пен электрондық пошта қызметінің өз құпиялық ережелері бар.",
+              "projectTerms": {
+                "projectDuelTitle": "Сиқырлы дуэльдер ойыны",
+                "projectDuelBody": "Сиқыр қолдануға, сиқырлы дуэльдерге және интерактивті шайқас механикаларына бағытталған бірінші жақтан ойналатын ойын.",
+                "projectDeadlockTitle": "Deadlock модификациясы",
+                "projectDeadlockBody": "Valve компаниясының Deadlock ойынын модификациялау және баптау жолдарын зерттейтін жеке жоба.",
+                "projectBlenderTitle": "Blender-дегі 3D ойын ресурстарының жинағы",
+                "projectBlenderBody": "Blender-де әзірленіп жатқан түпнұсқа 3D ойын ресурстарының жинағы. Негізгі бағыттары — модельдеу және ойынға дайын геометрия."
+              },
+              "kazakhLetters": true,
+              "cyrillicLetters": true,
+              "replacementGlyphs": false
+            }
+          ]
+        },
+        {
+          "width": 768,
+          "status": 200,
+          "reloadStatus": 304,
+          "initialEnglish": true,
+          "reloadEnglish": true,
+          "initialFocusChecks": 0,
+          "locales": [
+            {
+              "locale": "en",
+              "width": 768,
+              "title": "Yegor Gorokvodatskiy — Game Development and 3D Art",
+              "description": "Portfolio of Yegor Gorokvodatskiy, an Information Systems student at KBTU. Explore his ongoing work in game development, game design, and 3D art.",
+              "navLabel": "Portfolio sections",
+              "languageLabel": "Language",
+              "keys": 63,
+              "sections": [
+                [
+                  "intro",
+                  "intro"
+                ],
+                [
+                  "education",
+                  "education"
+                ],
+                [
+                  "subjects",
+                  "subjects"
+                ],
+                [
+                  "activities",
+                  "activities"
+                ],
+                [
+                  "projects",
+                  "projects"
+                ],
+                [
+                  "plans",
+                  "plans"
+                ],
+                [
+                  "contact",
+                  "contact"
+                ],
+                [
+                  "privacy",
+                  "privacy"
+                ]
+              ],
+              "navigation": [
+                {
+                  "hash": "#intro",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#education",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#subjects",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#activities",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#projects",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#plans",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#contact",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#privacy",
+                  "lines": 1,
+                  "fits": true
+                }
+              ],
+              "clientWidth": 768,
+              "scrollWidth": 768,
+              "emailRecipient": "y_gorokhvodatskiuy@kbtu.kz",
+              "github": "https://github.com/ImNotAKomkommer",
+              "privacy": "This portfolio has no forms or analytics. The site code sets no cookies and keeps your language choice only until the page reloads. GitHub and your email provider handle interactions under their own privacy policies.",
+              "projectTerms": {
+                "projectDuelTitle": "Magic Duel Game",
+                "projectDuelBody": "A first-person magic combat game focused on spellcasting, magical duels, and interactive combat mechanics.",
+                "projectDeadlockTitle": "Deadlock Mod Project",
+                "projectDeadlockBody": "A personal modding project for Valve’s Deadlock, exploring game modification and customization.",
+                "projectBlenderTitle": "Blender Asset Collection",
+                "projectBlenderBody": "A collection of original 3D game assets in development in Blender, focused on modelling and game-ready geometry."
+              },
+              "kazakhLetters": false,
+              "cyrillicLetters": false,
+              "replacementGlyphs": false
+            },
+            {
+              "locale": "ru",
+              "width": 768,
+              "title": "Yegor Gorokvodatskiy — Разработка игр и 3D-графика",
+              "description": "Портфолио Yegor Gorokvodatskiy, студента программы «Информационные системы» КБТУ. Текущие проекты по разработке игр, гейм-дизайну и 3D-графике.",
+              "navLabel": "Разделы портфолио",
+              "languageLabel": "Язык",
+              "keys": 63,
+              "sections": [
+                [
+                  "intro",
+                  "intro"
+                ],
+                [
+                  "education",
+                  "education"
+                ],
+                [
+                  "subjects",
+                  "subjects"
+                ],
+                [
+                  "activities",
+                  "activities"
+                ],
+                [
+                  "projects",
+                  "projects"
+                ],
+                [
+                  "plans",
+                  "plans"
+                ],
+                [
+                  "contact",
+                  "contact"
+                ],
+                [
+                  "privacy",
+                  "privacy"
+                ]
+              ],
+              "navigation": [
+                {
+                  "hash": "#intro",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#education",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#subjects",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#activities",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#projects",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#plans",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#contact",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#privacy",
+                  "lines": 1,
+                  "fits": true
+                }
+              ],
+              "clientWidth": 768,
+              "scrollWidth": 768,
+              "emailRecipient": "y_gorokhvodatskiuy@kbtu.kz",
+              "github": "https://github.com/ImNotAKomkommer",
+              "privacy": "В портфолио нет форм и аналитики. Код сайта не устанавливает файлы cookie, а выбор языка действует до перезагрузки страницы. При переходе на GitHub или использовании почты действуют правила конфиденциальности этих сервисов.",
+              "projectTerms": {
+                "projectDuelTitle": "Игра с магическими дуэлями",
+                "projectDuelBody": "Игра от первого лица с применением заклинаний, магическими дуэлями и интерактивными боевыми механиками.",
+                "projectDeadlockTitle": "Мод для Deadlock",
+                "projectDeadlockBody": "Личный проект по моддингу Deadlock от Valve, в котором я изучаю способы изменять и настраивать игру.",
+                "projectBlenderTitle": "Коллекция 3D-ассетов в Blender",
+                "projectBlenderBody": "Коллекция оригинальных 3D-ассетов для игр, которую я создаю в Blender с упором на моделирование и подготовку геометрии для игр."
+              },
+              "kazakhLetters": false,
+              "cyrillicLetters": true,
+              "replacementGlyphs": false
+            },
+            {
+              "locale": "kk",
+              "width": 768,
+              "title": "Yegor Gorokvodatskiy — Ойын әзірлеу және 3D графика",
+              "description": "ҚБТУ-да «Ақпараттық жүйелер» бағдарламасы бойынша оқитын Yegor Gorokvodatskiy-дің портфолиосы. Ойын әзірлеу, ойын дизайны және 3D графика бойынша қазіргі жобалары.",
+              "navLabel": "Портфолио бөлімдері",
+              "languageLabel": "Тіл",
+              "keys": 63,
+              "sections": [
+                [
+                  "intro",
+                  "intro"
+                ],
+                [
+                  "education",
+                  "education"
+                ],
+                [
+                  "subjects",
+                  "subjects"
+                ],
+                [
+                  "activities",
+                  "activities"
+                ],
+                [
+                  "projects",
+                  "projects"
+                ],
+                [
+                  "plans",
+                  "plans"
+                ],
+                [
+                  "contact",
+                  "contact"
+                ],
+                [
+                  "privacy",
+                  "privacy"
+                ]
+              ],
+              "navigation": [
+                {
+                  "hash": "#intro",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#education",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#subjects",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#activities",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#projects",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#plans",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#contact",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#privacy",
+                  "lines": 1,
+                  "fits": true
+                }
+              ],
+              "clientWidth": 768,
+              "scrollWidth": 768,
+              "emailRecipient": "y_gorokhvodatskiuy@kbtu.kz",
+              "github": "https://github.com/ImNotAKomkommer",
+              "privacy": "Портфолиода дерек енгізу нысандары мен аналитика жоқ. Сайт коды cookie файлдарын орнатпайды, ал тіл таңдауы бет қайта жүктелгенге дейін ғана сақталады. GitHub пен электрондық пошта қызметінің өз құпиялық ережелері бар.",
+              "projectTerms": {
+                "projectDuelTitle": "Сиқырлы дуэльдер ойыны",
+                "projectDuelBody": "Сиқыр қолдануға, сиқырлы дуэльдерге және интерактивті шайқас механикаларына бағытталған бірінші жақтан ойналатын ойын.",
+                "projectDeadlockTitle": "Deadlock модификациясы",
+                "projectDeadlockBody": "Valve компаниясының Deadlock ойынын модификациялау және баптау жолдарын зерттейтін жеке жоба.",
+                "projectBlenderTitle": "Blender-дегі 3D ойын ресурстарының жинағы",
+                "projectBlenderBody": "Blender-де әзірленіп жатқан түпнұсқа 3D ойын ресурстарының жинағы. Негізгі бағыттары — модельдеу және ойынға дайын геометрия."
+              },
+              "kazakhLetters": true,
+              "cyrillicLetters": true,
+              "replacementGlyphs": false
+            }
+          ]
+        },
+        {
+          "width": 1024,
+          "status": 200,
+          "reloadStatus": 304,
+          "initialEnglish": true,
+          "reloadEnglish": true,
+          "initialFocusChecks": 0,
+          "locales": [
+            {
+              "locale": "en",
+              "width": 1024,
+              "title": "Yegor Gorokvodatskiy — Game Development and 3D Art",
+              "description": "Portfolio of Yegor Gorokvodatskiy, an Information Systems student at KBTU. Explore his ongoing work in game development, game design, and 3D art.",
+              "navLabel": "Portfolio sections",
+              "languageLabel": "Language",
+              "keys": 63,
+              "sections": [
+                [
+                  "intro",
+                  "intro"
+                ],
+                [
+                  "education",
+                  "education"
+                ],
+                [
+                  "subjects",
+                  "subjects"
+                ],
+                [
+                  "activities",
+                  "activities"
+                ],
+                [
+                  "projects",
+                  "projects"
+                ],
+                [
+                  "plans",
+                  "plans"
+                ],
+                [
+                  "contact",
+                  "contact"
+                ],
+                [
+                  "privacy",
+                  "privacy"
+                ]
+              ],
+              "navigation": [
+                {
+                  "hash": "#intro",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#education",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#subjects",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#activities",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#projects",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#plans",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#contact",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#privacy",
+                  "lines": 1,
+                  "fits": true
+                }
+              ],
+              "clientWidth": 1024,
+              "scrollWidth": 1024,
+              "emailRecipient": "y_gorokhvodatskiuy@kbtu.kz",
+              "github": "https://github.com/ImNotAKomkommer",
+              "privacy": "This portfolio has no forms or analytics. The site code sets no cookies and keeps your language choice only until the page reloads. GitHub and your email provider handle interactions under their own privacy policies.",
+              "projectTerms": {
+                "projectDuelTitle": "Magic Duel Game",
+                "projectDuelBody": "A first-person magic combat game focused on spellcasting, magical duels, and interactive combat mechanics.",
+                "projectDeadlockTitle": "Deadlock Mod Project",
+                "projectDeadlockBody": "A personal modding project for Valve’s Deadlock, exploring game modification and customization.",
+                "projectBlenderTitle": "Blender Asset Collection",
+                "projectBlenderBody": "A collection of original 3D game assets in development in Blender, focused on modelling and game-ready geometry."
+              },
+              "kazakhLetters": false,
+              "cyrillicLetters": false,
+              "replacementGlyphs": false
+            },
+            {
+              "locale": "ru",
+              "width": 1024,
+              "title": "Yegor Gorokvodatskiy — Разработка игр и 3D-графика",
+              "description": "Портфолио Yegor Gorokvodatskiy, студента программы «Информационные системы» КБТУ. Текущие проекты по разработке игр, гейм-дизайну и 3D-графике.",
+              "navLabel": "Разделы портфолио",
+              "languageLabel": "Язык",
+              "keys": 63,
+              "sections": [
+                [
+                  "intro",
+                  "intro"
+                ],
+                [
+                  "education",
+                  "education"
+                ],
+                [
+                  "subjects",
+                  "subjects"
+                ],
+                [
+                  "activities",
+                  "activities"
+                ],
+                [
+                  "projects",
+                  "projects"
+                ],
+                [
+                  "plans",
+                  "plans"
+                ],
+                [
+                  "contact",
+                  "contact"
+                ],
+                [
+                  "privacy",
+                  "privacy"
+                ]
+              ],
+              "navigation": [
+                {
+                  "hash": "#intro",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#education",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#subjects",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#activities",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#projects",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#plans",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#contact",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#privacy",
+                  "lines": 1,
+                  "fits": true
+                }
+              ],
+              "clientWidth": 1024,
+              "scrollWidth": 1024,
+              "emailRecipient": "y_gorokhvodatskiuy@kbtu.kz",
+              "github": "https://github.com/ImNotAKomkommer",
+              "privacy": "В портфолио нет форм и аналитики. Код сайта не устанавливает файлы cookie, а выбор языка действует до перезагрузки страницы. При переходе на GitHub или использовании почты действуют правила конфиденциальности этих сервисов.",
+              "projectTerms": {
+                "projectDuelTitle": "Игра с магическими дуэлями",
+                "projectDuelBody": "Игра от первого лица с применением заклинаний, магическими дуэлями и интерактивными боевыми механиками.",
+                "projectDeadlockTitle": "Мод для Deadlock",
+                "projectDeadlockBody": "Личный проект по моддингу Deadlock от Valve, в котором я изучаю способы изменять и настраивать игру.",
+                "projectBlenderTitle": "Коллекция 3D-ассетов в Blender",
+                "projectBlenderBody": "Коллекция оригинальных 3D-ассетов для игр, которую я создаю в Blender с упором на моделирование и подготовку геометрии для игр."
+              },
+              "kazakhLetters": false,
+              "cyrillicLetters": true,
+              "replacementGlyphs": false
+            },
+            {
+              "locale": "kk",
+              "width": 1024,
+              "title": "Yegor Gorokvodatskiy — Ойын әзірлеу және 3D графика",
+              "description": "ҚБТУ-да «Ақпараттық жүйелер» бағдарламасы бойынша оқитын Yegor Gorokvodatskiy-дің портфолиосы. Ойын әзірлеу, ойын дизайны және 3D графика бойынша қазіргі жобалары.",
+              "navLabel": "Портфолио бөлімдері",
+              "languageLabel": "Тіл",
+              "keys": 63,
+              "sections": [
+                [
+                  "intro",
+                  "intro"
+                ],
+                [
+                  "education",
+                  "education"
+                ],
+                [
+                  "subjects",
+                  "subjects"
+                ],
+                [
+                  "activities",
+                  "activities"
+                ],
+                [
+                  "projects",
+                  "projects"
+                ],
+                [
+                  "plans",
+                  "plans"
+                ],
+                [
+                  "contact",
+                  "contact"
+                ],
+                [
+                  "privacy",
+                  "privacy"
+                ]
+              ],
+              "navigation": [
+                {
+                  "hash": "#intro",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#education",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#subjects",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#activities",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#projects",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#plans",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#contact",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#privacy",
+                  "lines": 1,
+                  "fits": true
+                }
+              ],
+              "clientWidth": 1024,
+              "scrollWidth": 1024,
+              "emailRecipient": "y_gorokhvodatskiuy@kbtu.kz",
+              "github": "https://github.com/ImNotAKomkommer",
+              "privacy": "Портфолиода дерек енгізу нысандары мен аналитика жоқ. Сайт коды cookie файлдарын орнатпайды, ал тіл таңдауы бет қайта жүктелгенге дейін ғана сақталады. GitHub пен электрондық пошта қызметінің өз құпиялық ережелері бар.",
+              "projectTerms": {
+                "projectDuelTitle": "Сиқырлы дуэльдер ойыны",
+                "projectDuelBody": "Сиқыр қолдануға, сиқырлы дуэльдерге және интерактивті шайқас механикаларына бағытталған бірінші жақтан ойналатын ойын.",
+                "projectDeadlockTitle": "Deadlock модификациясы",
+                "projectDeadlockBody": "Valve компаниясының Deadlock ойынын модификациялау және баптау жолдарын зерттейтін жеке жоба.",
+                "projectBlenderTitle": "Blender-дегі 3D ойын ресурстарының жинағы",
+                "projectBlenderBody": "Blender-де әзірленіп жатқан түпнұсқа 3D ойын ресурстарының жинағы. Негізгі бағыттары — модельдеу және ойынға дайын геометрия."
+              },
+              "kazakhLetters": true,
+              "cyrillicLetters": true,
+              "replacementGlyphs": false
+            }
+          ]
+        },
+        {
+          "width": 1440,
+          "status": 200,
+          "reloadStatus": 304,
+          "initialEnglish": true,
+          "reloadEnglish": true,
+          "initialFocusChecks": 13,
+          "locales": [
+            {
+              "locale": "en",
+              "width": 1440,
+              "title": "Yegor Gorokvodatskiy — Game Development and 3D Art",
+              "description": "Portfolio of Yegor Gorokvodatskiy, an Information Systems student at KBTU. Explore his ongoing work in game development, game design, and 3D art.",
+              "navLabel": "Portfolio sections",
+              "languageLabel": "Language",
+              "keys": 63,
+              "sections": [
+                [
+                  "intro",
+                  "intro"
+                ],
+                [
+                  "education",
+                  "education"
+                ],
+                [
+                  "subjects",
+                  "subjects"
+                ],
+                [
+                  "activities",
+                  "activities"
+                ],
+                [
+                  "projects",
+                  "projects"
+                ],
+                [
+                  "plans",
+                  "plans"
+                ],
+                [
+                  "contact",
+                  "contact"
+                ],
+                [
+                  "privacy",
+                  "privacy"
+                ]
+              ],
+              "navigation": [
+                {
+                  "hash": "#intro",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#education",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#subjects",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#activities",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#projects",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#plans",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#contact",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#privacy",
+                  "lines": 1,
+                  "fits": true
+                }
+              ],
+              "clientWidth": 1440,
+              "scrollWidth": 1440,
+              "emailRecipient": "y_gorokhvodatskiuy@kbtu.kz",
+              "github": "https://github.com/ImNotAKomkommer",
+              "privacy": "This portfolio has no forms or analytics. The site code sets no cookies and keeps your language choice only until the page reloads. GitHub and your email provider handle interactions under their own privacy policies.",
+              "projectTerms": {
+                "projectDuelTitle": "Magic Duel Game",
+                "projectDuelBody": "A first-person magic combat game focused on spellcasting, magical duels, and interactive combat mechanics.",
+                "projectDeadlockTitle": "Deadlock Mod Project",
+                "projectDeadlockBody": "A personal modding project for Valve’s Deadlock, exploring game modification and customization.",
+                "projectBlenderTitle": "Blender Asset Collection",
+                "projectBlenderBody": "A collection of original 3D game assets in development in Blender, focused on modelling and game-ready geometry."
+              },
+              "kazakhLetters": false,
+              "cyrillicLetters": false,
+              "replacementGlyphs": false,
+              "screenshot": "screenshots/firefox-en-1440.png",
+              "activations": {
+                "pointer": 8,
+                "keyboard": 8
+              }
+            },
+            {
+              "locale": "ru",
+              "width": 1440,
+              "title": "Yegor Gorokvodatskiy — Разработка игр и 3D-графика",
+              "description": "Портфолио Yegor Gorokvodatskiy, студента программы «Информационные системы» КБТУ. Текущие проекты по разработке игр, гейм-дизайну и 3D-графике.",
+              "navLabel": "Разделы портфолио",
+              "languageLabel": "Язык",
+              "keys": 63,
+              "sections": [
+                [
+                  "intro",
+                  "intro"
+                ],
+                [
+                  "education",
+                  "education"
+                ],
+                [
+                  "subjects",
+                  "subjects"
+                ],
+                [
+                  "activities",
+                  "activities"
+                ],
+                [
+                  "projects",
+                  "projects"
+                ],
+                [
+                  "plans",
+                  "plans"
+                ],
+                [
+                  "contact",
+                  "contact"
+                ],
+                [
+                  "privacy",
+                  "privacy"
+                ]
+              ],
+              "navigation": [
+                {
+                  "hash": "#intro",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#education",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#subjects",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#activities",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#projects",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#plans",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#contact",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#privacy",
+                  "lines": 1,
+                  "fits": true
+                }
+              ],
+              "clientWidth": 1440,
+              "scrollWidth": 1440,
+              "emailRecipient": "y_gorokhvodatskiuy@kbtu.kz",
+              "github": "https://github.com/ImNotAKomkommer",
+              "privacy": "В портфолио нет форм и аналитики. Код сайта не устанавливает файлы cookie, а выбор языка действует до перезагрузки страницы. При переходе на GitHub или использовании почты действуют правила конфиденциальности этих сервисов.",
+              "projectTerms": {
+                "projectDuelTitle": "Игра с магическими дуэлями",
+                "projectDuelBody": "Игра от первого лица с применением заклинаний, магическими дуэлями и интерактивными боевыми механиками.",
+                "projectDeadlockTitle": "Мод для Deadlock",
+                "projectDeadlockBody": "Личный проект по моддингу Deadlock от Valve, в котором я изучаю способы изменять и настраивать игру.",
+                "projectBlenderTitle": "Коллекция 3D-ассетов в Blender",
+                "projectBlenderBody": "Коллекция оригинальных 3D-ассетов для игр, которую я создаю в Blender с упором на моделирование и подготовку геометрии для игр."
+              },
+              "kazakhLetters": false,
+              "cyrillicLetters": true,
+              "replacementGlyphs": false,
+              "screenshot": "screenshots/firefox-ru-1440.png",
+              "activations": {
+                "pointer": 8,
+                "keyboard": 8
+              }
+            },
+            {
+              "locale": "kk",
+              "width": 1440,
+              "title": "Yegor Gorokvodatskiy — Ойын әзірлеу және 3D графика",
+              "description": "ҚБТУ-да «Ақпараттық жүйелер» бағдарламасы бойынша оқитын Yegor Gorokvodatskiy-дің портфолиосы. Ойын әзірлеу, ойын дизайны және 3D графика бойынша қазіргі жобалары.",
+              "navLabel": "Портфолио бөлімдері",
+              "languageLabel": "Тіл",
+              "keys": 63,
+              "sections": [
+                [
+                  "intro",
+                  "intro"
+                ],
+                [
+                  "education",
+                  "education"
+                ],
+                [
+                  "subjects",
+                  "subjects"
+                ],
+                [
+                  "activities",
+                  "activities"
+                ],
+                [
+                  "projects",
+                  "projects"
+                ],
+                [
+                  "plans",
+                  "plans"
+                ],
+                [
+                  "contact",
+                  "contact"
+                ],
+                [
+                  "privacy",
+                  "privacy"
+                ]
+              ],
+              "navigation": [
+                {
+                  "hash": "#intro",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#education",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#subjects",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#activities",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#projects",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#plans",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#contact",
+                  "lines": 1,
+                  "fits": true
+                },
+                {
+                  "hash": "#privacy",
+                  "lines": 1,
+                  "fits": true
+                }
+              ],
+              "clientWidth": 1440,
+              "scrollWidth": 1440,
+              "emailRecipient": "y_gorokhvodatskiuy@kbtu.kz",
+              "github": "https://github.com/ImNotAKomkommer",
+              "privacy": "Портфолиода дерек енгізу нысандары мен аналитика жоқ. Сайт коды cookie файлдарын орнатпайды, ал тіл таңдауы бет қайта жүктелгенге дейін ғана сақталады. GitHub пен электрондық пошта қызметінің өз құпиялық ережелері бар.",
+              "projectTerms": {
+                "projectDuelTitle": "Сиқырлы дуэльдер ойыны",
+                "projectDuelBody": "Сиқыр қолдануға, сиқырлы дуэльдерге және интерактивті шайқас механикаларына бағытталған бірінші жақтан ойналатын ойын.",
+                "projectDeadlockTitle": "Deadlock модификациясы",
+                "projectDeadlockBody": "Valve компаниясының Deadlock ойынын модификациялау және баптау жолдарын зерттейтін жеке жоба.",
+                "projectBlenderTitle": "Blender-дегі 3D ойын ресурстарының жинағы",
+                "projectBlenderBody": "Blender-де әзірленіп жатқан түпнұсқа 3D ойын ресурстарының жинағы. Негізгі бағыттары — модельдеу және ойынға дайын геометрия."
+              },
+              "kazakhLetters": true,
+              "cyrillicLetters": true,
+              "replacementGlyphs": false,
+              "screenshot": "screenshots/firefox-kk-1440.png",
+              "activations": {
+                "pointer": 8,
+                "keyboard": 8
+              }
+            }
+          ]
+        }
+      ],
+      "errors": [],
+      "version": "159.0",
+      "bootstrap": {
+        "responses": [
+          {
+            "url": "https://imnotakomkommer.gamer.free/",
+            "status": 200,
+            "resource": "document"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/aes.js",
+            "status": 200,
+            "resource": "script"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/?i=1",
+            "status": 200,
+            "resource": "document"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/styles.css",
+            "status": 200,
+            "resource": "stylesheet"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/site.js",
+            "status": 200,
+            "resource": "script"
+          }
+        ],
+        "failures": [],
+        "console": [
+          {
+            "type": "warning",
+            "text": "[JavaScript Warning: \"This page is in Quirks Mode. Page layout may be impacted. For Standards Mode use “<!DOCTYPE html>”.\" {file: \"https://imnotakomkommer.gamer.free/\" line: 0}]"
+          }
+        ],
+        "errors": []
+      },
+      "https": {
+        "certificateValidation": true,
+        "secureContext": true,
+        "landingUrl": "https://imnotakomkommer.gamer.free/?i=1"
+      },
+      "files": [
+        {
+          "name": "index.html",
+          "request": "/index.html",
+          "expectedBytes": 10834,
+          "expectedSha256": "276505fddfb233b0942e321bdf01863eb92f72e7061b01d1bda6556ed7b50306",
+          "status": 200,
+          "finalUrl": "https://imnotakomkommer.gamer.free/index.html",
+          "contentType": "text/html; charset=UTF-8",
+          "cacheControl": "max-age=2592000, public, proxy-revalidate",
+          "age": null,
+          "observedBytes": 10834,
+          "observedSha256": "276505fddfb233b0942e321bdf01863eb92f72e7061b01d1bda6556ed7b50306",
+          "protection": false,
+          "containsStudentId": false,
+          "containsCredentialPattern": false,
+          "matches": true
+        },
+        {
+          "name": "styles.css",
+          "request": "/styles.css",
+          "expectedBytes": 10931,
+          "expectedSha256": "a2d3e6fa4bfd688070a802dc827c17f73a5b01f03714d0a2ae1babf740d26b8f",
+          "status": 200,
+          "finalUrl": "https://imnotakomkommer.gamer.free/styles.css",
+          "contentType": "text/css",
+          "cacheControl": "max-age=2592000, public, proxy-revalidate, must-revalidate",
+          "age": null,
+          "observedBytes": 10931,
+          "observedSha256": "a2d3e6fa4bfd688070a802dc827c17f73a5b01f03714d0a2ae1babf740d26b8f",
+          "protection": false,
+          "containsStudentId": false,
+          "containsCredentialPattern": false,
+          "matches": true
+        },
+        {
+          "name": "site.js",
+          "request": "/site.js",
+          "expectedBytes": 3276,
+          "expectedSha256": "5d7cee0558ffa528b4325d29a77f4d6ea83eb5a7bb61283cc5740d3ee71b8b43",
+          "status": 200,
+          "finalUrl": "https://imnotakomkommer.gamer.free/site.js",
+          "contentType": "application/javascript",
+          "cacheControl": "max-age=2592000, public, proxy-revalidate, must-revalidate",
+          "age": null,
+          "observedBytes": 3276,
+          "observedSha256": "5d7cee0558ffa528b4325d29a77f4d6ea83eb5a7bb61283cc5740d3ee71b8b43",
+          "protection": false,
+          "containsStudentId": false,
+          "containsCredentialPattern": false,
+          "matches": true
+        },
+        {
+          "name": "translations.json",
+          "request": "/translations.json",
+          "expectedBytes": 15428,
+          "expectedSha256": "020c490b368c99b47ceeb7b6749633628387047dd39b8558cc0289358b2650c5",
+          "status": 200,
+          "finalUrl": "https://imnotakomkommer.gamer.free/translations.json",
+          "contentType": "application/json",
+          "cacheControl": "max-age=0",
+          "age": null,
+          "observedBytes": 15428,
+          "observedSha256": "020c490b368c99b47ceeb7b6749633628387047dd39b8558cc0289358b2650c5",
+          "protection": false,
+          "containsStudentId": false,
+          "containsCredentialPattern": false,
+          "matches": true
+        },
+        {
+          "name": "favicon.png",
+          "request": "/favicon.png",
+          "expectedBytes": 220,
+          "expectedSha256": "21d77bd3f4cf941a0bb0f3fe487bffc6f79b7897e0d7b5ee2ed1417f48887d69",
+          "status": 200,
+          "finalUrl": "https://imnotakomkommer.gamer.free/favicon.png",
+          "contentType": "image/png",
+          "cacheControl": "max-age=2592000, public, proxy-revalidate",
+          "age": null,
+          "observedBytes": 304,
+          "observedSha256": "bdbb28e70290b2305cfa475193342145ddeb57375b997f24f14e22d254961cf4",
+          "protection": false,
+          "containsStudentId": false,
+          "containsCredentialPattern": false,
+          "matches": false
+        },
+        {
+          "name": "index.html",
+          "request": "/",
+          "expectedBytes": 10834,
+          "expectedSha256": "276505fddfb233b0942e321bdf01863eb92f72e7061b01d1bda6556ed7b50306",
+          "status": 200,
+          "finalUrl": "https://imnotakomkommer.gamer.free/",
+          "contentType": "text/html; charset=UTF-8",
+          "cacheControl": "max-age=2592000, public, proxy-revalidate",
+          "age": null,
+          "observedBytes": 10834,
+          "observedSha256": "276505fddfb233b0942e321bdf01863eb92f72e7061b01d1bda6556ed7b50306",
+          "protection": false,
+          "containsStudentId": false,
+          "containsCredentialPattern": false,
+          "matches": true
+        },
+        {
+          "name": "index.html",
+          "request": "/index.html?phase9=1796575574078",
+          "expectedBytes": 10834,
+          "expectedSha256": "276505fddfb233b0942e321bdf01863eb92f72e7061b01d1bda6556ed7b50306",
+          "cacheBusted": true,
+          "status": 200,
+          "finalUrl": "https://imnotakomkommer.gamer.free/index.html?phase9=1796575574078",
+          "contentType": "text/html; charset=UTF-8",
+          "cacheControl": "max-age=2592000, public, proxy-revalidate",
+          "age": null,
+          "observedBytes": 10834,
+          "observedSha256": "276505fddfb233b0942e321bdf01863eb92f72e7061b01d1bda6556ed7b50306",
+          "protection": false,
+          "containsStudentId": false,
+          "containsCredentialPattern": false,
+          "matches": true
+        },
+        {
+          "name": "styles.css",
+          "request": "/styles.css?phase9=1796575574078",
+          "expectedBytes": 10931,
+          "expectedSha256": "a2d3e6fa4bfd688070a802dc827c17f73a5b01f03714d0a2ae1babf740d26b8f",
+          "cacheBusted": true,
+          "status": 200,
+          "finalUrl": "https://imnotakomkommer.gamer.free/styles.css?phase9=1796575574078",
+          "contentType": "text/css",
+          "cacheControl": "max-age=2592000, public, proxy-revalidate, must-revalidate",
+          "age": null,
+          "observedBytes": 10931,
+          "observedSha256": "a2d3e6fa4bfd688070a802dc827c17f73a5b01f03714d0a2ae1babf740d26b8f",
+          "protection": false,
+          "containsStudentId": false,
+          "containsCredentialPattern": false,
+          "matches": true
+        },
+        {
+          "name": "site.js",
+          "request": "/site.js?phase9=1796575574078",
+          "expectedBytes": 3276,
+          "expectedSha256": "5d7cee0558ffa528b4325d29a77f4d6ea83eb5a7bb61283cc5740d3ee71b8b43",
+          "cacheBusted": true,
+          "status": 200,
+          "finalUrl": "https://imnotakomkommer.gamer.free/site.js?phase9=1796575574078",
+          "contentType": "application/javascript",
+          "cacheControl": "max-age=2592000, public, proxy-revalidate, must-revalidate",
+          "age": null,
+          "observedBytes": 3276,
+          "observedSha256": "5d7cee0558ffa528b4325d29a77f4d6ea83eb5a7bb61283cc5740d3ee71b8b43",
+          "protection": false,
+          "containsStudentId": false,
+          "containsCredentialPattern": false,
+          "matches": true
+        },
+        {
+          "name": "translations.json",
+          "request": "/translations.json?phase9=1796575574078",
+          "expectedBytes": 15428,
+          "expectedSha256": "020c490b368c99b47ceeb7b6749633628387047dd39b8558cc0289358b2650c5",
+          "cacheBusted": true,
+          "status": 200,
+          "finalUrl": "https://imnotakomkommer.gamer.free/translations.json?phase9=1796575574078",
+          "contentType": "application/json",
+          "cacheControl": "max-age=0",
+          "age": null,
+          "observedBytes": 15428,
+          "observedSha256": "020c490b368c99b47ceeb7b6749633628387047dd39b8558cc0289358b2650c5",
+          "protection": false,
+          "containsStudentId": false,
+          "containsCredentialPattern": false,
+          "matches": true
+        },
+        {
+          "name": "favicon.png",
+          "request": "/favicon.png?phase9=1796575574078",
+          "expectedBytes": 220,
+          "expectedSha256": "21d77bd3f4cf941a0bb0f3fe487bffc6f79b7897e0d7b5ee2ed1417f48887d69",
+          "cacheBusted": true,
+          "status": 200,
+          "finalUrl": "https://imnotakomkommer.gamer.free/favicon.png?phase9=1796575574078",
+          "contentType": "image/png",
+          "cacheControl": "max-age=2592000, public, proxy-revalidate",
+          "age": null,
+          "observedBytes": 304,
+          "observedSha256": "bdbb28e70290b2305cfa475193342145ddeb57375b997f24f14e22d254961cf4",
+          "protection": false,
+          "containsStudentId": false,
+          "containsCredentialPattern": false,
+          "matches": false
+        }
+      ],
+      "parity": false,
+      "sourceScan": true,
+      "parityTraffic": {
+        "responses": [
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "image"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/index.html",
+            "status": 200,
+            "resource": "fetch"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/styles.css",
+            "status": 200,
+            "resource": "fetch"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/translations.json?phase9=1796575574078",
+            "status": 200,
+            "resource": "fetch"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/site.js?phase9=1796575574078",
+            "status": 200,
+            "resource": "fetch"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "fetch"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/",
+            "status": 200,
+            "resource": "fetch"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png?phase9=1796575574078",
+            "status": 200,
+            "resource": "fetch"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/styles.css?phase9=1796575574078",
+            "status": 200,
+            "resource": "fetch"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/site.js",
+            "status": 200,
+            "resource": "fetch"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/translations.json",
+            "status": 200,
+            "resource": "fetch"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/index.html?phase9=1796575574078",
+            "status": 200,
+            "resource": "fetch"
+          }
+        ],
+        "failures": [],
+        "console": [],
+        "errors": []
+      },
+      "application": {
+        "responses": [
+          {
+            "url": "https://imnotakomkommer.gamer.free/",
+            "status": 200,
+            "resource": "document"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/site.js",
+            "status": 200,
+            "resource": "script"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "image"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/translations.json",
+            "status": 200,
+            "resource": "fetch"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/",
+            "status": 304,
+            "resource": "document"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/site.js",
+            "status": 200,
+            "resource": "script"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "image"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/",
+            "status": 200,
+            "resource": "fetch"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/",
+            "status": 200,
+            "resource": "document"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/site.js",
+            "status": 200,
+            "resource": "script"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "image"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/translations.json",
+            "status": 304,
+            "resource": "fetch"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/",
+            "status": 304,
+            "resource": "document"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/site.js",
+            "status": 200,
+            "resource": "script"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "image"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/",
+            "status": 200,
+            "resource": "fetch"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/",
+            "status": 200,
+            "resource": "document"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/site.js",
+            "status": 200,
+            "resource": "script"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "image"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/translations.json",
+            "status": 304,
+            "resource": "fetch"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/",
+            "status": 304,
+            "resource": "document"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/site.js",
+            "status": 200,
+            "resource": "script"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "image"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/",
+            "status": 200,
+            "resource": "fetch"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/",
+            "status": 200,
+            "resource": "document"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/site.js",
+            "status": 200,
+            "resource": "script"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "image"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/translations.json",
+            "status": 304,
+            "resource": "fetch"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/",
+            "status": 304,
+            "resource": "document"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/site.js",
+            "status": 200,
+            "resource": "script"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "image"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/",
+            "status": 200,
+            "resource": "fetch"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/",
+            "status": 200,
+            "resource": "document"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/site.js",
+            "status": 200,
+            "resource": "script"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "image"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/translations.json",
+            "status": 304,
+            "resource": "fetch"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/",
+            "status": 304,
+            "resource": "document"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/site.js",
+            "status": 200,
+            "resource": "script"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "image"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/",
+            "status": 200,
+            "resource": "fetch"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/",
+            "status": 200,
+            "resource": "document"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/site.js",
+            "status": 200,
+            "resource": "script"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "image"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/translations.json",
+            "status": 304,
+            "resource": "fetch"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/",
+            "status": 304,
+            "resource": "document"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/site.js",
+            "status": 200,
+            "resource": "script"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/favicon.png",
+            "status": 200,
+            "resource": "image"
+          },
+          {
+            "url": "https://imnotakomkommer.gamer.free/",
+            "status": 200,
+            "resource": "fetch"
+          }
+        ],
+        "failures": [],
+        "console": [],
+        "errors": []
+      },
+      "clean": true,
+      "github": {
+        "status": 200,
+        "url": "https://github.com/ImNotAKomkommer"
+      }
+    }
+  ]
+}

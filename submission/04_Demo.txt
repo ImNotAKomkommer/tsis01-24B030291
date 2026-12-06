@@ -1,4 +1,4 @@
 URL: https://imnotakomkommer.gamer.free/
 Commit: v1.0
 Test credentials: not required
-Known limitations: Both browsers reached an InfinityFree HTTP 403 page on the latest check. Final hosted parity and acceptance remain pending. The independent desktop session and 400 px visual check passed. The independent mobile check, final tag and fresh checkout remain pending.
+Known limitations: Both browsers passed the restored portfolio over HTTPS. The hosted favicon has identical pixels and a different SHA-256 from the frozen PNG. T-12 remains pending on exact binary parity. The independent desktop session and 400 px visual check passed. The independent mobile check, final tag and fresh checkout remain pending.

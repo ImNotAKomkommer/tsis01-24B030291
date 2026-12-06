@@ -12,8 +12,8 @@ requirements = rows("docs/requirements.csv")
 criteria = [row for row in requirements if row["type"] == "AC"]
 types = Counter(row["type"] for row in requirements)
 catalog = json.loads(read("src/translations.json"))
-run = json.loads(read("docs/evidence/phase10a/hosted-parity-probe.json"))
-hosted = run["engines"][0]["files"]
+run = json.loads(read("docs/evidence/phase10c/hosted/results.json"))
+hosted = [f for f in run["engines"][0]["files"] if not f.get("cacheBusted") and f["request"] != "/"]
 manifest = {row["path"].split("/")[-1]: row for row in json.loads(
     read("docs/evidence/phase8/deployment-manifest.json"))["files"]}
 phase9 = "docs/evidence/phase9/screenshots"
@@ -26,9 +26,9 @@ Student ID {escape(META["student_id"])} · Group {escape(META["group"])}<br>Evid
 <p><a href="{SITE}">{SITE}</a><br><a href="{REPO}">{REPO}</a></p>
 {figure(phase9 + "/chromium-en-1440.png", "Hosted portfolio in Chromium at 1440 px. Phase 9 header and introduction crop.", 710)}
 <div class="card"><p><b>Release status</b></p>
-<p>Phase 9 passed hosted behavior checks. In Phase 10B, both browsers reached the host’s 403 page before the portfolio loaded. The current file hashes and T-12 remain unverified.</p></div>
+<p>After the student restored index.html, Chromium and Firefox passed all 36 hosted language and viewport combinations over trusted HTTPS. Four files match the manifest. The favicon has identical pixels and different PNG bytes. T-12 remains pending.</p></div>
 <p>The project presents education, independent learning and game-development projects in English, Russian and Kazakh. Visitors can use the single-page portfolio without an account or a server application.</p>
-""", "submission.json · docs/01_requirements.md · docs/06_deployment.md · docs/evidence/phase10a/hosted-parity-probe.json", cover=True))
+""", "submission.json · docs/01_requirements.md · docs/06_deployment.md · docs/evidence/phase10c/hosted/results.json", cover=True))
 
 pages.append(sheet("01 / Requirements and delivery", "Scope, requirements and backlog", f"""
 <p><b>Audience and goals.</b> Teachers can review the academic portfolio, classmates can find learning and projects, and collaborators can reach the student through approved contact routes. The project fits a free HTTPS host, mobile screens and course-prescribed browser markers.</p>
@@ -133,7 +133,7 @@ latest = {
     "AC-07": ("Keyboard and accessibility", "T-65, T-70, T-85 PASS"),
     "AC-08": ("Locale failure and retry", "T-66, T-79 and T-80 PASS"),
     "AC-09": ("Privacy and storage", "T-67 and T-87 PASS"),
-    "AC-10": ("Hosted HTTPS and compatibility", "T-88 PASS. T-89 parity FAIL. T-91 availability FAIL. T-12 pending."),
+    "AC-10": ("Hosted HTTPS and compatibility", "T-89, T-91 historical FAIL. T-93 recovery PASS. T-94 parity FAIL. T-95 pixels PASS."),
     "AC-11": ("Cold-load size", "T-68 PASS at 25,261 bytes"),
     "AC-12": ("Preview and separate source", "T-75 PASS locally. T-14 tagged checkout pending."),
 }
@@ -148,7 +148,7 @@ pages.append(sheet("07 / Testing and traceability", "Acceptance criteria and evi
 
 pages.append(sheet("08 / Agentic review", "Student decisions and verification", table(
     ["ID", "Decision", "Student disposition and evidence"], [
-        ("R-01", "Accepted", "Verify HTTPS and matching release files. Phase 9 behavior passed. Phase 10B reached a provider 403. Current parity is open."),
+        ("R-01", "Accepted", "Verify HTTPS and matching release files. The restored site passed the Phase 10C browser matrix. The favicon pixel check passed. Binary parity remains open."),
         ("R-02", "Accepted", "Record metadata and tag the graded commit. The formal tag and tagged checkout remain open."),
         ("R-03", "Accepted", "All five files are present and the approved reflection is included. Final release metadata remains open."),
         ("R-04", "Accepted", "The student confirmed the native draft recipient. An independent participant completed the desktop tasks. The separate mobile session remains open."),
@@ -162,19 +162,19 @@ pages.append(sheet("08 / Agentic review", "Student decisions and verification", 
     "docs/05_ai_review.md · ai/exchange-01.md through ai/exchange-10.md · docs/evidence/phase8/history.log"))
 
 pages.append(sheet("09 / Deployment", "Hosted verification and release state", f"""
-<p>The deployment target is InfinityFree <code>htdocs</code>. In Phase 9, Chromium and Firefox reached <a href="{SITE}">{SITE}</a> with certificate checking enabled. Both returned HTTP 200 for all five requests. The table shows the last measured file bodies (Phase 10A).</p>
+<p>The deployment target is InfinityFree <code>htdocs</code>. In Phase 10C, Chromium and Firefox reached <a href="{SITE}">{SITE}</a> with certificate checking enabled. Both returned HTTP 200 for all five requests. The table shows the direct file responses, confirmed with cache-busted requests.</p>
 {table(["File", "Expected bytes", "Hosted bytes", "SHA-256 match"], [
-    (item["file"], manifest[item["file"]]["bytes"], item["bytes"], "Yes" if item["matches"] else "No") for item in hosted
+    (item["name"], manifest[item["name"]]["bytes"], item["observedBytes"], "Yes" if item["matches"] else "No") for item in hosted
 ], tight=True)}
 <p class="hash"><b>Expected favicon SHA-256</b> <code>{manifest["favicon.png"]["sha256"]}</code><br>
-<b>Observed favicon SHA-256</b> <code>{next(item["sha256"] for item in hosted if item["file"] == "favicon.png")}</code></p>
-<p>Phase 9 tested cache-busted paths and distinguished hosting protection from file bodies. The Phase 10A follow-up still served the 304-byte PNG after the reported replacement. In Phase 10B, both browsers were redirected to InfinityFree’s 403 page. The current deployment returned no measurable portfolio bodies in the checker.</p>
+<b>Observed favicon SHA-256</b> <code>{next(item["observedSha256"] for item in hosted if item["name"] == "favicon.png")}</code></p>
+<p>Phase 10B reached a provider 403. The student restored index.html. Both browsers now load the homepage and direct HTML. The 304-byte hosted favicon and 220-byte frozen PNG decode to identical 32 × 32 RGBA images, with zero differing pixels.</p>
 <div class="two">
 {figure("docs/evidence/deployment/Снимок экрана 2026-12-06 125743.png", "Student Chrome capture showing a secure connection.", max_height=177)}
 {figure("docs/evidence/deployment/Снимок экрана 2026-12-06 125755.png", "Recorded ZeroSSL certificate details in Chrome.", max_height=177)}
 </div>
-<div class="card"><p><b>Open release work</b></p><p>Restore access and verify all five files and hosted behavior for T-12, complete the independent mobile session for T-15 and verify the final tag under T-14. The accepted launch date and graded commit SHA remain open.</p></div>
-""", "docs/06_deployment.md · docs/evidence/phase8/deployment-manifest.json · docs/evidence/phase10a/hosted-parity-probe.json · docs/evidence/phase10b/hosted/results.json"))
+<div class="card"><p><b>Open release work</b></p><p>T-12 still requires identical file bytes. T-15 needs the independent mobile session. T-14 needs a fresh checkout of the final tag and the graded commit SHA.</p></div>
+""", "docs/06_deployment.md · docs/evidence/phase8/deployment-manifest.json · docs/evidence/phase10c/hosted/results.json · docs/evidence/phase10c/pixels.json"))
 
 pages.append(sheet("10 / Deployment exhibits", "Desktop and mobile evidence", f"""
 <p>Phase 9 captured 12 full-page renders across both browsers, all three locales and desktop and mobile sizes. These crops show the localized headers and main layouts. The full images are in the repository.</p>

@@ -14,7 +14,7 @@
   ],
   "has_auth": false,
   "known_limitations": [
-    "Phase 10B reached an InfinityFree HTTP 403 page in both browsers. Current hosted hashes and final acceptance (T-12) remain unverified. The previous check matched four of five files.",
+    "Phase 10C verified restored HTTPS access and hosted behavior in Chromium and Firefox. Four of five binary hashes matched. The 304-byte hosted favicon and 220-byte frozen PNG have identical decoded pixels. Exact parity (T-12) remains pending.",
     "The native email draft recipient and independent desktop check passed. Independent mobile testing (T-15) and the final tagged checkout (T-14) remain pending."
   ]
 }

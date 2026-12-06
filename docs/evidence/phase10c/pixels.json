@@ -1,0 +1,22 @@
+{
+  "local": {
+    "bytes": 220,
+    "sha256": "21d77bd3f4cf941a0bb0f3fe487bffc6f79b7897e0d7b5ee2ed1417f48887d69",
+    "size": [
+      32,
+      32
+    ],
+    "rgba_sha256": "e478c9450caea3adebd23d48567457cbde0eff8883806e70edc3985aa902aaf0"
+  },
+  "hosted": {
+    "bytes": 304,
+    "sha256": "bdbb28e70290b2305cfa475193342145ddeb57375b997f24f14e22d254961cf4",
+    "size": [
+      32,
+      32
+    ],
+    "rgba_sha256": "e478c9450caea3adebd23d48567457cbde0eff8883806e70edc3985aa902aaf0"
+  },
+  "differing_rgba_pixels": 0,
+  "identical_pixels": true
+}
