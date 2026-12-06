@@ -1,4 +1,4 @@
 URL: https://imnotakomkommer.gamer.free/
 Commit: v1.0
 Test credentials: not required
-Known limitations: Hosted Chromium and Firefox behavior checks passed. The hosted favicon differs from the frozen manifest, leaving T-12 pending. Native email draft recipient confirmation, independent-user testing and the v1.0 tag and checkout remain pending.
+Known limitations: Both browsers reached an InfinityFree HTTP 403 page on the latest check. Final hosted parity and acceptance remain pending. The independent desktop session and 400 px visual check passed. The independent mobile check, final tag and fresh checkout remain pending.

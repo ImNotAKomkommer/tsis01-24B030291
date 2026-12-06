@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-06",
+  "url": "https://imnotakomkommer.gamer.free/",
+  "local": {
+    "index.html": "276505fddfb233b0942e321bdf01863eb92f72e7061b01d1bda6556ed7b50306",
+    "styles.css": "a2d3e6fa4bfd688070a802dc827c17f73a5b01f03714d0a2ae1babf740d26b8f",
+    "site.js": "5d7cee0558ffa528b4325d29a77f4d6ea83eb5a7bb61283cc5740d3ee71b8b43",
+    "translations.json": "020c490b368c99b47ceeb7b6749633628387047dd39b8558cc0289358b2650c5",
+    "favicon.png": "21d77bd3f4cf941a0bb0f3fe487bffc6f79b7897e0d7b5ee2ed1417f48887d69"
+  },
+  "engines": [
+    {
+      "engine": "chromium",
+      "version": "158.0.8127.108",
+      "reachedCandidate": false,
+      "error": "locator.waitFor: Timeout 8000ms exceeded.",
+      "failed": []
+    },
+    {
+      "engine": "firefox",
+      "version": "159.0",
+      "reachedCandidate": false,
+      "error": "locator.waitFor: Timeout 8000ms exceeded.",
+      "failed": []
+    }
+  ]
+}

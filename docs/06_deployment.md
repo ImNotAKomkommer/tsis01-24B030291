@@ -2,11 +2,11 @@
 
 ## Hosting platforms (all must use HTTPS)
 
-The portfolio is reachable on InfinityFree over HTTPS. Its document root is `htdocs`.
+The InfinityFree document root is `htdocs`. On the latest check, the host redirected both browsers to its HTTP 403 page.
 
 ## Public URL
 
-The student verified the public address in Chrome on 2026-12-06. Phase 9 confirmed trusted HTTPS in Chromium and Firefox. Four hosted files match the frozen release candidate. The hosted favicon has a different length and SHA-256. [Public portfolio](https://imnotakomkommer.gamer.free/) · [Phase 9 results](evidence/phase9/results.json)
+The student verified the address in Chrome on 2026-12-06. Phase 9 confirmed trusted HTTPS in Chromium and Firefox. Phase 10A last measured four matching files and a different favicon. The Phase 10B availability failure prevents a current parity determination. [Public portfolio](https://imnotakomkommer.gamer.free/) · [Latest run](evidence/phase10b/hosted/results.json)
 
 ## Release tag
 
@@ -62,6 +62,14 @@ The expected favicon SHA-256 is `21d77bd3f4cf941a0bb0f3fe487bffc6f79b7897e0d7b5e
 
 The browser matrix passed across English, Russian and Kazakh at all six widths in both engines. GitHub opened with HTTP 200 in both browsers, and the approved mailto recipient and localized privacy text were verified programmatically. A native draft recipient observation is still needed for T-07. [Hosted test record](04_testing.md#phase-9-hosted-acceptance)
 
+### Phase 10A follow-up
+
+The student reported replacing the favicon. The read-only verification on 2026-12-06 retrieved all five resources over trusted HTTPS in Chromium and Firefox. Each returned HTTP 200, and the live favicon still returned 304 bytes and the earlier SHA-256. T-89 records the mismatch. The student also confirmed the native draft showed the published recipient and was closed unsent. [Follow-up hashes](evidence/phase10a/hosted-parity-probe.json) · [Manual observation](evidence/phase10a/manual-observations.md)
+
+### Phase 10B browser verification
+
+The subsequent Phase 10B browser probe timed out before reaching the introduction. The full hosted checker then recorded a successful bootstrap response, a redirect and an InfinityFree HTTP 403 page in both engines. The reason remains unconfirmed. No new portfolio bytes or functional results were obtained. All five local files still match the frozen manifest. [Initial probe](evidence/phase10b/initial-probe.json) · [Hosted checker](evidence/phase10b/hosted/results.json)
+
 ### Command-line preflight history
 
 - `Resolve-DnsName -Name 'imnotakomkommer.gamer.free' -DnsOnly -NoHostsFile` returned one A record, `185.27.134.143`, from the local resolver. This is a local DNS observation.
@@ -69,5 +77,5 @@ The browser matrix passed across English, Russian and Kazakh at all six widths i
 
 ## Hosting limitations
 
-T-12 remains pending on favicon parity. After the exact icon is live, rerun the browser checker against the matching bundle. T-07 still needs native draft recipient confirmation. The tagged release and independent-user session remain pending. The logged curl failure remains unresolved and requires no further investigation in this phase. [Outstanding tests](04_testing.md#remaining-tests)
+T-12 requires a reachable portfolio, exact file parity and a successful hosted matrix. T-07 passed through the Phase 9 browser checks and the student's native draft confirmation. The tagged release remains pending. [Outstanding tests](04_testing.md#remaining-tests)
 

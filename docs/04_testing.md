@@ -1,5 +1,22 @@
 # Testing, security and quality
 
+## Phase 10B final preparation
+
+**T-91 · FAIL.** In fresh Chromium and Firefox sessions with certificate validation enabled, InfinityFree's HTTPS bootstrap redirected to its HTTP 403 error page. The portfolio introduction never appeared. The runner verified all five local hashes. It could not collect new hosted file hashes, privacy scans or viewport results. T-12 remains pending. [Hosted evidence](evidence/phase10b/hosted/results.json)
+
+**T-92 · PASS.** The student’s English Chrome emulation screenshot shows 400 × 858 px. Education, the two additional courses, the learning heading and the academic topics fit the column. The heading wraps across two lines. The visible excerpt has consistent margins and no apparent horizontal clipping. It does not measure the entire page or establish who operated the browser. T-90 remains the completed independent desktop session. The planned independent phone or 375 px test, T-15, remains pending. [Screenshot](evidence/phase10b/chrome-en-400x858.png)
+
+The register contains 89 executed rows across all phases, with 83 PASS and 6 FAIL. All 12 acceptance criteria have executed mappings. T-12, T-14 and T-15 remain open.
+
+## Phase 10A follow-up observations
+
+- **T-89 · FAIL.** After the student reported replacing the favicon, Chromium and Firefox returned HTTP 200 for all five files with certificate validation enabled. Four hashes matched the frozen manifest. Both browsers still received the earlier 304-byte PNG. T-12 remains pending. [Follow-up hashes](evidence/phase10a/hosted-parity-probe.json)
+- **T-07 · PASS.** The student confirmed the approved recipient in the native email draft and closing it without sending. The archived Phase 9 browser run verified the GitHub profile and all localized privacy statements. [Student observation](evidence/phase10a/manual-observations.md#native-email-draft) · [Browser evidence](evidence/phase9/results.json)
+
+- **T-90 · PASS.** An independent participant opened the English site in a normal laptop window, found Education, switched languages and reached Contact. The student reported the participant’s feedback as “the site works and opens”. T-15 still requires an independent check on a phone or at 375 px. [Student observation](evidence/phase10a/manual-observations.md#independent-participant)
+
+At the end of Phase 10A, the register contained 87 executed rows, with 82 PASS and 5 FAIL.
+
 ## Phase 9 hosted acceptance
 
 On 2026-12-06, Chromium 158.0.8127.108 and Firefox 159.0 verified the public InfinityFree deployment with certificate checking enabled. The matrix covered English, Russian and Kazakh at 320, 375, 480, 768, 1024 and 1440 px. [Runner, results and screenshots](evidence/phase9/README.md)
@@ -160,10 +177,9 @@ The local application made only same-origin GET requests before an intentional G
 
 | ID | What remains | Evidence needed |
 | --- | --- | --- |
-| T-07 | The student previously opened a draft. The live mailto recipient and localized privacy statements passed automated checks. Confirm the recipient in the native draft without sending mail. | Native mail client observation |
-| T-12 | HTTPS and the hosted behavior matrix passed. Verify that the live favicon matches the frozen manifest, then rerun the hosted checker on the matching deployment. | Matching hashes for all five files and the follow-up browser run |
+| T-12 | Repeat the hosted checker once the host serves the portfolio again. Verify all five file hashes and hosted behavior in both browsers. | Matching hashes and a successful hosted matrix |
 | T-14 | Start the portfolio from a fresh checkout of the submitted tag using the README command. | Tag and full commit SHA, commands and outcome |
-| T-15 | Ask a separate participant to complete the [independent user checklist](evidence/phase4/independent-user-checklist.md). | Dated, anonymous observations |
+| T-15 | Complete the [independent user checklist](evidence/phase4/independent-user-checklist.md) on a phone or at 375 px. T-90 records the completed desktop session. | Dated, anonymous mobile observations |
 
 ## Initial prototype smoke checks
 

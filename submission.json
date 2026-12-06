@@ -14,7 +14,7 @@
   ],
   "has_auth": false,
   "known_limitations": [
-    "Hosted Chromium and Firefox behavior checks passed after the student upload. Four files match the frozen manifest. Favicon parity and final hosted acceptance (T-12) remain pending.",
-    "Independent user testing, native email draft recipient confirmation and the tagged checkout check are pending."
+    "Phase 10B reached an InfinityFree HTTP 403 page in both browsers. Current hosted hashes and final acceptance (T-12) remain unverified. The previous check matched four of five files.",
+    "The native email draft recipient and independent desktop check passed. Independent mobile testing (T-15) and the final tagged checkout (T-14) remain pending."
   ]
 }

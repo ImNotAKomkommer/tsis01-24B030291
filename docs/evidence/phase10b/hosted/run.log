@@ -1,0 +1,12 @@
+chromium FAIL locator.waitFor: Timeout 12000ms exceeded.
+Call log:
+[2m  - waiting for locator('[data-section="intro"]') to be visible[22m
+
+firefox FAIL locator.waitFor: Timeout 12000ms exceeded.
+Call log:
+[2m  - waiting for locator('[data-section="intro"]') to be visible[22m
+
+Local frozen files matching: 5/5
+chromium 158.0.8127.108 parity FAIL, privacy scan FAIL, routine diagnostics FAIL
+firefox 159.0 parity FAIL, privacy scan FAIL, routine diagnostics FAIL
+Hosted checks FAIL
