@@ -1,5 +1,21 @@
 # Testing, security and quality
 
+## Phase 9 hosted acceptance
+
+On 2026-12-06, Chromium 158.0.8127.108 and Firefox 159.0 verified the public InfinityFree deployment with certificate checking enabled. The matrix covered English, Russian and Kazakh at 320, 375, 480, 768, 1024 and 1440 px. [Runner, results and screenshots](evidence/phase9/README.md)
+
+| Test | Result | Observation |
+| --- | --- | --- |
+| T-82 · AC-10 · Source parity | FAIL | Five of five local files match the Phase 8 manifest. Both browsers received HTTP 200 for each hosted file. Four matched the manifest. The favicon still returned 304 bytes and the prior PNG hash in fresh no-store requests with and without a unique query parameter. The manifest expects 220 bytes. |
+| T-83 · AC-01 · Locales | PASS | All 12 browser and viewport runs started in English and returned to English after reload. All 36 locale cases matched the frozen catalog's 63 keys, localized titles, descriptions, accessibility labels and approved project terms. Kazakh and Cyrillic text rendered in the captured pages, with no replacement characters in the document text. |
+| T-84 · AC-06 · Responsive layout | PASS | Each locale had all eight required sections and intact navigation labels without horizontal overflow. At 375 and 1440 px, 96 pointer and 96 keyboard activations reached the correct anchors across both browsers. |
+| T-85 · AC-07 · Keyboard and markup | PASS | All 52 tab-order checks showed visible focus. The skip link worked. UTF-8, viewport metadata and image-alt checks passed. |
+| T-86 · AC-05 · Contact and privacy | PASS | GitHub opened with HTTP 200 in both browsers. The mailto recipient and localized privacy statements matched the approved source. Native draft recipient confirmation remains pending under T-07. |
+| T-87 · AC-09 · Privacy scan | PASS | The five fetched files contained no student ID or recognized credential signature. The rendered portfolio had no forms. |
+| T-88 · AC-10 · HTTPS and diagnostics | PASS | Both engines reached the secure portfolio. Routine application traffic had no insecure requests, failed requests, 4xx or 5xx responses, console warnings or errors, or page errors. Firefox revalidated HTML with HTTP 304, which the checker handled by verifying the bytes with a separate HTTP 200 no-store fetch. The protection bootstrap had a separate Firefox quirks-mode warning. |
+
+**T-12 remains pending.** The hosted browser behavior passed the post-upload checks. The release still needs the matching icon to satisfy the final source parity requirement. The [test register](tests.csv) appends six PASS rows and one FAIL, preserving all Phase 4 through Phase 8 results. [Exact per-browser observations](evidence/phase9/results.json)
+
 ## Phase 8 release candidate
 
 The final local run on 2026-12-06 used Playwright 1.65.2, Chromium 158.0.8127.108 and Firefox 159.0 over loopback HTTP. The first sandboxed attempt hit Firefox tab crashes before Firefox could exercise the site. The repeat with browser access outside the sandbox completed in both engines. [Run commands and logs](evidence/phase8/README.md)
@@ -144,8 +160,8 @@ The local application made only same-origin GET requests before an intentional G
 
 | ID | What remains | Evidence needed |
 | --- | --- | --- |
-| T-07 | The student opened a draft. On the final release, confirm the intended recipient without sending mail and review the privacy text in each locale. | Native mail client and localized privacy observations |
-| T-12 | Browser HTTPS passed. After the final candidate is hosted, verify exact source parity and check both engines at desktop and mobile widths across all locales, glyphs, anchors, assets, contact links and mixed content. | Final file hashes, dated hosted run and browser evidence |
+| T-07 | The student previously opened a draft. The live mailto recipient and localized privacy statements passed automated checks. Confirm the recipient in the native draft without sending mail. | Native mail client observation |
+| T-12 | HTTPS and the hosted behavior matrix passed. Verify that the live favicon matches the frozen manifest, then rerun the hosted checker on the matching deployment. | Matching hashes for all five files and the follow-up browser run |
 | T-14 | Start the portfolio from a fresh checkout of the submitted tag using the README command. | Tag and full commit SHA, commands and outcome |
 | T-15 | Ask a separate participant to complete the [independent user checklist](evidence/phase4/independent-user-checklist.md). | Dated, anonymous observations |
 

@@ -6,7 +6,7 @@ The portfolio is reachable on InfinityFree over HTTPS. Its document root is `htd
 
 ## Public URL
 
-The student verified the public address in Chrome on 2026-12-06. Browser HTTPS verification passed. The Phase 8 browser probe confirmed the hosted files still differ from the current release candidate. [Public portfolio](https://imnotakomkommer.gamer.free/)
+The student verified the public address in Chrome on 2026-12-06. Phase 9 confirmed trusted HTTPS in Chromium and Firefox. Four hosted files match the frozen release candidate. The hosted favicon has a different length and SHA-256. [Public portfolio](https://imnotakomkommer.gamer.free/) · [Phase 9 results](evidence/phase9/results.json)
 
 ## Release tag
 
@@ -14,18 +14,19 @@ The `v1.0` release tag and fresh tagged checkout check are pending.
 
 ## Launch date
 
-The final release date is pending. The student verified the existing hosted site on 2026-12-06.
+The student reported uploading the Phase 8 candidate for Phase 9 verification on 2026-12-06. The final accepted release date remains pending.
 
 ## Final candidate upload
 
-Upload the five files listed in the Phase 8 manifest directly to InfinityFree `htdocs` using File Manager. Keep the documentation, evidence, local references and submission metadata outside the web root. The manifest lists the exact byte length and SHA-256 of the tested local files. [Deployment manifest](evidence/phase8/deployment-manifest.json)
+The student reported uploading the five manifest files to InfinityFree `htdocs`. Phase 9 verified the bytes of all five local files and four live files. Verify that File Manager has the frozen 220-byte `favicon.png` at `htdocs/favicon.png`, then rerun the browser checker on the canonical URL. [Deployment manifest](evidence/phase8/deployment-manifest.json) · [Reproduction commands](evidence/phase9/README.md#reproduce)
 
-After upload, rerun the [browser parity probe](evidence/deployment/check-parity.cjs) with certificate validation enabled in Chromium and Firefox. Compare all five hashes to the manifest, then run the full T-12 matrix on the matching hosted release. [Reproduction commands](evidence/phase8/README.md)
+Keep the documentation, evidence, local references and submission metadata outside the web root. The verification script compares every asset to the manifest and reruns the hosted matrix after the icon is corrected. [Phase 9 runner](evidence/phase9/check.cjs)
 
 ## Screenshots
 
 - The Chrome security panel shows a secure connection for `imnotakomkommer.gamer.free`. [Security panel](<evidence/deployment/Снимок экрана 2026-12-06 125743.png>)
 - The Chrome certificate viewer shows subject common name `gamer.free`, issuer common name `ZeroSSL ECC DV SSL CA 2`, and issuer organization `ZeroSSL GmbH`. The validity dates are 2026-11-04 through 2027-02-03. [Certificate viewer](<evidence/deployment/Снимок экрана 2026-12-06 125755.png>)
+- Phase 9 captured 12 hosted desktop and mobile screenshots in the three languages. [Hosted screenshots](evidence/phase9/screenshots/)
 
 ## Checks on hosted site
 
@@ -45,6 +46,22 @@ A separate read-only Playwright probe ran on 2026-12-06 with certificate checkin
 
 The Phase 8 repeat used the same browsers with certificate checking enabled. Both reached the domain and received HTTP 200 for all five files. Each returned the same hosted hashes as the earlier probe. All five differ from the Phase 8 upload manifest, so the parity check T-81 failed. [Phase 8 browser parity](evidence/phase8/hosted-parity-probe.json)
 
+### Phase 9 acceptance after the student upload
+
+Chromium 158.0.8127.108 and Firefox 159.0 received HTTP 200 for each direct file and agreed on the returned sizes and SHA-256 hashes. All five local files match the frozen manifest. The live `/` also matches `index.html`.
+
+| File | HTTP in both browsers | Expected bytes | Hosted bytes | Hash match |
+| --- | --- | ---: | ---: | --- |
+| `index.html` | 200 | 10,834 | 10,834 | Yes |
+| `styles.css` | 200 | 10,931 | 10,931 | Yes |
+| `site.js` | 200 | 3,276 | 3,276 | Yes |
+| `translations.json` | 200 | 15,428 | 15,428 | Yes |
+| `favicon.png` | 200 | 220 | 304 | No |
+
+The expected favicon SHA-256 is `21d77bd3f4cf941a0bb0f3fe487bffc6f79b7897e0d7b5ee2ed1417f48887d69`. The served PNG returned `bdbb28e70290b2305cfa475193342145ddeb57375b997f24f14e22d254961cf4` on both canonical and cache-busted requests, the same hash observed in Phase 8. The runner used new browser contexts and no-store fetches. It recorded the InfinityFree protection bootstrap separately from the actual file responses. The reason the live favicon still differs is unconfirmed. [Per-browser sizes and hashes](evidence/phase9/results.json)
+
+The browser matrix passed across English, Russian and Kazakh at all six widths in both engines. GitHub opened with HTTP 200 in both browsers, and the approved mailto recipient and localized privacy text were verified programmatically. A native draft recipient observation is still needed for T-07. [Hosted test record](04_testing.md#phase-9-hosted-acceptance)
+
 ### Command-line preflight history
 
 - `Resolve-DnsName -Name 'imnotakomkommer.gamer.free' -DnsOnly -NoHostsFile` returned one A record, `185.27.134.143`, from the local resolver. This is a local DNS observation.
@@ -52,5 +69,5 @@ The Phase 8 repeat used the same browsers with certificate checking enabled. Bot
 
 ## Hosting limitations
 
-T-12 remains pending. After publishing the final `src/` contents to `htdocs`, confirm exact parity for all five files and complete the hosted desktop and mobile checks in Chromium and Firefox for all locales, glyphs, anchors, assets, contact links and mixed content. The original T-07 still needs confirmation of the draft recipient and the privacy statement in each locale on the final release. The tagged release and independent-user session also remain pending. [Outstanding tests](04_testing.md#remaining-tests)
+T-12 remains pending on favicon parity. After the exact icon is live, rerun the browser checker against the matching bundle. T-07 still needs native draft recipient confirmation. The tagged release and independent-user session remain pending. The logged curl failure remains unresolved and requires no further investigation in this phase. [Outstanding tests](04_testing.md#remaining-tests)
 

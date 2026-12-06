@@ -4,7 +4,7 @@
 Yegor Gorokvodatskiy — Information Systems, KBTU.
 
 ## Links
-The repository is public and the portfolio domain is reachable over HTTPS. The public site still serves older files. See the deployment record for final upload and verification status. [Repository](https://github.com/ImNotAKomkommer/tsis01-24B030291) · [Portfolio](https://imnotakomkommer.gamer.free/) · [Deployment record](docs/06_deployment.md)
+The repository is public and the portfolio domain is reachable over HTTPS. The hosted browser checks passed, with final acceptance pending on one mismatched favicon. [Repository](https://github.com/ImNotAKomkommer/tsis01-24B030291) · [Portfolio](https://imnotakomkommer.gamer.free/) · [Deployment record](docs/06_deployment.md)
 
 ## Scope
 This is a static personal portfolio in English, Russian and Kazakh. The site uses semantic HTML, CSS, vanilla JavaScript and separate UTF-8 translation data. [Requirements](docs/01_requirements.md) · [Acceptance criteria](docs/requirements.csv)

@@ -14,7 +14,7 @@
   ],
   "has_auth": false,
   "known_limitations": [
-    "Browser HTTPS verified. The final candidate upload, deployed-source parity and full hosted checks are pending.",
-    "Independent user testing, native email recipient confirmation and the tagged checkout check are pending."
+    "Hosted Chromium and Firefox behavior checks passed after the student upload. Four files match the frozen manifest. Favicon parity and final hosted acceptance (T-12) remain pending.",
+    "Independent user testing, native email draft recipient confirmation and the tagged checkout check are pending."
   ]
 }

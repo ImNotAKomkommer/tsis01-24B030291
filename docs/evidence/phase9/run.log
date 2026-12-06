@@ -1,0 +1,16 @@
+chromium 320 px PASS (en, ru, kk)
+chromium 375 px PASS (en, ru, kk)
+chromium 480 px PASS (en, ru, kk)
+chromium 768 px PASS (en, ru, kk)
+chromium 1024 px PASS (en, ru, kk)
+chromium 1440 px PASS (en, ru, kk)
+firefox 320 px PASS (en, ru, kk)
+firefox 375 px PASS (en, ru, kk)
+firefox 480 px PASS (en, ru, kk)
+firefox 768 px PASS (en, ru, kk)
+firefox 1024 px PASS (en, ru, kk)
+firefox 1440 px PASS (en, ru, kk)
+Local frozen files matching: 5/5
+chromium 158.0.8127.108 parity FAIL, privacy scan PASS, routine diagnostics PASS
+firefox 159.0 parity FAIL, privacy scan PASS, routine diagnostics PASS
+Hosted checks FAIL
