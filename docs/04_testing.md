@@ -1,5 +1,26 @@
 # Testing, security and quality
 
+## Phase 7B review corrections
+
+On 2026-12-06, the Phase 7B candidate ran over loopback HTTP with Playwright 1.65.2, Chromium 158.0.8127.108 and Firefox 159.0. [Commands and artifacts](evidence/phase7b/README.md)
+
+| Test and criterion | Observed result |
+| --- | --- |
+| T-49 · AC-06 · R-05 | The intermediate breakpoint used fixed quarter-width tracks that could split a label. Navigation now retains wrapping flex rows with a minimum width per entry and lets longer labels take their natural width. All 6,726 browser, locale and viewport combinations passed. At every integer width from 320 through 1440 px, all eight labels fit intact and no horizontal overflow occurred. |
+| T-50 · AC-08 · R-06 | In each browser, the loopback fixture stalled the translation response before headers and again during the response body. The live region showed loading feedback while English text, metadata, selection and anchor stayed in place. Each request aborted after 7,998–8,005 ms. The English retry message appeared and pressing the same locale control started a new request and applied Russian. The catalog parity check also verified nonempty loading and error strings for Russian and Kazakh. |
+| T-51 · AC-08 · R-06 | Both browsers verified that concurrent locale choices shared one fetch and the latest selection won. Reselecting English during a pending switch kept English selected and allowed later reuse of the completed catalog. |
+
+The full existing suite passed all 20 local cases, including the keyboard, visible focus, reduced-motion, overlapping choices and malformed catalog cases. The translation parity case checked 63 shared nonempty keys, including the new loading label. T-26 was observed separately as an ungraded external GitHub navigation. The Phase 4 T-20 failure, Phase 5 correction and earlier run artifacts remain in the record. [Targeted results](evidence/phase7b/targeted/results.json) · [Regression results](evidence/phase7b/regression/results.json) · [Browser events](evidence/phase7b/regression/browser-events.json)
+
+## Hosted verification on 2026-12-06
+
+- **T-52 · AC-10 · PASS.** The student's Chrome security panel showed a secure connection. The second screenshot records the certificate details. Chromium and Firefox also reached the hosted page in a read-only Playwright probe with certificate checking enabled. [Deployment screenshots and certificate](06_deployment.md#screenshots)
+- **T-53 to T-56 · Hosted smoke checks.** The student verified the English default, Russian and Kazakh switching and return to English, all eight navigation links, the GitHub profile, a native email draft and the initial English mobile layout. The report gives no exact mobile width. These are scoped student observations. [Hosted checks](06_deployment.md#checks-on-hosted-site)
+- **T-57 · AC-10 · FAIL.** Both browsers received HTTP 200 for each of the five expected hosted files, and all five SHA-256 values differed from the Phase 7B working tree. The existing hosted site serves the four Phase 6 text files and a favicon with a different hash from either local version. T-12 remains pending on final deployed-source parity and completion of the full hosted matrix. [Parity results](evidence/deployment/hosted-parity-probe.json)
+- The earlier curl HEAD check failed with Schannel error 56 and a missing `close_notify`. Its cause is unconfirmed. The student browser's HTTPS verification passed. [Command-line preflight history](06_deployment.md#command-line-preflight-history)
+
+The new rows append evidence to the [test register](tests.csv). All 12 acceptance criteria retain their existing executed mappings. The broader T-07 and T-12 cases are still pending, and the student smoke check leaves the independent-user case T-15 pending.
+
 ## Phase 6 header and refactoring checks
 
 Ran on 2026-12-06 from base commit `2974def54fc245b97744134347d3d381465d3228` over loopback HTTP. The [Phase 6 evidence guide](evidence/phase6/README.md) links the commands, measurements and run logs.
@@ -13,7 +34,7 @@ Ran on 2026-12-06 from base commit `2974def54fc245b97744134347d3d381465d3228` ov
 | Catalog audit | English, Kazakh and Russian each had 62 expected nonempty strings with no duplicate keys. Repeated strings such as a navigation label and its destination heading keep separate keys because their contexts can differ. The Phase 6 proposal is still pending approval. |
 | Full regression | All 20 local cases passed in Chromium 158.0.8127.108 and Firefox 159.0. The GitHub navigation was executed as an ungraded external observation. Cold load measured 24,620 bytes in both browsers. |
 
-The [12 established acceptance mappings](#requirements-traceability) still apply. Hosted HTTPS, the tagged release, the independent-user session, the native email draft and student approval of wording remain pending. The [deployment preflight](06_deployment.md#checks-on-hosted-site) recorded local DNS resolution and a failed HTTPS probe.
+At the end of Phase 6, hosted HTTPS, the tagged release, the independent-user session, the native email draft and student approval of wording were pending. The [deployment preflight history](06_deployment.md#command-line-preflight-history) records local DNS resolution and the failed curl probe. The [hosted verification](#hosted-verification-on-2026-12-06) records later observations.
 
 ## Phase 5 navigation correction
 
@@ -97,8 +118,8 @@ The local application made only same-origin GET requests before an intentional G
 
 | ID | What remains | Evidence needed |
 | --- | --- | --- |
-| T-07 | Confirm the email draft opens with the intended recipient. Verify the contact flow without sending mail. | Native mail client observation |
-| T-12 | Open the real InfinityFree HTTPS URL in both engines at desktop and mobile widths and check all locales, assets, links and mixed content. | Hosted URL, dated run and browser evidence |
+| T-07 | The student opened a draft. On the final release, confirm the intended recipient without sending mail and review the privacy text in each locale. | Native mail client and localized privacy observations |
+| T-12 | Browser HTTPS passed. After the final candidate is hosted, verify exact source parity and check both engines at desktop and mobile widths across all locales, glyphs, anchors, assets, contact links and mixed content. | Final file hashes, dated hosted run and browser evidence |
 | T-14 | Start the portfolio from a fresh checkout of the submitted tag using the README command. | Tag and full commit SHA, commands and outcome |
 | T-15 | Ask a separate participant to complete the [independent user checklist](evidence/phase4/independent-user-checklist.md). | Dated, anonymous observations |
 | T-25 | Review terminology and publication wording with the student. | Confirmed wording or corrections |

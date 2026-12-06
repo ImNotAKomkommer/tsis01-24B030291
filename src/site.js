@@ -6,17 +6,23 @@ const description = document.querySelector('meta[name="description"]');
 const status = document.querySelector(".language-status");
 const buttons = [...document.querySelectorAll(".language-buttons button")];
 const locales = ["kk", "ru", "en"];
+const catalogTimeoutMs = 8000;
 const requiredKeys = new Set([
   "pageTitle",
   "pageDescription",
+  "languageLoading",
   "languageError",
   ...textBindings.map((element) => element.dataset.i18n),
   ...labelBindings.map((element) => element.dataset.i18nLabel),
 ]);
 
+let catalog;
 let catalogRequest;
 let selectionVersion = 0;
-let activeError = status.dataset.fallback;
+let activeMessages = {
+  languageLoading: status.dataset.loading,
+  languageError: status.dataset.fallback,
+};
 
 function validateCatalog(catalog) {
   for (const locale of locales) {
@@ -33,19 +39,29 @@ function validateCatalog(catalog) {
   return catalog;
 }
 
+async function fetchCatalog() {
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), catalogTimeoutMs);
+  try {
+    const response = await fetch("./translations.json", { signal: controller.signal });
+    if (!response.ok) {
+      throw new Error("Translation request failed");
+    }
+    return validateCatalog(await response.json());
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
 function loadCatalog() {
   if (!catalogRequest) {
-    catalogRequest = fetch("./translations.json")
-      .then((response) => {
-        if (!response.ok) {
-          throw new Error("Translation request failed");
-        }
-        return response.json();
+    catalogRequest = fetchCatalog()
+      .then((loadedCatalog) => {
+        catalog = loadedCatalog;
+        return loadedCatalog;
       })
-      .then(validateCatalog)
-      .catch((error) => {
+      .finally(() => {
         catalogRequest = undefined;
-        throw error;
       });
   }
   return catalogRequest;
@@ -57,25 +73,29 @@ async function selectLanguage(locale) {
   }
 
   const version = ++selectionVersion;
-  status.textContent = "";
   if (locale === document.documentElement.lang) {
+    status.textContent = "";
     return;
   }
 
-  let catalog;
-  try {
-    catalog = await loadCatalog();
-  } catch {
-    if (version === selectionVersion) {
-      status.textContent = activeError;
+  let translations = catalog;
+  if (!translations) {
+    status.textContent = activeMessages.languageLoading;
+    try {
+      translations = await loadCatalog();
+    } catch {
+      if (version === selectionVersion) {
+        status.textContent = activeMessages.languageError;
+      }
+      return;
     }
-    return;
   }
   if (version !== selectionVersion) {
     return;
   }
 
-  const copy = catalog[locale];
+  status.textContent = "";
+  const copy = translations[locale];
   for (const element of textBindings) {
     element.textContent = copy[element.dataset.i18n];
   }
@@ -85,7 +105,7 @@ async function selectLanguage(locale) {
   document.title = copy.pageTitle;
   description.content = copy.pageDescription;
   document.documentElement.lang = locale;
-  activeError = copy.languageError;
+  activeMessages = copy;
 
   for (const button of buttons) {
     button.setAttribute("aria-pressed", String(button.value === locale));

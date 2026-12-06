@@ -199,6 +199,11 @@ section[id] {
   list-style: none;
 }
 
+.section-nav li {
+  flex: none;
+  max-inline-size: 100%;
+}
+
 .section-nav a {
   display: inline-flex;
   align-items: center;
@@ -614,10 +619,12 @@ section[id] {
 
   .section-nav ul {
     --nav-column-gap: 0.45rem;
-    display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 0.1rem var(--nav-column-gap);
     padding-block: 0.2rem;
+  }
+
+  .section-nav li {
+    min-inline-size: calc((100% - 3 * var(--nav-column-gap)) / 4);
   }
 
   .section-nav a {
@@ -627,14 +634,8 @@ section[id] {
 }
 
 @media (max-width: 27rem) {
-  .section-nav ul {
-    display: flex;
-  }
-
   .section-nav li {
-    flex: none;
     min-inline-size: calc((100% - var(--nav-column-gap)) / 2);
-    max-inline-size: 100%;
   }
 
   .section-nav a {

@@ -1,0 +1,16 @@
+{"date":"2026-12-06","browsers":{"chromium":"158.0.8127.108","firefox":"159.0"},"timeoutMs":8000}
+chromium PASS — stalled body aborted after 8005 ms; the same control retried successfully.
+chromium PASS — stalled headers aborted after 8001 ms; the same control retried successfully.
+chromium PASS — the latest pending non-English selection won.
+chromium PASS — reselecting English canceled the switch; the settled catalog was reusable.
+firefox PASS — stalled body aborted after 7998 ms; the same control retried successfully.
+firefox PASS — stalled headers aborted after 7998 ms; the same control retried successfully.
+firefox PASS — the latest pending non-English selection won.
+firefox PASS — reselecting English canceled the switch; the settled catalog was reusable.
+chromium en PASS — 1121 widths, all 8 labels intact and no horizontal overflow.
+chromium kk PASS — 1121 widths, all 8 labels intact and no horizontal overflow.
+chromium ru PASS — 1121 widths, all 8 labels intact and no horizontal overflow.
+firefox ru PASS — 1121 widths, all 8 labels intact and no horizontal overflow.
+firefox kk PASS — 1121 widths, all 8 labels intact and no horizontal overflow.
+firefox en PASS — 1121 widths, all 8 labels intact and no horizontal overflow.
+6726 total engine-locale-width combinations passed.

@@ -367,12 +367,19 @@ function createTests({ root, src, base, catalog, withPage, shots }) {
   add("T-21", "AC-01", "translation", "Compare required DOM bindings and metadata keys against all three catalog dictionaries and verify their rendered text.", "Identical non-empty keys, exact English fallback and active locale bindings, with no replacement glyphs.", async (browser) => {
     return visit(browser, "T-21", "catalog-parity", 1440, async (page) => {
       await load(page);
-      const keys = await page.evaluate(() => [...new Set(["pageTitle", "pageDescription", "languageError",
+      const status = page.getByRole("status");
+      const loading = await status.getAttribute("data-loading");
+      const bindings = await page.evaluate(() => ["pageTitle", "pageDescription", "languageError",
         ...Array.from(document.querySelectorAll("[data-i18n]"), (node) => node.dataset.i18n),
         ...Array.from(document.querySelectorAll("[data-i18n-label]"), (node) => node.dataset.i18nLabel),
-      ])].sort());
+      ]);
+      if (loading !== null) {
+        bindings.push("languageLoading");
+        assert.equal(loading, catalog.en.languageLoading);
+      }
+      const keys = [...new Set(bindings)].sort();
       assert.deepEqual(Object.keys(catalog).sort(), ["en", "kk", "ru"]);
-      assert.equal((await page.locator('[role="status"]').getAttribute("data-fallback")), catalog.en.languageError);
+      assert.equal(await status.getAttribute("data-fallback"), catalog.en.languageError);
       for (const locale of languages) {
         assert.deepEqual(Object.keys(catalog[locale]).sort(), keys);
         assert.ok(Object.values(catalog[locale]).every((value) => typeof value === "string" && value.trim() && !value.includes("\ufffd")));
