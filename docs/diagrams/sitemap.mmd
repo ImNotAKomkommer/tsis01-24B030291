@@ -1,0 +1,16 @@
+flowchart TB
+    Home["Home (/)"]
+    Navigation["Header links"]
+    Languages["Language buttons (KK / RU / EN)"]
+    Home --> Navigation
+    Home --> Languages
+    Navigation --> Intro["#intro · About me"]
+    Navigation --> Education["#education · Education"]
+    Navigation --> Subjects["#subjects · Learning portfolio"]
+    Navigation --> Activities["#activities · Interests and activities"]
+    Navigation --> Projects["#projects · Projects"]
+    Navigation --> Plans["#plans · Plans"]
+    Navigation --> Contact["#contact · Contact"]
+    Navigation --> Privacy["#privacy · Privacy"]
+    Contact -.-> Mail["University email"]
+    Contact -.-> GitHub["GitHub profile"]

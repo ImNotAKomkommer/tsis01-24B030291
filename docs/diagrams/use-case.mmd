@@ -1,0 +1,20 @@
+flowchart LR
+    Visitor["Visitor"]
+
+    subgraph Portfolio["Public portfolio"]
+        Switch(["Choose Kazakh, Russian or English"])
+        Jump(["Jump to a section"])
+        Read(["Read profile, learning, activities, projects and plans"])
+        Privacy(["Read the privacy statement"])
+        Email(["Open the university email link"])
+        GitHub(["Open the professional profile link"])
+    end
+
+    Visitor --- Switch
+    Visitor --- Jump
+    Visitor --- Read
+    Visitor --- Privacy
+    Visitor --- Email
+    Visitor --- GitHub
+    Email -.-> MailClient["Visitor's mail client"]
+    GitHub -.-> GitHubProfile["GitHub profile"]

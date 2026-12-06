@@ -1,28 +1,34 @@
 id,type,parent,text,priority,iteration
-FR-01,FR,,"Switch between Kazakh, Russian and English from the main page.",high,1
-FR-02,FR,,Display a truthful personal introduction and education history.,high,1
-FR-03,FR,,Display selected subjects and learning outcomes.,high,1
-FR-04,FR,,Display activities and achievements without unsupported claims.,high,1
-FR-05,FR,,Display selected projects and their status.,high,1
-FR-06,FR,,Display future study and career plans.,high,2
-FR-07,FR,,Provide working email and GitHub contact links and a privacy statement.,high,2
-FR-08,FR,,Navigate to all eight content sections using accessible internal links.,high,2
-NFR-01,NFR,,Responsive layout: no horizontal overflow at 375 px and 1440 px.,high,1
-NFR-02,NFR,,Usability: language controls and section navigation remain easy to locate.,high,1
-NFR-03,NFR,,"Accessibility: semantic landmarks, keyboard operation, visible focus and WCAG AA text contrast.",high,1
-NFR-04,NFR,,"Privacy: no private identifiers in website content, no tracking or collection of visitor data by application code.",high,1
-NFR-05,NFR,,"Security: HTTPS deployment, no secrets, no authentication or untrusted HTML injection.",high,1
-NFR-06,NFR,,"Performance: initial local site assets under 500 KB, excluding hosting overhead.",high,2
-NFR-07,NFR,,"Maintainability: separate HTML, CSS, JavaScript and translation data; document run instructions.",high,2
-US-01,US,FR-01,As a visitor I want to read the portfolio in my preferred language.,high,1
-AC-01,AC,US-01,"Given the home page, When I select each language, Then all essential content and metadata change and HTML lang matches the selection.",high,1
-US-02,US,FR-02,As a visitor I want to understand the student’s education.,high,1
-AC-02,AC,US-02,"Given the home page, When I visit education, Then KBTU, major and previous school are displayed.",high,1
-US-03,US,FR-03,As a visitor I want to understand the student’s learning.,high,1
-AC-03,AC,US-03,"Given the home page, When I visit subjects and activities, Then both sections contain accurate descriptions.",high,1
-US-04,US,FR-05,As a visitor I want to evaluate the student’s practical skills.,high,2
-AC-04,AC,US-04,"Given the home page, When I visit projects and plans, Then project status and future goals are clearly described.",high,2
-US-05,US,FR-07,As a visitor I want to contact the student safely.,high,2
-AC-05,AC,US-05,"Given the contact section, When I inspect the contact links and privacy statement, Then the email and GitHub destinations are correct and the privacy statement is visible.",high,2
-US-06,US,FR-08,As a visitor I want to browse the portfolio easily.,high,2
-AC-06,AC,US-06,"Given the page at desktop or mobile width, When I activate each navigation link using keyboard or pointer, Then the intended section is reached without horizontal overflow.",high,2
+FR-01,FR,,"Let visitors switch among Kazakh, Russian and English using the three marked language buttons on every main page. Translate essential content, navigation, controls, messages and metadata, and set the matching HTML language.",high,1
+FR-02,FR,,"Show a short truthful introduction naming Yegor Gorokvodatskiy and education identifying KBTU, the Information Systems program and previous School No. 32.",high,1
+FR-03,FR,,"Describe completed subjects or selected documented learning work accurately, including what was studied or produced and its completion status where relevant.",high,1
+FR-04,FR,,Show student-approved interests or hobbies and any verified extracurricular activities and achievements the student chooses to disclose.,high,1
+FR-05,FR,,Show a project or evidence of skills with an accurate contribution and status. Include links only where verified and safe to publish.,high,1
+FR-06,FR,,Describe at least one student-confirmed future study or career goal as a plan.,high,2
+FR-07,FR,,"Provide the approved university email and GitHub profile as working contact links, alongside a short privacy statement.",high,2
+FR-08,FR,,"Provide accessible same-page navigation to all eight required sections, each with its exact data-section value and a stable fragment target.",high,2
+NFR-01,NFR,,At 375 px and 1440 px the page has no horizontal scrolling or clipped essential content in any locale.,high,1
+NFR-02,NFR,,Keep the language selector and section navigation visible in the header on desktop and mobile. A switch keeps the current section and keyboard focus. Verify navigation and switching in Chromium and Firefox.,high,1
+NFR-03,NFR,,"Use UTF-8, a viewport meta tag, a descriptive localized title, semantic landmarks and headings, keyboard operation, visible focus, WCAG AA text contrast and an alt attribute on every image with appropriate alternative text.",high,1
+NFR-04,NFR,,"Limit deployed content to approved public details. The site has no forms, analytics, tracker embeds, cookies or persistent visitor storage set by application code.",high,1
+NFR-05,NFR,,"Serve the portfolio on a free InfinityFree subdomain over HTTPS. All public web URLs use HTTPS, essential links and assets resolve, and the release contains no credentials or mixed content. Validate locale data and render it as text. Preserve usable content if scripts or translations fail.",high,1
+NFR-06,NFR,,"Keep the sum of uncompressed first-load project assets, including all translation data fetched on initial load, below 500,000 bytes. Exclude hosting overhead.",high,2
+NFR-07,NFR,,"Separate semantic HTML, CSS, JavaScript and translation data. Document the local run command and preserve the tagged source as a release backup.",high,2
+US-01,US,FR-01,"As a visitor, I want to read the portfolio in my preferred language so I can understand its content and controls.",high,1
+US-02,US,FR-02,"As a visitor, I want to find out who the student is and understand the student's education.",high,1
+US-03,US,FR-03,"As a visitor, I want to understand the student's learning and interests from specific, truthful descriptions.",high,1
+US-04,US,FR-05,"As a visitor, I want to see what the student has worked on and what the student plans to pursue.",high,2
+US-05,US,FR-07,"As a visitor, I want reliable contact information and a clear explanation of how the site handles my data.",high,2
+US-06,US,FR-08,"As a visitor, I want to reach every part of the portfolio and use it on a phone or desktop with a keyboard or pointer.",high,2
+AC-01,AC,US-01,"Given the home page at a desktop or mobile width, When I activate each of lang-kk, lang-ru and lang-en, Then essential copy, navigation, controls, messages, title and description match that locale, HTML lang is kk, ru or en respectively, and the current section and focus are preserved.",high,1
+AC-02,AC,US-02,"Given the home page in each locale, When I read intro and education, Then the approved name, KBTU, Information Systems and previous School No. 32 appear with the same meaning.",high,1
+AC-03,AC,US-03,"Given the subjects and activities sections, When I compare all three versions with the approved inventory, Then I find a completed subject or documented learning item with an accurate description and find approved interests or hobbies, with extracurricular and achievement claims supported wherever included.",high,1
+AC-04,AC,US-04,"Given the projects and plans sections, When I read them in each locale and open any project links, Then the work and contribution have an accurate status, each linked item resolves safely, and at least one confirmed future study or career goal is stated as a plan.",high,2
+AC-05,AC,US-05,"Given the contact and privacy sections, When I inspect the links and read the privacy statement in each locale, Then the email opens a draft addressed to the approved university email, the HTTPS GitHub link opens the approved profile, and the statement explains on-site handling and external links.",high,2
+AC-06,AC,US-06,"Given the page at 375 px or 1440 px in each locale, When I activate each header navigation link by keyboard or pointer, Then it reaches the matching section and fragment, and the page has no horizontal scrolling or clipped essential content.",high,2
+AC-07,AC,US-06,"Given the page in a browser, When I inspect the DOM, tab through the page and measure contrast, Then it has UTF-8 and viewport metadata, a meaningful title, landmarks and ordered headings, a working skip link, visible focus, AA text contrast and appropriate alt attributes on all images if present.",high,2
+AC-08,AC,US-01,"Given the readable page and either a failed or invalid translation request or unavailable JavaScript, When I try to load or switch languages, Then I can still read and navigate the last complete locale or English on initial load. With JavaScript available I get a localized error and can retry.",high,1
+AC-09,AC,US-05,"Given the release bundle and a clean browser session, When I inspect the source, network and storage, Then only approved public content is present and application code collects no visitor input, creates no tracking traffic, and sets no cookies or persistent storage.",high,2
+AC-10,AC,US-06,"Given the InfinityFree release URL, When I open it in Chromium and Firefox and exercise all three locales on desktop and mobile, Then HTTPS works, Kazakh and Cyrillic text renders correctly, navigation and essential links work, and all required assets load without mixed content or missing resources.",high,2
+AC-11,AC,US-06,"Given the release bundle, When I sum the uncompressed bytes of project resources requested on a cold home-page load, Then the total excluding hosting overhead is below 500,000 bytes.",high,2
+AC-12,AC,US-06,"Given a fresh checkout of the planned release tag, When I follow the README preview command and inspect the source layout, Then the static site opens and the HTML, CSS, JavaScript and UTF-8 translation data are identifiable in separate files.",high,2
